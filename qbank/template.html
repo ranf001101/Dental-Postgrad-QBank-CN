@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+<title>中国口腔医学考研主观题库（52校 · 2010–2027）</title>
+<style>
+:root {
+  --bg: #f4f7fa;
+  --surface: #ffffff;
+  --surface-alt: #f8fafc;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-subtle: #64748b;
+  --primary: #0f766e;
+  --primary-soft: #ccfbf1;
+  --primary-hover: #115e59;
+  --shadow: 0 1px 3px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04);
+  --radius: 10px;
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "SimSun-ExtB", "MingLiU-ExtB", system-ui, -apple-system, sans-serif;
+}
+[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #111827;
+  --surface-alt: #1e293b;
+  --border: #1f2937;
+  --border-strong: #334155;
+  --text: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --text-subtle: #94a3b8;
+  --primary: #14b8a6;
+  --primary-soft: #134e4a;
+  --primary-hover: #2dd4bf;
+  --shadow: 0 1px 4px rgba(0,0,0,0.35);
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select, textarea { font-family: inherit; }
+
+.app-shell { display: flex; min-height: 100vh; }
+.sidebar {
+  width: 276px; flex-shrink: 0;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  display: flex; flex-direction: column;
+  position: sticky; top: 0; height: 100vh; z-index: 30;
+}
+.brand { padding: 16px 18px 14px; border-bottom: 1px solid var(--border); }
+.brand-title { font-size: 16px; font-weight: 700; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px; }
+.brand-sub { font-size: 12px; color: var(--text-subtle); margin-top: 3px; }
+.subject-list { flex: 1; overflow-y: auto; padding: 8px; }
+.subj-item {
+  width: 100%; border: 1px solid transparent; background: transparent; color: var(--text);
+  border-radius: 8px; padding: 9px 10px; margin-bottom: 3px; cursor: pointer; text-align: left;
+  display: flex; flex-direction: column; gap: 4px; transition: background 0.15s, border-color 0.15s;
+}
+.subj-item:hover { background: var(--surface-alt); }
+.subj-item.active { background: var(--primary-soft); border-color: var(--primary); }
+.subj-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.subj-name { font-size: 13.5px; font-weight: 600; display: flex; align-items: center; gap: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.subj-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.subj-meta { font-size: 11.5px; color: var(--text-subtle); display: flex; justify-content: space-between; }
+.prog-bar { height: 3px; background: var(--border); border-radius: 2px; overflow: hidden; }
+.prog-fill { height: 100%; background: var(--primary); transition: width 0.25s; }
+.sidebar-footer { padding: 10px 12px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 6px; }
+
+.main-wrap { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.topbar {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--surface); border-bottom: 1px solid var(--border);
+  padding: 10px 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+}
+.mobile-menu-btn { display: none; padding: 6px 10px; }
+.search-box { flex: 1; min-width: 200px; position: relative; }
+.search-box input {
+  width: 100%; padding: 8px 12px 8px 34px;
+  border: 1px solid var(--border-strong); border-radius: 8px;
+  background: var(--surface-alt); color: var(--text); font-size: 13.5px; outline: none;
+}
+.search-box input:focus { border-color: var(--primary); background: var(--surface); }
+.search-icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--text-subtle); font-size: 14px; pointer-events: none; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  padding: 7px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+  background: var(--surface); color: var(--text); font-size: 12.5px; font-weight: 500;
+  cursor: pointer; white-space: nowrap; transition: all 0.15s;
+}
+.btn:hover { background: var(--surface-alt); border-color: var(--primary); }
+.btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+.btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); color: #ffffff; }
+.btn-sm { padding: 4px 8px; font-size: 12px; border-radius: 6px; }
+.btn-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); font-weight: 600; }
+
+.filterbar {
+  background: var(--surface-alt); border-bottom: 1px solid var(--border);
+  padding: 10px 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 12.5px;
+}
+.seg-group { display: inline-flex; background: var(--surface); border: 1px solid var(--border-strong); border-radius: 8px; overflow: hidden; }
+.seg-btn { border: none; background: transparent; color: var(--text-muted); padding: 6px 11px; font-size: 12.5px; cursor: pointer; font-weight: 500; }
+.seg-btn.active { background: var(--primary); color: #fff; }
+.filter-select { padding: 6px 8px; border: 1px solid var(--border-strong); border-radius: 7px; background: var(--surface); color: var(--text); font-size: 12.5px; }
+
+.content { padding: 18px 20px 60px; max-width: 1120px; width: 100%; margin: 0 auto; }
+.stats-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; box-shadow: var(--shadow); }
+.stat-label { font-size: 12px; color: var(--text-subtle); }
+.stat-val { font-size: 20px; font-weight: 700; margin-top: 2px; }
+
+.import-banner { background: var(--surface); border: 1.5px dashed var(--primary); border-radius: 12px; padding: 28px 24px; text-align: center; margin: 24px 0; }
+.import-banner h2 { margin: 0 0 8px; font-size: 18px; }
+.import-banner p { margin: 0 auto 16px; max-width: 640px; color: var(--text-muted); font-size: 13.5px; }
+
+.unit-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin: 22px 0 10px; padding: 8px 12px;
+  background: var(--surface); border-left: 4px solid var(--primary); border-radius: 6px; box-shadow: var(--shadow);
+}
+.unit-title { font-size: 15px; font-weight: 700; }
+.unit-count { font-size: 12px; color: var(--text-subtle); }
+
+.q-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 14px 16px; margin-bottom: 12px; box-shadow: var(--shadow); break-inside: avoid;
+}
+.q-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.q-title-wrap { flex: 1; min-width: 220px; }
+.q-badges { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 6px; }
+.badge { display: inline-flex; align-items: center; padding: 2px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+.b-term { background: #dbeafe; color: #1d4ed8; }
+.b-essay { background: #ede9fe; color: #6d28d9; }
+.b-case { background: #fce7f3; color: #be185d; }
+.b-freq { background: #fef3c7; color: #b45309; }
+.b-unit { background: var(--surface-alt); color: var(--text-muted); border: 1px solid var(--border); }
+.b-aspect { background: #ecfdf5; color: #047857; }
+.b-cross { background: #f1f5f9; color: #475569; }
+[data-theme="dark"] .b-term { background: #1e3a8a; color: #bfdbfe; }
+[data-theme="dark"] .b-essay { background: #4c1d95; color: #ddd6fe; }
+[data-theme="dark"] .b-case { background: #831843; color: #fbcfe8; }
+[data-theme="dark"] .b-freq { background: #78350f; color: #fde68a; }
+[data-theme="dark"] .b-aspect { background: #064e3b; color: #a7f3d0; }
+[data-theme="dark"] .b-cross { background: #334155; color: #cbd5e1; }
+
+.q-title { font-size: 15.5px; font-weight: 700; color: var(--text); line-height: 1.45; }
+.q-actions { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.mastery-btn { padding: 3px 8px; font-size: 11.5px; border-radius: 6px; border: 1px solid var(--border-strong); background: var(--surface-alt); color: var(--text-muted); cursor: pointer; }
+.mastery-btn.m-known { background: #dcfce7; border-color: #16a34a; color: #15803d; font-weight: 600; }
+.mastery-btn.m-fuzzy { background: #fef3c7; border-color: #d97706; color: #b45309; font-weight: 600; }
+.star-btn.starred { color: #eab308; border-color: #eab308; }
+
+.q-sources { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--border); }
+.src-summary { font-size: 12px; color: var(--text-subtle); cursor: pointer; user-select: none; display: flex; align-items: center; justify-content: space-between; }
+.src-list { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+.src-item { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 7px; padding: 8px 10px; font-size: 13px; }
+.src-meta { font-size: 11.5px; font-weight: 600; color: var(--primary); margin-bottom: 3px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.src-raw { white-space: pre-wrap; color: var(--text); }
+
+.ans-wrap { margin-top: 10px; border-top: 1px solid var(--border); padding-top: 10px; }
+.ans-toggle { display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; font-weight: 600; color: var(--primary); cursor: pointer; user-select: none; }
+.ans-body { margin-top: 8px; padding: 12px 14px; background: var(--surface-alt); border-left: 3px solid var(--primary); border-radius: 6px; font-size: 13.5px; white-space: pre-wrap; line-height: 1.7; }
+.ans-empty { color: var(--text-subtle); font-style: italic; font-size: 12.5px; }
+.note-box { margin-top: 8px; }
+.note-box textarea { width: 100%; min-height: 54px; padding: 7px 9px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--surface); color: var(--text); font-size: 12.5px; resize: vertical; }
+
+.pager { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 20px; }
+
+.modal-backdrop { position: fixed; inset: 0; background: rgba(15,23,42,0.5); z-index: 60; display: none; align-items: center; justify-content: center; padding: 16px; }
+.modal-backdrop.open { display: flex; }
+.modal { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; max-width: 680px; width: 100%; max-height: 82vh; display: flex; flex-direction: column; overflow: hidden; }
+.modal-head { padding: 14px 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; font-weight: 700; }
+.modal-body { padding: 14px 16px; overflow-y: auto; flex: 1; }
+.school-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; margin-top: 10px; }
+.school-chk { display: flex; align-items: center; gap: 6px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 6px; font-size: 12.5px; cursor: pointer; }
+.modal-foot { padding: 12px 16px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; }
+
+.toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: #0f172a; color: #fff; padding: 9px 16px; border-radius: 999px; font-size: 13px; z-index: 99; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+.toast.show { opacity: 1; }
+
+@media (max-width: 900px) {
+  .sidebar { position: fixed; left: -290px; transition: left 0.22s ease; box-shadow: 4px 0 20px rgba(0,0,0,0.2); }
+  .sidebar.open { left: 0; }
+  .mobile-menu-btn { display: inline-flex; }
+  .content { padding: 12px 12px 50px; }
+  .topbar, .filterbar { padding: 8px 12px; }
+}
+
+@media print {
+  body { background: #fff !important; color: #000 !important; font-size: 10.5pt; }
+  .sidebar, .topbar, .filterbar, .q-actions, .pager, .import-banner, .no-print, .note-box { display: none !important; }
+  .main-wrap, .content { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+  .q-card { border: 1px solid #cbd5e1 !important; box-shadow: none !important; page-break-inside: avoid; margin-bottom: 10px; }
+  .ans-body, .src-list { display: block !important; }
+  .print-header { display: block !important; margin-bottom: 14px; border-bottom: 2px solid #0f766e; padding-bottom: 8px; }
+}
+.print-header { display: none; }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-title">🦷 口腔考研主观题库</div>
+      <div class="brand-sub" id="brandSub">v2027.4 · 52所院校 · 2010–2027 · 14科</div>
+    </div>
+    <div class="subject-list" id="subjectList"></div>
+    <div class="sidebar-footer">
+      <button class="btn btn-sm" id="btnBackupProgress" title="导出学习进度与笔记 JSON">💾 备份进度</button>
+      <button class="btn btn-sm" id="btnRestoreProgress" title="恢复学习进度 JSON">📥 恢复进度</button>
+    </div>
+  </aside>
+
+  <div class="main-wrap">
+    <header class="topbar">
+      <button class="btn mobile-menu-btn" id="btnMobileMenu">☰ 科目</button>
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="搜知识点、英文缩写(ICP/RPD/BRONJ)、原题或院校..." />
+      </div>
+      <label class="btn btn-sm" style="gap:4px;cursor:pointer;user-select:none;" title="勾选后仅搜索题干、标题与院校，不匹配答案正文">
+        <input type="checkbox" id="chkSearchStemOnly" style="margin:0;cursor:pointer;" /> 仅搜题干
+      </label>
+      <button class="btn" id="btnSchoolModal">🏫 院校筛选 (<span id="schoolFilterCount">全52校</span>)</button>
+      <button class="btn" id="btnReciteMode" title="开启后默认隐藏解析，点击单题展开">👁️ 背诵遮罩</button>
+      <button class="btn" id="btnExportMd" title="导出当前筛选结果为 Markdown">⬇️ 导出MD</button>
+      <button class="btn" id="btnCopyMd" title="复制当前筛选结果 Markdown（手机端推荐）">📋 复制MD</button>
+      <button class="btn btn-primary" id="btnExportPdf" title="调用浏览器打印导出高清 PDF（支持𬌗字）">🖨️ 导出PDF</button>
+      <button class="btn" id="btnTheme" title="切换深浅色模式">🌙</button>
+    </header>
+
+    <div class="filterbar">
+      <div class="seg-group" id="sortModeGroup">
+        <button class="seg-btn active" data-mode="unit">按科学 Unit 归类</button>
+        <button class="seg-btn" data-mode="freq">按考察频率排序</button>
+      </div>
+      <select class="filter-select" id="freqSubSort" style="display:none;">
+        <option value="freq">按总考频（次数）降序</option>
+        <option value="schools">按覆盖院校数降序</option>
+        <option value="recent">按最近年份降序</option>
+      </select>
+      <div class="seg-group" id="typeFilterGroup">
+        <button class="seg-btn active" data-type="all">全部题型</button>
+        <button class="seg-btn" data-type="term">名词解释</button>
+        <button class="seg-btn" data-type="essay">问答题</button>
+        <button class="seg-btn" data-type="case">病例分析</button>
+      </div>
+      <select class="filter-select" id="yearRangeSelect">
+        <option value="all">全部年份 (2010–2027)</option>
+        <option value="2023-2027">近5年 (2023–2027)</option>
+        <option value="2018-2027">近10年 (2018–2027)</option>
+        <option value="2010-2017">早期 (2010–2017)</option>
+      </select>
+      <select class="filter-select" id="masteryFilterSelect">
+        <option value="all">全部进度</option>
+        <option value="unlearned">未学</option>
+        <option value="fuzzy">模糊</option>
+        <option value="known">已掌握</option>
+        <option value="starred">已收藏 ★</option>
+      </select>
+      <select class="filter-select" id="unitFilterSelect">
+        <option value="all">全部 Unit</option>
+      </select>
+      <select class="filter-select" id="aspectFilterSelect">
+        <option value="all">全部设问维度</option>
+        <option value="名词定义">名词定义</option>
+        <option value="定义/概念">定义/概念</option>
+        <option value="分类/分型">分类/分型</option>
+        <option value="病因/诱因">病因/诱因</option>
+        <option value="发病机制">发病机制</option>
+        <option value="解剖/组织">解剖/组织</option>
+        <option value="病理表现">病理表现</option>
+        <option value="影像表现">影像表现</option>
+        <option value="临床表现">临床表现</option>
+        <option value="诊断/检查">诊断/检查</option>
+        <option value="鉴别/比较">鉴别/比较</option>
+        <option value="适应证/指征">适应证/指征</option>
+        <option value="治疗/处理">治疗/处理</option>
+        <option value="设计/操作">设计/操作</option>
+        <option value="并发症/预后">并发症/预后</option>
+        <option value="预防/注意事项">预防/注意事项</option>
+        <option value="作用/意义">作用/意义</option>
+        <option value="绘图">绘图</option>
+      </select>
+      <button class="btn btn-sm" id="btnExpandAllPage">展开本页解析</button>
+    </div>
+
+    <main class="content">
+      <div class="print-header" id="printHeader"></div>
+      <div id="importBannerMount"></div>
+      <div class="stats-strip" id="statsStrip"></div>
+      <div id="cardsContainer"></div>
+      <div class="pager" id="pager"></div>
+    </main>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="schoolModal">
+  <div class="modal">
+    <div class="modal-head">
+      <span>选择目标院校（考频将随所选院校动态重算）</span>
+      <button class="btn btn-sm" id="btnCloseSchoolModal">✕</button>
+    </div>
+    <div class="modal-body">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-sm" id="btnSelectAllSchools">全选</button>
+        <button class="btn btn-sm" id="btnClearSchools">清空</button>
+        <button class="btn btn-sm" id="btnSelectTopSchools">热门名校（北大/川大/武大/浙大/中山/复旦/同济）</button>
+      </div>
+      <div class="school-grid" id="schoolGrid"></div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-primary" id="btnApplySchools">应用筛选</button>
+    </div>
+  </div>
+</div>
+
+<input type="file" id="progressInput" accept=".json" style="display:none;" />
+<div class="toast" id="toast"></div>
+
+<script id="taxonomy-data" type="application/json">/*__TAXONOMY_PLACEHOLDER__*/</script>
+<script id="qbank-data" type="application/json">/*__QBANK_DATA_PLACEHOLDER__*/</script>
+
+<script>
+(function() {
+  'use strict';
+
+  const PAGE_SIZE = 35;
+  const STORAGE_KEY = 'dental_postgrad_qbank_cn_progress_v1';
+  const THEME_KEY = 'dental_postgrad_qbank_cn_theme_v1';
+
+  // 恢复已保存的深浅色主题
+  try {
+    const savedTheme = localStorage.getItem(THEME_KEY);
+    if (savedTheme === 'dark' || savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    }
+  } catch (e) {}
+
+  function parseEmbeddedJson(id) {
+    const el = document.getElementById(id);
+    if (!el) return null;
+    const txt = el.textContent.trim();
+    if (!txt || txt.startsWith('/*__')) return null;
+    try { return JSON.parse(txt); } catch (e) { return null; }
+  }
+
+  let TAXONOMY = parseEmbeddedJson('taxonomy-data');
+  let QBANK = parseEmbeddedJson('qbank-data');
+
+  let state = {
+    subjectId: 'ALL',
+    sortMode: 'unit',
+    freqSubSort: 'freq',
+    typeFilter: 'all',
+    yearRange: 'all',
+    masteryFilter: 'all',
+    unitFilter: 'all',
+    aspectFilter: 'all',
+    search: '',
+    searchStemOnly: false,
+    selectedSchools: new Set(),
+    reciteMode: false,
+    page: 1,
+    revealedIds: new Set(),
+    revealedCaseIds: new Set(),
+    expandedSrcIds: new Set(),
+    progress: loadProgress()
+  };
+
+  function loadProgress() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const p = JSON.parse(raw);
+        return { mastery: p.mastery || {}, starred: p.starred || {}, notes: p.notes || {} };
+      }
+    } catch (e) {}
+    return { mastery: {}, starred: {}, notes: {} };
+  }
+  function saveProgress() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress)); } catch (e) {}
+  }
+  function migrateLegacyProgress() {
+    if (!QBANK || !QBANK.subjects) return;
+    let changed = false;
+    for (const s of QBANK.subjects) {
+      for (const g of s.groups) {
+        if (!g.legacyIds || !g.legacyIds.length) continue;
+        for (const oldId of g.legacyIds) {
+          if (oldId === g.id) continue;
+          if (state.progress.mastery[oldId] && !state.progress.mastery[g.id]) {
+            state.progress.mastery[g.id] = state.progress.mastery[oldId];
+            changed = true;
+          }
+          if (state.progress.starred[oldId] && !state.progress.starred[g.id]) {
+            state.progress.starred[g.id] = state.progress.starred[oldId];
+            changed = true;
+          }
+          if (state.progress.notes[oldId] && !state.progress.notes[g.id]) {
+            state.progress.notes[g.id] = state.progress.notes[oldId];
+            changed = true;
+          }
+        }
+      }
+    }
+    if (changed) saveProgress();
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(() => t.classList.remove('show'), 2600);
+  }
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function getYearBounds() {
+    if (state.yearRange === 'all') return [0, 9999];
+    const [a, b] = state.yearRange.split('-').map(Number);
+    return [a, b];
+  }
+
+  function getFilteredGroups() {
+    if (!QBANK) return [];
+    const [yMin, yMax] = getYearBounds();
+    const qStr = state.search.trim().toLowerCase();
+    const hasSchoolFilter = state.selectedSchools.size > 0;
+
+    let pool = [];
+    if (state.subjectId === 'ALL') {
+      for (const s of QBANK.subjects) pool.push(...s.groups);
+    } else {
+      const s = QBANK.subjects.find(x => x.subjectId === state.subjectId);
+      if (s) pool = s.groups;
+    }
+
+    const out = [];
+    for (const g of pool) {
+      if (state.typeFilter !== 'all' && g.type !== state.typeFilter) continue;
+      if (state.unitFilter !== 'all' && g.unitId !== state.unitFilter) continue;
+      if (state.aspectFilter !== 'all' && !(g.aspects || []).includes(state.aspectFilter)) continue;
+
+      const m = state.progress.mastery[g.id] || 'unlearned';
+      const star = !!state.progress.starred[g.id];
+      if (state.masteryFilter === 'unlearned' && m !== 'unlearned') continue;
+      if (state.masteryFilter === 'fuzzy' && m !== 'fuzzy') continue;
+      if (state.masteryFilter === 'known' && m !== 'known') continue;
+      if (state.masteryFilter === 'starred' && !star) continue;
+
+      const matchedQs = g.questions.filter(q => {
+        if (q.year < yMin || q.year > yMax) return false;
+        if (hasSchoolFilter && !state.selectedSchools.has(q.schoolId)) return false;
+        return true;
+      });
+      if (!matchedQs.length) continue;
+
+      if (qStr) {
+        const hitTitle = g.title.toLowerCase().includes(qStr);
+        const hitAns = !state.searchStemOnly && ((g.answer || '').toLowerCase().includes(qStr) || matchedQs.some(q => (q.answer || '').toLowerCase().includes(qStr)));
+        const hitQ = matchedQs.some(q => q.raw.toLowerCase().includes(qStr) || q.schoolName.toLowerCase().includes(qStr) || String(q.year).includes(qStr));
+        if (!hitTitle && !hitAns && !hitQ) continue;
+      }
+
+      out.push({
+        ...g,
+        dynQuestions: matchedQs,
+        dynFreq: matchedQs.length,
+        dynSchoolCount: new Set(matchedQs.map(x => x.schoolId)).size,
+        dynLatestYear: Math.max(...matchedQs.map(x => x.year))
+      });
+    }
+
+    if (state.sortMode === 'freq') {
+      if (state.freqSubSort === 'schools') {
+        out.sort((a, b) => b.dynSchoolCount - a.dynSchoolCount || b.dynFreq - a.dynFreq || b.dynLatestYear - a.dynLatestYear);
+      } else if (state.freqSubSort === 'recent') {
+        out.sort((a, b) => b.dynLatestYear - a.dynLatestYear || b.dynFreq - a.dynFreq);
+      } else {
+        out.sort((a, b) => b.dynFreq - a.dynFreq || b.dynSchoolCount - a.dynSchoolCount || b.dynLatestYear - a.dynLatestYear);
+      }
+    } else {
+      const typeOrder = { term: 1, essay: 2, case: 3 };
+      out.sort((a, b) => a.unitId.localeCompare(b.unitId) || typeOrder[a.type] - typeOrder[b.type] || b.dynFreq - a.dynFreq);
+    }
+    return out;
+  }
+
+  function renderSidebar() {
+    const list = document.getElementById('subjectList');
+    if (!QBANK) {
+      const subjs = (TAXONOMY && TAXONOMY.subjects) || [];
+      list.innerHTML = subjs.map(s => `
+        <button class="subj-item" disabled style="opacity:.6;cursor:default;">
+          <div class="subj-row"><span class="subj-name"><span class="subj-dot" style="background:${s.color}"></span>${s.id}. ${escapeHtml(s.name)}</span></div>
+          <div class="subj-meta"><span>待导入真题</span><span>${s.units.length} Units</span></div>
+        </button>
+      `).join('');
+      return;
+    }
+    document.getElementById('brandSub').textContent = `${QBANK.meta.version ? QBANK.meta.version + ' · ' : ''}${QBANK.meta.schoolCount}所院校 · ${QBANK.meta.years[0]}–${QBANK.meta.years[QBANK.meta.years.length-1]} · ${QBANK.meta.rawCount}题`;
+
+    let html = `
+      <button class="subj-item ${state.subjectId === 'ALL' ? 'active' : ''}" data-sid="ALL">
+        <div class="subj-row"><span class="subj-name"><span class="subj-dot" style="background:#0f766e"></span>全部 14 科总览</span></div>
+        <div class="subj-meta"><span>${QBANK.meta.rawCount} 原题</span><span>${QBANK.meta.groupCount} 题组</span></div>
+      </button>
+    `;
+    for (const s of QBANK.subjects) {
+      const pct = s.stats.groupCount ? Math.round((s.stats.answeredGroups / s.stats.groupCount) * 100) : 0;
+      html += `
+        <button class="subj-item ${state.subjectId === s.subjectId ? 'active' : ''}" data-sid="${s.subjectId}">
+          <div class="subj-row"><span class="subj-name"><span class="subj-dot" style="background:${s.color}"></span>${s.subjectId}. ${escapeHtml(s.name)}</span></div>
+          <div class="subj-meta"><span>${s.stats.rawCount}题 · ${s.stats.groupCount}组</span><span>解析 ${pct}%</span></div>
+          <div class="prog-bar"><div class="prog-fill" style="width:${pct}%"></div></div>
+        </button>
+      `;
+    }
+    list.innerHTML = html;
+    list.querySelectorAll('.subj-item[data-sid]').forEach(btn => {
+      btn.onclick = () => {
+        state.subjectId = btn.dataset.sid;
+        state.unitFilter = 'all';
+        state.page = 1;
+        document.getElementById('sidebar').classList.remove('open');
+        renderAll();
+      };
+    });
+  }
+
+  function renderUnitDropdown() {
+    const sel = document.getElementById('unitFilterSelect');
+    if (!QBANK || state.subjectId === 'ALL') {
+      sel.innerHTML = '<option value="all">全部 Unit（选单科可细筛）</option>';
+      sel.value = 'all';
+      return;
+    }
+    const s = QBANK.subjects.find(x => x.subjectId === state.subjectId);
+    if (!s) return;
+    sel.innerHTML = '<option value="all">全部 Unit</option>' + s.units.map(u => `<option value="${u.id}">${u.id} ${escapeHtml(u.name)}</option>`).join('');
+    sel.value = state.unitFilter;
+  }
+
+  function getUnitName(uid) {
+    if (!QBANK) return uid;
+    for (const s of QBANK.subjects) {
+      const u = s.units.find(x => x.id === uid);
+      if (u) return `${u.id} · ${u.name}`;
+    }
+    return uid;
+  }
+  function getSubjectShort(sid) {
+    if (!QBANK) return sid;
+    const s = QBANK.subjects.find(x => x.subjectId === sid);
+    return s ? s.short : sid;
+  }
+
+  function renderMain() {
+    const banner = document.getElementById('importBannerMount');
+    const stats = document.getElementById('statsStrip');
+    const container = document.getElementById('cardsContainer');
+    const pager = document.getElementById('pager');
+
+    if (!QBANK) {
+      banner.innerHTML = `
+        <div class="import-banner">
+          <h2>欢迎使用中国口腔医学考研主观题库</h2>
+          <p>当前打开的是未注入数据的前端模板文件（<code>qbank/template.html</code>）。<br/>
+          请运行 <code>python3 qbank/build_qbank.py</code>（Windows 可直接双击 <code>qbank/build.bat</code>）构建单文件离线题库 <code>dist/dental-postgrad-qbank-cn.html</code>，或前往 GitHub Releases 下载已打包好的成品 HTML 直接使用。</p>
+        </div>
+      `;
+      stats.innerHTML = '';
+      container.innerHTML = '';
+      pager.innerHTML = '';
+      return;
+    }
+    banner.innerHTML = '';
+
+    const filtered = getFilteredGroups();
+    const rawTotal = filtered.reduce((s, g) => s + g.dynFreq, 0);
+    const knownCount = filtered.filter(g => state.progress.mastery[g.id] === 'known').length;
+    const ansCount = filtered.filter(g =>
+      (g.answer && g.answer.trim()) ||
+      (g.type === 'case' && g.dynQuestions.length > 0 && g.dynQuestions.every(q => q.answer && q.answer.trim()))
+    ).length;
+
+    const curSubjObj = QBANK.subjects.find(x => x.subjectId === state.subjectId);
+    const scopeName = curSubjObj ? `${curSubjObj.subjectId}. ${curSubjObj.name}` : '全部 14 科';
+
+    document.getElementById('printHeader').innerHTML = `
+      <h2 style="margin:0;">中国口腔医学考研主观题库 — ${escapeHtml(scopeName)}</h2>
+      <div style="font-size:12px;color:#475569;margin-top:4px;">排序方式：${state.sortMode === 'unit' ? '按科学 Unit 归类' : '按考察频率排序'} ｜ 命中 ${filtered.length} 个题组（共 ${rawTotal} 道真题）｜ 导出时间：${new Date().toLocaleDateString('zh-CN')}</div>
+    `;
+
+    stats.innerHTML = `
+      <div class="stat-card"><div class="stat-label">当前范围</div><div class="stat-val" style="font-size:15px;padding-top:4px;">${escapeHtml(scopeName)}</div></div>
+      <div class="stat-card"><div class="stat-label">知识点题组</div><div class="stat-val">${filtered.length}</div></div>
+      <div class="stat-card"><div class="stat-label">涵盖原题数</div><div class="stat-val">${rawTotal}</div></div>
+      <div class="stat-card"><div class="stat-label">已掌握进度</div><div class="stat-val">${knownCount} / ${filtered.length}</div></div>
+      <div class="stat-card"><div class="stat-label">严谨解析覆盖</div><div class="stat-val">${ansCount} / ${filtered.length}</div></div>
+    `;
+
+    if (!filtered.length) {
+      container.innerHTML = '<div class="q-card" style="text-align:center;color:var(--text-subtle);padding:32px;">当前筛选条件下无匹配题目，请放宽搜索词或筛选条件。</div>';
+      pager.innerHTML = '';
+      return;
+    }
+
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    if (state.page > totalPages) state.page = totalPages;
+    const start = (state.page - 1) * PAGE_SIZE;
+    const slice = filtered.slice(start, start + PAGE_SIZE);
+
+    let html = '';
+    let lastUnit = null;
+    const typeLabel = { term: '名词解释', essay: '问答题', case: '病例分析' };
+    const typeClass = { term: 'b-term', essay: 'b-essay', case: 'b-case' };
+
+    for (const g of slice) {
+      if (state.sortMode === 'unit' && g.unitId !== lastUnit) {
+        lastUnit = g.unitId;
+        html += `<div class="unit-header"><span class="unit-title">${escapeHtml(getUnitName(g.unitId))}</span><span class="unit-count">${escapeHtml(getSubjectShort(g.subjectId))}</span></div>`;
+      }
+      const m = state.progress.mastery[g.id] || 'unlearned';
+      const star = !!state.progress.starred[g.id];
+      const note = state.progress.notes[g.id] || '';
+      const showAns = !state.reciteMode || state.revealedIds.has(g.id);
+      const showSrc = state.expandedSrcIds.has(g.id) || g.dynQuestions.length <= 2;
+
+      const aspectBadges = (g.aspects || []).slice(0, 4).map(a => `<span class="badge b-aspect">${escapeHtml(a)}</span>`).join('');
+      const crossBadges = (g.crossSubjects || []).map(cs => `<span class="badge b-cross">交叉:${escapeHtml(getSubjectShort(cs))}</span>`).join('');
+
+      const srcHtml = g.dynQuestions.map(q => {
+        const showCaseAns = !state.reciteMode || state.revealedCaseIds.has(q.id);
+        return `
+        <div class="src-item" data-qid="${escapeHtml(q.id)}">
+          <div class="src-meta">
+            <span>${escapeHtml(q.schoolName)} · ${q.year}年</span>
+            <span style="color:var(--text-subtle);font-weight:400;">[${escapeHtml(q.schoolId)}]</span>
+          </div>
+          <div class="src-raw">${escapeHtml(q.raw)}</div>
+          ${g.type === 'case' ? `
+          <div class="ans-wrap" style="margin-top:6px;padding-top:6px;">
+            <div class="ans-toggle" data-act="toggle-case-ans" data-qid="${escapeHtml(q.id)}">
+              <span>📖 病例解析</span>
+              <span class="ans-toggle-arrow">${showCaseAns ? '点击收起 ▲' : '点击显示解析 ▼'}</span>
+            </div>
+            <div class="ans-body" style="display:${showCaseAns ? 'block' : 'none'};margin-top:6px;">${q.answer ? escapeHtml(q.answer) : '<span class="ans-empty">【独立病例解析待补全/核对】</span>'}</div>
+          </div>` : ''}
+        </div>
+      `;
+      }).join('');
+
+      html += `
+        <article class="q-card" data-gid="${g.id}">
+          <div class="q-head">
+            <div class="q-title-wrap">
+              <div class="q-badges">
+                <span class="badge ${typeClass[g.type]}">${typeLabel[g.type]}</span>
+                <span class="badge b-freq">🔥 考频 ${g.dynFreq}次 · ${g.dynSchoolCount}校 · 最新${g.dynLatestYear}</span>
+                <span class="badge b-unit">${escapeHtml(g.unitId)}</span>
+                ${aspectBadges}
+                ${crossBadges}
+              </div>
+              <div class="q-title">${escapeHtml(g.title)}</div>
+            </div>
+            <div class="q-actions">
+              <button class="mastery-btn ${m === 'fuzzy' ? 'm-fuzzy' : ''}" data-act="mastery" data-val="fuzzy">模糊</button>
+              <button class="mastery-btn ${m === 'known' ? 'm-known' : ''}" data-act="mastery" data-val="known">已掌握</button>
+              <button class="mastery-btn star-btn ${star ? 'starred' : ''}" data-act="star" title="收藏">${star ? '★' : '☆'}</button>
+            </div>
+          </div>
+
+          <div class="q-sources">
+            <div class="src-summary" data-act="toggle-src">
+              <span class="src-summary-label">📌 收录原题（${g.dynQuestions.length} 条 · 点击${showSrc ? '收起' : '展开'}各校原文）</span>
+              <span class="src-summary-arrow">${showSrc ? '▲' : '▼'}</span>
+            </div>
+            <div class="src-list" style="display:${showSrc ? 'flex' : 'none'};">${srcHtml}</div>
+          </div>
+
+          ${g.type !== 'case' ? `
+          <div class="ans-wrap">
+            <div class="ans-toggle" data-act="toggle-ans">
+              <span>📖 权威答案解析</span>
+              <span class="ans-toggle-arrow">${showAns ? '点击收起 ▲' : '点击显示解析 ▼'}</span>
+            </div>
+            <div class="ans-body" style="display:${showAns ? 'block' : 'none'};">${g.answer ? escapeHtml(g.answer) : '<span class="ans-empty">【解析待补全/核对】</span>'}</div>
+          </div>` : ''}
+
+          <div class="note-box">
+            <textarea data-act="note" placeholder="个人背诵笔记/口诀（自动保存在本地）...">${escapeHtml(note)}</textarea>
+          </div>
+        </article>
+      `;
+    }
+    container.innerHTML = html;
+
+    container.querySelectorAll('.q-card').forEach(card => {
+      const gid = card.dataset.gid;
+      card.querySelectorAll('[data-act="mastery"]').forEach(btn => {
+        btn.onclick = () => {
+          const val = btn.dataset.val;
+          const nextVal = state.progress.mastery[gid] === val ? 'unlearned' : val;
+          state.progress.mastery[gid] = nextVal;
+          saveProgress();
+          if (state.masteryFilter !== 'all') {
+            renderAll();
+          } else {
+            card.querySelectorAll('[data-act="mastery"]').forEach(b => {
+              b.classList.toggle('m-fuzzy', b.dataset.val === 'fuzzy' && nextVal === 'fuzzy');
+              b.classList.toggle('m-known', b.dataset.val === 'known' && nextVal === 'known');
+            });
+            renderSidebar();
+          }
+        };
+      });
+      const starBtn = card.querySelector('[data-act="star"]');
+      if (starBtn) starBtn.onclick = () => {
+        const nextStar = !state.progress.starred[gid];
+        state.progress.starred[gid] = nextStar;
+        saveProgress();
+        if (state.masteryFilter === 'starred') {
+          renderMain();
+        } else {
+          starBtn.classList.toggle('starred', nextStar);
+          starBtn.textContent = nextStar ? '★' : '☆';
+        }
+      };
+      const tSrc = card.querySelector('[data-act="toggle-src"]');
+      if (tSrc) tSrc.onclick = () => {
+        const listEl = card.querySelector('.src-list');
+        const isNowOpen = listEl.style.display === 'none';
+        if (isNowOpen) state.expandedSrcIds.add(gid); else state.expandedSrcIds.delete(gid);
+        listEl.style.display = isNowOpen ? 'flex' : 'none';
+        const arrow = tSrc.querySelector('.src-summary-arrow');
+        if (arrow) arrow.textContent = isNowOpen ? '▲' : '▼';
+        const lbl = tSrc.querySelector('.src-summary-label');
+        if (lbl) lbl.textContent = lbl.textContent.replace(isNowOpen ? '展开' : '收起', isNowOpen ? '收起' : '展开');
+      };
+      const tAns = card.querySelector('[data-act="toggle-ans"]');
+      if (tAns) tAns.onclick = () => {
+        const bodyEl = tAns.parentElement.querySelector('.ans-body');
+        const isNowOpen = bodyEl.style.display === 'none';
+        if (isNowOpen) state.revealedIds.add(gid); else state.revealedIds.delete(gid);
+        bodyEl.style.display = isNowOpen ? 'block' : 'none';
+        const arrow = tAns.querySelector('.ans-toggle-arrow');
+        if (arrow) arrow.textContent = isNowOpen ? '点击收起 ▲' : '点击显示解析 ▼';
+      };
+      card.querySelectorAll('[data-act="toggle-case-ans"]').forEach(tCase => {
+        tCase.onclick = () => {
+          const qid = tCase.dataset.qid;
+          const bodyEl = tCase.parentElement.querySelector('.ans-body');
+          const isNowOpen = bodyEl.style.display === 'none';
+          if (isNowOpen) state.revealedCaseIds.add(qid); else state.revealedCaseIds.delete(qid);
+          bodyEl.style.display = isNowOpen ? 'block' : 'none';
+          const arrow = tCase.querySelector('.ans-toggle-arrow');
+          if (arrow) arrow.textContent = isNowOpen ? '点击收起 ▲' : '点击显示解析 ▼';
+        };
+      });
+      const ta = card.querySelector('[data-act="note"]');
+      if (ta) ta.onchange = () => { state.progress.notes[gid] = ta.value; saveProgress(); };
+    });
+
+    pager.innerHTML = totalPages > 1 ? `
+      <button class="btn" id="btnPrevPage" ${state.page <= 1 ? 'disabled' : ''}>← 上一页</button>
+      <span style="font-size:13px;color:var(--text-muted);">第 ${state.page} / ${totalPages} 页（共 ${filtered.length} 组）</span>
+      <button class="btn" id="btnNextPage" ${state.page >= totalPages ? 'disabled' : ''}>下一页 →</button>
+    ` : '';
+    if (totalPages > 1) {
+      document.getElementById('btnPrevPage').onclick = () => { state.page--; renderMain(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+      document.getElementById('btnNextPage').onclick = () => { state.page++; renderMain(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+    }
+  }
+
+  function renderAll() {
+    renderSidebar();
+    renderUnitDropdown();
+    renderMain();
+  }
+
+  function buildMarkdownExport() {
+    const filtered = getFilteredGroups();
+    if (!filtered.length) return '';
+    const curSubj = QBANK.subjects.find(x => x.subjectId === state.subjectId);
+    const title = curSubj ? `${curSubj.subjectId}. ${curSubj.name}` : '全部14科';
+    const lines = [
+      `# 中国口腔医学考研主观题库 — ${title}`,
+      '',
+      `- 排序方式：${state.sortMode === 'unit' ? '按科学 Unit 归类' : '按考察频率排序'}`,
+      `- 导出范围：共 ${filtered.length} 个知识点题组（${filtered.reduce((s, g) => s + g.dynFreq, 0)} 道真题）`,
+      `- 导出时间：${new Date().toLocaleString('zh-CN')}`,
+      ''
+    ];
+    let lastUnit = null;
+    const tName = { term: '名词解释', essay: '问答题', case: '病例分析' };
+    for (const g of filtered) {
+      if (state.sortMode === 'unit' && g.unitId !== lastUnit) {
+        lastUnit = g.unitId;
+        lines.push(`## ${getUnitName(g.unitId)}`, '');
+      }
+      lines.push(`### [${tName[g.type]}] ${g.title}（考频 ${g.dynFreq}次 · ${g.dynSchoolCount}校 · 最新${g.dynLatestYear}）`);
+      lines.push('');
+      lines.push('**真题出处：**');
+      for (const q of g.dynQuestions) {
+        lines.push(`- ${q.schoolName} ${q.year}：${q.raw.replace(/\n/g, '\n  ')}`);
+        if (g.type === 'case' && q.answer) lines.push(`  - **解析**：${q.answer}`);
+      }
+      lines.push('');
+      if (g.type !== 'case') {
+        lines.push('**答案解析：**');
+        lines.push(g.answer ? g.answer : '> （解析待补全）');
+        lines.push('');
+      }
+    }
+    return lines.join('\n');
+  }
+
+  function downloadBlob(content, filename, mime) {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = filename;
+    document.body.appendChild(a); a.click();
+    setTimeout(() => { document.body.removeChild(a); URL.revokeObjectURL(url); }, 300);
+  }
+
+  document.getElementById('btnMobileMenu').onclick = () => document.getElementById('sidebar').classList.toggle('open');
+
+  document.getElementById('btnTheme').onclick = () => {
+    const cur = document.documentElement.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+  };
+
+  let searchTimer;
+  document.getElementById('searchInput').oninput = e => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => { state.search = e.target.value; state.page = 1; renderMain(); }, 180);
+  };
+  document.getElementById('chkSearchStemOnly').onchange = e => {
+    state.searchStemOnly = e.target.checked;
+    state.page = 1; renderMain();
+  };
+
+  document.querySelectorAll('#sortModeGroup .seg-btn').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('#sortModeGroup .seg-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.sortMode = btn.dataset.mode;
+      document.getElementById('freqSubSort').style.display = state.sortMode === 'freq' ? 'inline-block' : 'none';
+      state.page = 1; renderMain();
+    };
+  });
+  document.getElementById('freqSubSort').onchange = e => { state.freqSubSort = e.target.value; state.page = 1; renderMain(); };
+
+  document.querySelectorAll('#typeFilterGroup .seg-btn').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('#typeFilterGroup .seg-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.typeFilter = btn.dataset.type;
+      state.page = 1; renderMain();
+    };
+  });
+
+  document.getElementById('yearRangeSelect').onchange = e => { state.yearRange = e.target.value; state.page = 1; renderMain(); };
+  document.getElementById('masteryFilterSelect').onchange = e => { state.masteryFilter = e.target.value; state.page = 1; renderMain(); };
+  document.getElementById('unitFilterSelect').onchange = e => { state.unitFilter = e.target.value; state.page = 1; renderMain(); };
+  document.getElementById('aspectFilterSelect').onchange = e => { state.aspectFilter = e.target.value; state.page = 1; renderMain(); };
+
+  document.getElementById('btnReciteMode').onclick = e => {
+    state.reciteMode = !state.reciteMode;
+    state.revealedIds.clear();
+    state.revealedCaseIds.clear();
+    e.currentTarget.classList.toggle('btn-active', state.reciteMode);
+    renderMain();
+    showToast(state.reciteMode ? '已开启背诵遮罩模式（含病例解析）' : '已关闭背诵遮罩模式');
+  };
+  document.getElementById('btnExpandAllPage').onclick = () => {
+    document.querySelectorAll('.q-card[data-gid]').forEach(c => state.revealedIds.add(c.dataset.gid));
+    document.querySelectorAll('[data-act="toggle-case-ans"][data-qid]').forEach(el => state.revealedCaseIds.add(el.dataset.qid));
+    renderMain();
+  };
+
+  document.getElementById('btnExportMd').onclick = () => {
+    const md = buildMarkdownExport();
+    if (!md) { showToast('当前无内容可导出'); return; }
+    downloadBlob(md, `口腔考研题库_${state.subjectId}_${state.sortMode}.md`, 'text/markdown;charset=utf-8');
+    showToast('Markdown 导出成功！');
+  };
+  document.getElementById('btnCopyMd').onclick = async () => {
+    const md = buildMarkdownExport();
+    if (!md) { showToast('当前无内容可复制'); return; }
+    try { await navigator.clipboard.writeText(md); showToast('已复制当前筛选结果的 Markdown 到剪贴板！'); }
+    catch (e) { showToast('复制失败，请使用导出MD按钮'); }
+  };
+  document.getElementById('btnExportPdf').onclick = () => {
+    if (!QBANK) { showToast('请先导入题库数据'); return; }
+    window.print();
+  };
+
+  document.getElementById('btnBackupProgress').onclick = () => {
+    downloadBlob(JSON.stringify(state.progress, null, 2), 'dental-postgrad-qbank-cn-progress.json', 'application/json');
+    showToast('学习进度与笔记已备份！');
+  };
+  document.getElementById('btnRestoreProgress').onclick = () => document.getElementById('progressInput').click();
+  document.getElementById('progressInput').onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try {
+      const p = JSON.parse(await f.text());
+      state.progress = { mastery: p.mastery || {}, starred: p.starred || {}, notes: p.notes || {} };
+      saveProgress(); renderMain(); showToast('进度已恢复！');
+    } catch (err) { showToast('JSON 格式无效'); }
+  };
+
+  const modal = document.getElementById('schoolModal');
+  document.getElementById('btnSchoolModal').onclick = () => {
+    if (!QBANK) { showToast('请先导入 52 校真题'); return; }
+    const grid = document.getElementById('schoolGrid');
+    grid.innerHTML = QBANK.schools.map(s => `
+      <label class="school-chk">
+        <input type="checkbox" value="${s.id}" ${state.selectedSchools.size === 0 || state.selectedSchools.has(s.id) ? 'checked' : ''} />
+        <span>${s.num} ${escapeHtml(s.name)}</span>
+      </label>
+    `).join('');
+    modal.classList.add('open');
+  };
+  document.getElementById('btnCloseSchoolModal').onclick = () => modal.classList.remove('open');
+  document.getElementById('btnSelectAllSchools').onclick = () => modal.querySelectorAll('input[type="checkbox"]').forEach(c => c.checked = true);
+  document.getElementById('btnClearSchools').onclick = () => modal.querySelectorAll('input[type="checkbox"]').forEach(c => c.checked = false);
+  document.getElementById('btnSelectTopSchools').onclick = () => {
+    const tops = ['北京大学', '四川大学', '武汉大学', '浙江大学', '中山大学', '复旦大学', '同济大学'];
+    modal.querySelectorAll('input[type="checkbox"]').forEach(c => {
+      const label = c.nextElementSibling.textContent;
+      c.checked = tops.some(t => label.includes(t));
+    });
+  };
+  document.getElementById('btnApplySchools').onclick = () => {
+    const checked = [...modal.querySelectorAll('input[type="checkbox"]:checked')].map(c => c.value);
+    if (checked.length === 0 || checked.length === QBANK.schools.length) {
+      state.selectedSchools.clear();
+      document.getElementById('schoolFilterCount').textContent = `全${QBANK.schools.length}校`;
+    } else {
+      state.selectedSchools = new Set(checked);
+      document.getElementById('schoolFilterCount').textContent = `已选${checked.length}校`;
+    }
+    modal.classList.remove('open');
+    state.page = 1; renderMain();
+  };
+
+  if (QBANK && QBANK.subjects && QBANK.subjects.length) {
+    migrateLegacyProgress();
+    state.subjectId = '01';
+  }
+  renderAll();
+})();
+</script>
+</body>
+</html>

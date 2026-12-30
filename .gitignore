@@ -1,0 +1,25 @@
+# Build artifacts (publish Dental-Postgrad-QBank-CN-v*.html via GitHub Releases or GitHub Pages)
+dist/
+Dental-Postgrad-QBank-CN-*.html
+Dental-Postgrad-Exam-Qbank-CN-*.html
+dental-postgrad-qbank-cn.html
+qbank/oral_med_qbank.html
+qbank/build_log.txt
+qbank/subjects_index/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

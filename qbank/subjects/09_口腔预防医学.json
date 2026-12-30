@@ -1,0 +1,4296 @@
+{
+  "subjectId": "09",
+  "code": "preventive_dentistry",
+  "name": "口腔预防医学",
+  "short": "预防",
+  "color": "#059669",
+  "category": "clinical",
+  "units": [
+    {
+      "id": "09-U01",
+      "name": "口腔流行病学与指数调查"
+    },
+    {
+      "id": "09-U02",
+      "name": "龋病预防（氟化物/窝沟封闭/ART）"
+    },
+    {
+      "id": "09-U03",
+      "name": "牙周病预防与菌斑控制"
+    },
+    {
+      "id": "09-U04",
+      "name": "特定人群口腔保健与健康促进"
+    },
+    {
+      "id": "09-U05",
+      "name": "口腔感染控制与循证口腔医学"
+    }
+  ],
+  "stats": {
+    "rawCount": 172,
+    "groupCount": 118,
+    "termCount": 91,
+    "essayCount": 81,
+    "caseCount": 0,
+    "answeredGroups": 118
+  },
+  "groups": [
+    {
+      "id": "09-T-c66a6e8e",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "社区牙周指数",
+      "matchRule": "exact_canonical_term",
+      "freq": 5,
+      "schoolCount": 5,
+      "latestYear": 2026,
+      "earliestYear": 2012,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心定义】社区牙周指数（community periodontal index，CPI）是世界卫生组织（WHO）推荐用于大规模人群口腔健康流行病学调查中评估牙周健康状况及治疗需要的标准化指标（由CPITN演变而来）。\n【关键特征/机制】检查采用特制的CPI探针（末端为直径0.5 mm小球，3.5～5.5 mm为黑色涂带），将全口牙列分为6个区段，通过检查10颗指数牙（20岁以上成人查17/16、11、26/27、36/37、31、46/47；20岁以下查6颗），记录牙龈出血（1）、牙石（2）、浅牙周袋4～5 mm（3）及深牙周袋≥6 mm（4），健康记为0（WHO新版亦提倡按单牙分别记录出血与牙周袋深度，并同步记录附着丧失LOA）。\n【临床意义/易混对比】操作简便、重复性高、适合跨地区国际比较，但因以区段最高分代表且早期版本存在等级包含假设，不能完全替代临床全口逐牙详细牙周检查。",
+      "questions": [
+        {
+          "id": "Q-49-XZMU-2026-T-c05adde9",
+          "schoolId": "49-XZMU",
+          "schoolName": "徐州医科大学",
+          "year": 2026,
+          "raw": "社区牙周指数（community periodontal index，CPI）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-50-ZCMU-2019-T-c05adde9",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2019,
+          "raw": "社区牙周指数（community periodontal index，CPI）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2013-T-c05adde9",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2013,
+          "raw": "社区牙周指数（community periodontal index，CPI）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-47-XJTU-2013-T-c05adde9",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2013,
+          "raw": "社区牙周指数（community periodontal index，CPI）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-22-LZU-2012-T-c05adde9",
+          "schoolId": "22-LZU",
+          "schoolName": "兰州大学",
+          "year": 2012,
+          "raw": "社区牙周指数（community periodontal index，CPI）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-436d2d35",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "患龋率",
+      "matchRule": "exact_canonical_term",
+      "freq": 4,
+      "schoolCount": 4,
+      "latestYear": 2026,
+      "earliestYear": 2016,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】患龋率（caries prevalence）是指在特定调查时间点（横断面调查中），受检人群中患龋病者（包括现患龋、因龋缺失及因龋充填）所占的百分比。\n【关键特征/机制】计算公式为：患龋率 =（受检人群中患龋人数 / 受检总人数）×100%，属于患病率指标；常用于描述某地区或特定年龄组（如WHO标准年龄组5岁、12岁、15岁、35～44岁、65～74岁）的龋病流行广度与静态分布特征。\n【临床意义/易混对比】患龋率反映“现存患病广度”（横断面静态指标），需与龋病发病率（一定时期内新发龋病例数占观察人口的比例，反映纵向新发速率）及龋均（平均每人患龋牙数，反映严重程度）严格区分。",
+      "questions": [
+        {
+          "id": "Q-45-WMU-2026-T-42e473e7",
+          "schoolId": "45-WMU",
+          "schoolName": "温州医科大学",
+          "year": 2026,
+          "raw": "患龋率（caries prevalence）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-26-NKU-2024-T-8d3dfa42",
+          "schoolId": "26-NKU",
+          "schoolName": "南开大学",
+          "year": 2024,
+          "raw": "患龋率（prevalence of dental caries）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2019-T-8d3dfa42",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2019,
+          "raw": "患龋率（prevalence of dental caries）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-33-SDSMU-2016-T-42e473e7",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2016,
+          "raw": "患龋率（caries prevalence）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-6c39aad8",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "病例对照研究",
+      "matchRule": "exact_canonical_term",
+      "freq": 3,
+      "schoolCount": 3,
+      "latestYear": 2025,
+      "earliestYear": 2021,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】病例对照研究（case-control study）是一种由“果”及“因”的回顾性观察性流行病学研究方法，通过比较已患某病的病例组与未患该病的对照组过去对某危险因素的暴露史，探索疾病与暴露因素之间的关联。\n【关键特征/机制】核心关联强度指标为比值比（odds ratio，OR），OR＞1提示为危险因素，OR＜1提示为保护因素；优点是省时、省力、样本量需求较小、尤其适用于罕见病（如口腔癌、唇腭裂）及潜伏期长疾病的病因探索；缺点是易受回忆偏倚和选择偏倚影响，且不能直接计算发病率及确定因果时间顺序。\n【临床意义/易混对比】与队列研究（由“因”及“果”的前瞻/回顾性随访、直接计算RR与发病率）方向相反，常用于口腔癌吸烟饮酒、嚼槟榔等危险因素的初步筛选与验证。",
+      "questions": [
+        {
+          "id": "Q-08-GXMU-2025-T-5438a5e0",
+          "schoolId": "08-GXMU",
+          "schoolName": "广西医科大学",
+          "year": 2025,
+          "raw": "病例对照研究（case-control study）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2024-T-5438a5e0",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2024,
+          "raw": "病例对照研究（case-control study）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-09-GZMU-2021-T-5438a5e0",
+          "schoolId": "09-GZMU",
+          "schoolName": "广州医科大学",
+          "year": 2021,
+          "raw": "病例对照研究（case-control study）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-da900813",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "龋失补指数",
+      "matchRule": "exact_canonical_term",
+      "freq": 3,
+      "schoolCount": 3,
+      "latestYear": 2023,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心定义】龋失补指数（DMF index）是国际通用的龋病流行病学综合评价体系，通过统计受检个体或人群口腔中因龋导致的龋坏（D，Decayed）、因龋缺失（M，Missing）及因龋充填（F，Filled）三类状态的总和，定量反映既往和当前的累计患龋程度。\n【关键特征/机制】1. 包括以“牙”为单位的DMFT（恒牙）/dmft（乳牙）及以“牙面”为单位的DMFS（恒牙面）/dmfs（乳牙面）；2. 仅统计因龋病造成的缺失与充填，因外伤、正畸减数、牙周病拔除或窝沟封闭的牙齿不计入M或F；3. 不可逆累计，随年龄增长只增不减。\n【临床意义/易混对比】DMFS较DMFT更敏感（能反映单颗牙多面受累及短期干预变化），常用于防龋临床试验；DMFT更简便快捷，广泛用于大规模流行病学调查。",
+      "questions": [
+        {
+          "id": "Q-27-NTU-2023-T-aed668d3",
+          "schoolId": "27-NTU",
+          "schoolName": "南通大学",
+          "year": 2023,
+          "raw": "龋失补指数（DMF）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-43-TJU-2021-T-040bb91b",
+          "schoolId": "43-TJU",
+          "schoolName": "同济大学",
+          "year": 2021,
+          "raw": "龋失补指数（DMF index）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-17-HUCM-2019-T-040bb91b",
+          "schoolId": "17-HUCM",
+          "schoolName": "湖南中医药大学",
+          "year": 2019,
+          "raw": "龋失补指数（DMF index）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-aeaa7b86",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "龋失补牙数指数",
+      "matchRule": "exact_canonical_term",
+      "freq": 3,
+      "schoolCount": 3,
+      "latestYear": 2025,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心定义】龋失补牙数指数（Decayed, Missing, and Filled Teeth index，DMFT/dmft）是口腔流行病学中用于衡量恒牙（大写DMFT）或乳牙（小写dmft）既往及现存龋病严重程度的经典累计指标，等于受检者口腔中龋坏牙数（D/d）、因龋缺失牙数（M/m）和因龋充填牙数（F/f）之和。\n【关键特征/机制】1. 恒牙DMFT通常以28颗或32颗牙为计算基数，乳牙dmft以20颗牙为基数；2. 同一颗牙既龋坏又充填时仅计入D（不重复计数）；3. 人群平均DMFT称为“龋均”，是WHO全球口腔健康监测最核心的基准指标。\n【临床意义/易混对比】能客观反映终身累计患龋水平，但在低龋流行人群中易呈偏态分布，常需联合显著性龋均指数（SiC）共同评估高危人群。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2025-T-791ef01c",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2025,
+          "raw": "龋失补牙数指数（Decayed, Missing, and Filled Teeth index，DMFT）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-26-NKU-2022-T-791ef01c",
+          "schoolId": "26-NKU",
+          "schoolName": "南开大学",
+          "year": 2022,
+          "raw": "龋失补牙数指数（Decayed, Missing, and Filled Teeth index，DMFT）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-14-HBMU-2014-T-791ef01c",
+          "schoolId": "14-HBMU",
+          "schoolName": "河北医科大学",
+          "year": 2014,
+          "raw": "龋失补牙数指数（Decayed, Missing, and Filled Teeth index，DMFT）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-51381694",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "口腔健康调查",
+      "matchRule": "exact_canonical_term",
+      "freq": 2,
+      "schoolCount": 2,
+      "latestYear": 2023,
+      "earliestYear": 2020,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】口腔健康调查（oral health survey）是指运用口腔流行病学原理和方法，有计划、有组织地收集特定人群口腔疾病分布、口腔健康状况、相关危险因素及防治需求资料的横断面现场调查活动。\n【关键特征/机制】按WHO《口腔健康调查基本方法》，常规包括调查设计、抽样（如多阶段分层整群抽样、捷径调查）、标准检查者一致性检验（Kappa值≥0.80）、现场临床检查与问卷调查、数据整理与统计分析；常用标准年龄组为5岁、12岁、15岁、35～44岁及65～74岁。\n【临床意义/易混对比】其核心价值在于摸清人群口腔疾病基线流行特征、制定公共卫生口腔保健规划、合理分配卫生资源及定期评价防治项目成效（如我国全国口腔健康流行病学调查）。",
+      "questions": [
+        {
+          "id": "Q-15-HENU-2023-T-e7d3316e",
+          "schoolId": "15-HENU",
+          "schoolName": "河南大学",
+          "year": 2023,
+          "raw": "口腔健康调查（oral health survey）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-50-ZCMU-2020-T-e7d3316e",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2020,
+          "raw": "口腔健康调查（oral health survey）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-8e745c5a",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "显著性龋均指数",
+      "matchRule": "exact_canonical_term",
+      "freq": 2,
+      "schoolCount": 1,
+      "latestYear": 2027,
+      "earliestYear": 2026,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心定义】显著性龋均指数（Significant Caries Index，SiC），又称重点龋均指数，是由Bratthall于2000年提出的口腔流行病学指标，定义为将受检人群按个体龋失补牙数（DMFT）由高到低排序后，患龋最严重的前1/3人群的平均DMFT值。\n【关键特征/机制】1. 计算步骤：统计群体每人的DMFT → 按数值从高到低排序 → 截取最高的1/3个体 → 计算这部分人群的均值即为SiC；2. 提出背景：随着全球防龋措施普及，许多地区群体总龋均已降至较低水平，但龋病呈高度偏态分布（少数高危人群集中了大部分龋齿），单纯看总体平均DMFT会掩盖高危群体的严峻患龋状况。\n【临床意义/易混对比】SiC与传统整体龋均（mean DMFT）互补使用，能够精准识别龋病高危群体，为卫生行政部门制定高危人群靶向防龋策略（如重点窝沟封闭与氟化物干预）提供科学依据。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2027-T-9acd323a",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2027,
+          "raw": "显著性龋均指数（Significant Caries Index，SiC）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2026-T-9acd323a",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2026,
+          "raw": "显著性龋均指数（Significant Caries Index，SiC）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-8223fca8",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "横断面研究",
+      "matchRule": "exact_canonical_term",
+      "freq": 2,
+      "schoolCount": 2,
+      "latestYear": 2026,
+      "earliestYear": 2011,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】横断面研究（cross-sectional study，又称现况调查或患病率调查）是指在特定时间点或较短时间段内，对特定范围人群中某种口腔疾病或健康状态及其相关因素的分布情况同时进行调查研究的描述性流行病学方法。\n【关键特征/机制】就像拍摄一张人群健康的“快照”，主要获得患病率（如患龋率、牙周病患病率）及暴露分布资料，可初步提出病因假设并发现高危人群；但因暴露与结局同时测量，一般难以确定二者的时间先后顺序与因果关系。\n【临床意义/易混对比】全国口腔健康流行病学调查即典型的横断面研究；需与纵向研究（队列研究，追踪随访测发病率）及病例对照研究相区分。",
+      "questions": [
+        {
+          "id": "Q-49-XZMU-2026-T-6675176c",
+          "schoolId": "49-XZMU",
+          "schoolName": "徐州医科大学",
+          "year": 2026,
+          "raw": "横断面研究（cross-sectional study）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2011-T-06e9b188",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2011,
+          "raw": "横断面研究（cross-sectional study，又称现况调查）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-488372b1",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "简化口腔卫生指数",
+      "matchRule": "exact_canonical_term",
+      "freq": 2,
+      "schoolCount": 1,
+      "latestYear": 2017,
+      "earliestYear": 2012,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心定义】简化口腔卫生指数（simplified oral hygiene index，OHI-S）是Greene和Vermillion提出的用于快速评估个体或人群口腔卫生状况的流行病学指数，由简化软垢指数（DI-S）和简化牙石指数（CI-S）两项之和构成。\n【关键特征/机制】1. 仅检查全口6个代表性指数牙面：16、11、26、31的唇/颊面，以及36、46的舌面（无第一磨牙时用第二磨牙替代）；2. DI-S和CI-S均按覆盖牙面面积分为0～3分（0=无，1=≤1/3，2=1/3～2/3，3=>2/3；CI-S中2分含龈下点状牙石，3分含龈下连续带状牙石）；3. OHI-S = DI-S + CI-S，总分范围0～6分。\n【临床意义/易混对比】较传统OHI（需查12个牙面）大幅节省检查时间且重复性好，广泛用于大规模人群口腔健康流行病学调查及口腔卫生宣教效果评价。",
+      "questions": [
+        {
+          "id": "Q-37-SCU-2017-T-47e40ad7",
+          "schoolId": "37-SCU",
+          "schoolName": "四川大学",
+          "year": 2017,
+          "raw": "简化口腔卫生指数（simplified oral hygiene index，OHI-S）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-37-SCU-2012-T-47e40ad7",
+          "schoolId": "37-SCU",
+          "schoolName": "四川大学",
+          "year": 2012,
+          "raw": "简化口腔卫生指数（simplified oral hygiene index，OHI-S）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-fcc0c747",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "龋失补牙面指数",
+      "matchRule": "exact_canonical_term",
+      "freq": 2,
+      "schoolCount": 2,
+      "latestYear": 2016,
+      "earliestYear": 2010,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心定义】龋失补牙面指数（decayed, missing, and filled surfaces，DMFS/dmfs）是以单个牙面为统计单位的龋病流行病学指标，等于受检者口腔中因龋坏（D/d）、因龋缺失（M/m）和因龋充填（F/f）的牙面总数之和。\n【关键特征/机制】1. 计算标准：前牙按4个面（近中、远中、唇、舌面），后牙按5个面（近中、远中、颊、舌、𬌗面）计算；28颗恒牙共128个牙面（32颗恒牙共148个牙面），20颗乳牙共88个牙面；2. 因龋拔除的1颗后牙通常按5个面（或4个面，依研究标准）计入M，前牙按4个面计入M。\n【临床意义/易混对比】较DMFT（以整颗牙为单位）具有更高的灵敏度和精细度，能反映同一颗牙多个牙面的进展情况，因此特别适用于防龋药物、含氟牙膏或窝沟封闭剂等临床对照试验的疗效评价。",
+      "questions": [
+        {
+          "id": "Q-48-XJMU-2016-T-bff35085",
+          "schoolId": "48-XJMU",
+          "schoolName": "新疆医科大学",
+          "year": 2016,
+          "raw": "龋失补牙面指数（decayed, missing, and filled surfaces，DMFS）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-39-SMU-2010-T-bff35085",
+          "schoolId": "39-SMU",
+          "schoolName": "南方医科大学",
+          "year": 2010,
+          "raw": "龋失补牙面指数（decayed, missing, and filled surfaces，DMFS）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-52c2aec0",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "龋病发病率",
+      "matchRule": "exact_canonical_term",
+      "freq": 2,
+      "schoolCount": 2,
+      "latestYear": 2025,
+      "earliestYear": 2022,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】龋病发病率（caries incidence rate）是指在规定的一段观察时间内（通常为1年或数年），特定受检人群中新发生龋病的人数（或新发龋牙数/龋面数）占同期观察人群总数的比例。\n【关键特征/机制】计算公式为：龋病发病率 =（一定时期内新发生龋病人数 / 同期观察总人数）×100%（或以人年为分母计算发病密度），必须通过纵向追踪随访（至少前后两次口腔检查）获得。\n【临床意义/易混对比】发病率反映龋病发生的动态速度与新发风险，是评价防龋措施（如饮水加氟、局部涂氟、窝沟封闭）保护效果及开展病因研究的核心动态指标，需与横断面静态指标“患龋率”严格区分。",
+      "questions": [
+        {
+          "id": "Q-07-FDU-2025-T-56e372b4",
+          "schoolId": "07-FDU",
+          "schoolName": "复旦大学",
+          "year": 2025,
+          "raw": "龋病发病率（caries incidence rate）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2022-T-b252a96f",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2022,
+          "raw": "龋病发病率（incidence of dental caries）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-e02953ae",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "Meta分析",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2018,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】Meta分析（meta-analysis），又称荟萃分析，是循证医学中对多个具有相同研究目的、相互独立的临床研究结果进行系统检索、严格质量评价并应用统计学方法定量合并分析的二次研究方法。\n【关键特征/机制】1. 通过扩大样本量显著提高统计检验效能，解决单个小样本研究结果不一致或效力不足的问题；2. 核心步骤包括确定临床问题（PICO）、全面文献检索、纳入排除筛选、偏倚风险评估、异质性检验（I²、Q检验）、效应量合并（森林图）及发表偏倚评估（漏斗图）。\n【临床意义/易混对比】基于高质量随机对照试验（RCT）的系统评价与Meta分析处于循证医学证据金字塔的顶端（Ⅰa级证据），广泛用于指导口腔种植、颌面肿瘤综合治疗及正畸方案的临床决策。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2018-T-ddf41fbd",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2018,
+          "raw": "Meta分析（meta-analysis）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-487c4dd5",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "一级预防",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2020,
+      "earliestYear": 2020,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】一级预防（primary prevention，又称病因预防）是指在口腔疾病尚未发生之前，针对致病因子和危险因素采取的主动性预防措施，以防止疾病的发生。\n【关键特征/机制】涵盖促进健康（口腔健康教育、合理营养、戒烟限酒、定期口腔检查）和特殊防护（全身或局部使用氟化物防龋、窝沟封闭、有效刷牙与菌斑控制、防止外伤戴运动护齿器等）两个层面。\n【临床意义/易混对比】在三级预防体系中，一级预防是最积极、最经济、效果最根本的防线；二级预防侧重“早发现、早诊断、早治疗”（如早期充填、龈上洁治），三级预防侧重“防止功能丧失与康复修复”（如根管治疗、义齿修复）。",
+      "questions": [
+        {
+          "id": "Q-37-SCU-2020-T-95c72fec",
+          "schoolId": "37-SCU",
+          "schoolName": "四川大学",
+          "year": 2020,
+          "raw": "一级预防（primary prevention）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-83bf84a6",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "临床牙周指数",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2013,
+      "earliestYear": 2013,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心定义】临床牙周指数（clinical periodontal index，常涵盖Russell牙周指数PI、Ramfjord牙周病指数PDI及WHO社区牙周指数CPI等）是口腔流行病学与临床研究中，将牙龈炎症、牙周袋深度、附着丧失及牙槽骨吸收等牙周健康/病变状态转化为标准化定量分值的评价工具。\n【关键特征/机制】1. 常用代表指数：Russell牙周指数（PI，0～8分，不需探诊袋深，侧重流行病学估算）、Ramfjord牙周病指数（PDI，仅查16、21、24、36、41、44六颗代表牙，同时记录龈炎与附着丧失）、WHO社区牙周指数（CPI，使用CPI探针检查6个区段指数牙，0=健康、1=探诊出血、2=牙石、3=浅袋4～5 mm、4=深袋≥6 mm）；2. 评分客观可重复，便于纵向随访与跨人群比较。\n【临床意义/易混对比】临床个体诊疗中需结合全口6位点探诊深度（PD）、临床附着丧失（CAL）及探诊出血（BOP）精细评估；而大规模人群调查则首选简化高效的CPI或PDI指数。",
+      "questions": [
+        {
+          "id": "Q-37-SCU-2013-T-eba8db81",
+          "schoolId": "37-SCU",
+          "schoolName": "四川大学",
+          "year": 2013,
+          "raw": "临床牙周指数（clinical periodontal index）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-967fb37f",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "发病率",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2024,
+      "earliestYear": 2024,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】发病率（incidence）是指在一定观察时期内，特定暴露或观察人群中某疾病新发病例数与同期该人群平均人口数（或暴露人时数）之比，用于衡量疾病发生的频率与速度。\n【关键特征/机制】公式：发病率 =（一定期间内某病新病例数 / 同期平均人口数）×K（K常为100%、1000‰等）。分子仅为“新发病例”，分母为同期有发病风险的“暴露人群”，必须通过纵向追踪研究获得。\n【临床意义/易混对比】发病率反映疾病动态发展趋势、病因关联强度及一级预防措施的实际效果，不受病程长短影响，与静态存量指标“患病率”存在本质区别。",
+      "questions": [
+        {
+          "id": "Q-22-LZU-2024-T-2530481e",
+          "schoolId": "22-LZU",
+          "schoolName": "兰州大学",
+          "year": 2024,
+          "raw": "发病率（incidence）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-5d406ce3",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "发病率与患病率",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2021,
+      "earliestYear": 2021,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心定义】发病率（incidence rate）是指在一定时期内（通常为1年），某特定暴露人群中**新发生**某种疾病（如新发龋齿）的病例数与同期该人群暴露人口数之比；患病率（prevalence rate）是指在某一特定时间点或时期内，某人群中**现患**某种疾病（包括新旧病例之和）的总人数与该人群总人口数之比。\n【关键特征/机制】1. 发病率分子仅计“新发病例”，分母须为观察期初未患该病的易感暴露人群，反映疾病发生的速度与风险（动态指标）；2. 患病率分子包含“所有现存的新旧病例”，由横断面调查获得，反映疾病在某一时点的流行广度与负荷（静态指标）；3. 在疾病稳定状态下，近似满足公式：**患病率 ≈ 发病率 × 平均病程**。\n【临床意义/易混对比】口腔流行病学中，龋病、牙周炎等慢性病病程极长，横断面调查测得的“患龋率”属于患病率；而评价某项防龋干预措施（如窝沟封闭）2年内减少了多少新发龋，则必须使用发病率（龋病发病率）。",
+      "questions": [
+        {
+          "id": "Q-52-ZZU-2021-T-0961bd45",
+          "schoolId": "52-ZZU",
+          "schoolName": "郑州大学",
+          "year": 2021,
+          "raw": "发病率与患病率（incidence and prevalence）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-372a807f",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "口腔流行病学",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】口腔流行病学（oral epidemiology）是运用流行病学的原则、基本原理与研究方法，研究人群中口腔疾病（如龋病、牙周病、口腔癌、错𬌗畸形等）及口腔健康状态的分布规律、影响因素，并探索防治策略与评价预防措施效果的学科。\n【关键特征/机制】核心研究方法包括描述性研究（横断面调查、常规资料分析、纵向研究）、分析性研究（病例对照研究、队列研究）及实验性研究（随机对照临床试验RCT、社区干预试验）。\n【临床意义/易混对比】口腔流行病学是口腔预防医学的基石与方法学工具，为揭示口腔疾病病因、掌握人群疾病谱演变、制定国家口腔公共卫生政策及循证口腔医学提供科学依据。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2014-T-c36db853",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2014,
+          "raw": "口腔流行病学（oral epidemiology）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-679a3ff8",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "患病率",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2025,
+      "earliestYear": 2025,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】患病率（prevalence，又称现患率）是指在特定时间点（时点患病率）或特定较短时间段内（期间患病率），特定受检人群中患有某种疾病的新、旧病例总数占同期受检总人数的比例。\n【关键特征/机制】公式：患病率 =（某时点/时期现患某病总人数 / 受检总人数）×100%。分子涵盖所有现存病例（不论发病早晚），受疾病发病率与病程长短（愈合或死亡速度）双重影响，通过横断面调查获得。\n【临床意义/易混对比】口腔疾病（如龋病、慢性牙周炎）多为慢性病、病程长，患病率远高于发病率；该指标直接反映人群当前的口腔疾病负担，用于卫生规划与医疗资源配置。",
+      "questions": [
+        {
+          "id": "Q-17-HUCM-2025-T-9f6b9b74",
+          "schoolId": "17-HUCM",
+          "schoolName": "湖南中医药大学",
+          "year": 2025,
+          "raw": "患病率（prevalence）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-3ae433d6",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "抽样调查",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2020,
+      "earliestYear": 2020,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】抽样调查（sampling survey）是指按照随机化原则，从研究总体中抽取一部分具有代表性的个体组成样本进行检查或问卷调查，并用样本统计量推断总体特征的非全面流行病学调查方法。\n【关键特征/机制】常用随机抽样方法包括单纯随机抽样、系统抽样、分层抽样、整群抽样及多阶段抽样（全国口腔健康流行病学调查常采用多阶段分层等容量随机抽样）；关键质量控制在于保证样本代表性、合理计算样本量及控制抽样误差与无应答偏倚。\n【临床意义/易混对比】相较于普查，抽样调查省时省力、成本低、易控制检查质量（便于标准一致性检验），适用于大范围人群口腔健康状况评估；但对于极罕见口腔疾病不适用。",
+      "questions": [
+        {
+          "id": "Q-38-SUDA-2020-T-eba73167",
+          "schoolId": "38-SUDA",
+          "schoolName": "苏州大学",
+          "year": 2020,
+          "raw": "抽样调查（sampling survey）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-dad09cd7",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "标准误",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2025,
+      "earliestYear": 2025,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】标准误（standard error，SE），又称均数标准误（SEM），是指由于抽样误差所致、反复随机抽样所得样本统计量（最常用为样本均数）围绕总体参数的离散程度指标，计算公式为 SE = S / √n（S为样本标准差，n为样本量）。\n【关键特征/机制】1. 反映样本均数估计总体均数的精确度（抽样误差大小）：标准误越小，说明样本均数越接近总体真实均数，估计越可靠；2. 增大样本量n可有效减小标准误，但不能减小反映个体变异程度的标准差S；3. 是计算总体均数置信区间（如95%CI = x̄ ± 1.96×SE）及进行t检验的基础。\n【临床意义/易混对比】在口腔临床科研论文阅读和撰写中，必须严格区分标准差（SD，描述样本内个体观测值之间的离散变异）与标准误（SE，描述抽样误差和均数估计的精确度），切勿混用。",
+      "questions": [
+        {
+          "id": "Q-49-XZMU-2025-T-2c39777b",
+          "schoolId": "49-XZMU",
+          "schoolName": "徐州医科大学",
+          "year": 2025,
+          "raw": "标准误（standard error，SE）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-8ae09ee3",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "牙龈指数",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2017,
+      "earliestYear": 2017,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心定义】牙龈指数（gingival index，GI）是由Löe和Silness于1963年提出的专门用于评价牙龈炎症严重程度及临床变化的经典量化指标，通过视诊牙龈色形质及轻探龈沟出血情况进行0～3级评分。\n【关键特征/机制】1. 记分标准：0分=牙龈健康正常；1分=牙龈轻度炎症，色泽略变、轻度水肿，**探诊不出血**；2分=牙龈中度炎症，红肿光亮，**探诊出血**；3分=牙龈重度炎症，明显红肿或溃疡，**有自发性出血倾向**；2. 每颗受检牙分近中唇/颊、唇/颊、远中唇/颊及舌/腭4个牙面分别计分取均值，可查全口或6颗Ramfjord指数牙。\n【临床意义/易混对比】GI操作简便、敏感度高，是评估牙龈炎患病情况及评价抗龈炎牙膏、漱口水或洁治术临床疗效的最常用金标准指数之一；需与侧重菌斑量的菌斑指数（PLI）配合使用。",
+      "questions": [
+        {
+          "id": "Q-06-DMU-2017-T-645678d5",
+          "schoolId": "06-DMU",
+          "schoolName": "大连医科大学",
+          "year": 2017,
+          "raw": "牙龈指数（gingival index，GI）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-70de1a83",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "问卷信度",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2017,
+      "earliestYear": 2017,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】\n问卷信度（questionnaire reliability）是指在口腔流行病学调查或临床研究中，使用同一问卷或量表对同一受试群体进行重复测量时，所获结果的一致性、稳定性和可靠程度。\n【关键特征/机制】\n常用评价指标：\n1. 内部一致性信度：最常用Cronbach’s α系数（一般要求α≥0.70）；\n2. 重测信度（test-retest reliability）：间隔一定时间对同一批对象复测，计算组内相关系数（ICC）或相关系数；\n3. 折半信度及评分者间信度（Kappa值）。\n【临床意义/易混对比】\n信度高是效度高的必要但不充分条件（结果稳定但未必准确反映目标概念）；需与问卷效度（validity，测量工具准确反映所要测量内容的真实程度，如内容效度、结构效度）区分。",
+      "questions": [
+        {
+          "id": "Q-50-ZCMU-2017-T-77249aaa",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2017,
+          "raw": "问卷信度（questionnaire reliability）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-d45b2dfd",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "队列研究",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2023,
+      "earliestYear": 2023,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】队列研究（cohort study，又称定群研究或随访研究）是一种由“因”及“果”的观察性流行病学研究方法，将无某病的特定人群按是否暴露于某可疑危险因素分为暴露组与非暴露组，随访观察一定时期后比较两组该病的发病率，以检验病因假设。\n【关键特征/机制】按研究方向分为前瞻性、回顾性及双向性队列研究；可直接计算暴露组与非暴露组的发病率及相对危险度（relative risk，RR）、归因危险度（AR）；时间顺序明确（先暴露后发病），无回忆偏倚，论证因果关系强度高于病例对照研究；缺点是耗时费力、成本高、易失访且不适合罕见病。\n【临床意义/易混对比】常用于验证高糖饮食与龋病、吸烟与牙周炎/口腔癌等明确因果关联，并可直接评估自然史与发病风险。",
+      "questions": [
+        {
+          "id": "Q-49-XZMU-2023-T-040b67a6",
+          "schoolId": "49-XZMU",
+          "schoolName": "徐州医科大学",
+          "year": 2023,
+          "raw": "队列研究（cohort study）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-564c98fd",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "预防性清洁术",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2023,
+      "earliestYear": 2023,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】预防性清洁术（oral prophylaxis，又称专业口腔清洁术或专业机械菌斑清除）是指由口腔专业人员采用机械方法（超声洁治、手工刮治、橡皮杯抛光及喷砂等）彻底清除牙齿表面龈上菌斑、软垢、牙石及外源性色素的临床预防操作。\n【关键特征/机制】操作目标是在不损伤牙釉质、牙骨质及牙龈软组织的前提下，使牙面达到光滑洁净状态，减少菌斑再附着，常作为窝沟封闭、专业局部涂氟前的必要准备步骤，也是牙周一级预防与维护期核心手段。\n【临床意义/易混对比】预防性清洁术主要针对牙周健康或轻度龈炎患者的龈上清洁与防病维护，需与针对牙周炎深牙周袋的治疗性龈下刮治及根面平整（SRP）相区别。",
+      "questions": [
+        {
+          "id": "Q-47-XJTU-2023-T-f1409710",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2023,
+          "raw": "预防性清洁术（oral prophylaxis）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-90612645",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "龋均",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2015,
+      "earliestYear": 2015,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】龋均（mean DMFT / mean dmft）是指在特定受检人群中，平均每人所患龋齿、因龋缺失及因龋充填的牙齿数之和，是反映人群龋病平均严重程度的核心流行病学指标。\n【关键特征/机制】计算公式为：龋均 = 受检人群DMFT（或dmft）总和 / 受检总人数；需注意分母为“受检总人数”（含无龋者），若分母仅为“患龋人数”则称为“患者龋均”。WHO以12岁儿童龋均将全球龋病流行程度分为很低（＜1.2）、低（1.2～2.6）、中（2.7～4.4）、高（4.5～6.5）和很高（＞6.5）五级。\n【临床意义/易混对比】患龋率反映“有多少人患龋”（广度），龋均反映“平均每人坏几颗牙”（深度/严重度），两者结合SiC指数可全面刻画人群龋病流行特征。",
+      "questions": [
+        {
+          "id": "Q-14-HBMU-2015-T-eb07cd2b",
+          "schoolId": "14-HBMU",
+          "schoolName": "河北医科大学",
+          "year": 2015,
+          "raw": "龋均（mean DMFT）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-2f46e4e8",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "term",
+      "title": "龋均与DMF指数",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心定义】龋均（mean DMFT/dmft）是指受检人群中平均每个人所患的龋齿、因龋失牙和因龋补牙的总牙数，计算公式为“受检人群DMFT（或dmft）总和 ÷ 受检总人数”；DMF指数则是用于记录恒牙龋坏（D）、因龋缺失（M）和因龋充填（F）累计情况的流行病学指标体系（包括按牙计的DMFT和按牙面计的DMFS）。\n【关键特征/机制】1. 龋均以人群均数为单位，反映群体患龋的整体严重程度（如WHO将12岁儿童龋均作为衡量国家或地区龋病流行等级的标准：<1.2为很低，1.2～2.6为低，2.7～4.4为中等，4.5～6.5为高，>6.5为很高）；2. DMF指数为个体累计值，乳牙以小写dmf表示。\n【临床意义/易混对比】需与“患龋率（患龋人数÷受检人数×100%）”区分：患龋率反映“有多少人得龋齿”，龋均反映“平均每人有几颗龋失补牙”，两者联用才能全面刻画人群龋病流行特征。",
+      "questions": [
+        {
+          "id": "Q-52-ZZU-2014-T-10fcb169",
+          "schoolId": "52-ZZU",
+          "schoolName": "郑州大学",
+          "year": 2014,
+          "raw": "龋均与DMF指数（mean DMFT/dmft and DMF index）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-4ee88b87",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "口腔健康调查问卷的作用",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2016,
+      "earliestYear": 2016,
+      "crossSubjects": [],
+      "aspects": [
+        "作用/意义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔健康调查问卷在流行病学调查与公共卫生实践中的核心作用。\n【分点作答】\n1. 获取临床检查无法直接测量的主客观背景资料：\n   系统收集受检者的年龄、性别、民族、城乡分布、受教育程度、家庭经济状况及医保类型等社会人口学信息，为分层统计与健康公平性分析提供依据。\n2. 调查口腔健康知识、态度与行为（KAP）状况：\n   全面掌握人群刷牙频次与方法、含氟牙膏使用率、甜食甜饮摄入习惯、吸烟饮酒及嚼槟榔行为、定期口腔检查习惯等，识别口腔疾病的行为危险因素。\n3. 评估主观口腔健康感受与生活质量：\n   了解受检者自我评价的牙痛、牙龈出血、咀嚼受限、美观困扰及社交影响（口腔健康相关生活质量），弥补纯临床客观指标（如DMFT、CPI）的不足。\n4. 反映口腔卫生服务利用度与潜在需求：\n   调查人群过去12个月口腔就诊率、就诊机构选择、未就医障碍（费用、恐惧、交通等）及满意度，指导政府优化口腔医疗资源配置与医保政策。\n5. 评估口腔健康教育与促进项目的干预效果：\n   通过干预前后问卷对比，定量衡量口腔健康知识知晓率与良好卫生行为形成率的提升幅度，为调整公共卫生策略提供循证依据。\n【高频扩展/易混辨析】临床口腔检查回答“人群得了什么病、有多重”，而调查问卷回答“为什么得病、群众怎么看、服务够不够”，二者缺一不可。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2016-E-f43669fe",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2016,
+          "raw": "试述口腔健康调查问卷的作用。",
+          "aspects": [
+            "作用/意义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-152f6e9a",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "口腔健康问卷调查的应用范围",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2025,
+      "earliestYear": 2025,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔健康问卷调查的主要应用范围及标准化实施方法。\n【分点作答】\n1. 口腔健康问卷调查的应用范围：\n   （1）了解人群口腔健康知识、态度与行为（KAP调查）：如刷牙频率、含氟牙膏使用、甜食摄入、吸烟饮酒、就医习惯等。\n   （2）评估人群主观口腔健康状况与生活质量：如自我评价牙痛、牙龈出血、口干、咀嚼困难及口腔健康相关生活质量（OHRQoL，如OHIP-14量表）。\n   （3）调查社会人口学特征与危险因素：收集年龄、性别、受教育程度、家庭经济收入、医疗保险覆盖及口腔疾病相关暴露史。\n   （4）评估口腔卫生服务利用与需求：了解过去1年就诊率、未就诊原因、对社区口腔保健项目的满意度及支付意愿。\n   （5）评价口腔健康教育与口腔健康促进项目干预前后的知信行改善效果。\n2. 口腔健康问卷调查的方法：\n   （1）按调查方式分类：\n       ①面对面访问调查（面访法）：由经统一培训的调查员逐题询问并填写，应答率高、理解准确，适合儿童、老年人及文化程度偏低者，但成本高、需防范调查员偏倚；\n       ②自填式问卷调查：受访者自行阅读填写（含现场发放集中回收、邮寄问卷及网络电子问卷），匿名性好、成本低、效率高，适合大样本及敏感问题，但对文化程度有要求且邮寄/网调回收率偏低；\n       ③电话调查：快捷经济，但仅限简短问卷且易遗漏无电话群体。\n   （2）问卷设计与质控要点：遵循目的明确、语言通俗无诱导性、逻辑跳转清晰、先易后难原则；正式调查前须行预调查（测试信度与效度），培训统一调查员口径，调查后及时核查漏项与逻辑错误。\n【高频扩展/易混辨析】WHO《口腔健康调查基本方法》（第5版）附有标准化的成人与儿童口腔健康问卷，临床常与现场临床口腔检查同步开展以实现主客观结合。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2025-E-ea8722fa",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2025,
+          "raw": "试述口腔健康问卷调查的应用范围。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-6342cada",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "口腔健康问卷调查的方法",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2018,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔健康问卷调查的主要应用范围及标准化实施方法。\n【分点作答】\n1. 口腔健康问卷调查的应用范围：\n   （1）了解人群口腔健康知识、态度与行为（KAP调查）：如刷牙频率、含氟牙膏使用、甜食摄入、吸烟饮酒、就医习惯等。\n   （2）评估人群主观口腔健康状况与生活质量：如自我评价牙痛、牙龈出血、口干、咀嚼困难及口腔健康相关生活质量（OHRQoL，如OHIP-14量表）。\n   （3）调查社会人口学特征与危险因素：收集年龄、性别、受教育程度、家庭经济收入、医疗保险覆盖及口腔疾病相关暴露史。\n   （4）评估口腔卫生服务利用与需求：了解过去1年就诊率、未就诊原因、对社区口腔保健项目的满意度及支付意愿。\n   （5）评价口腔健康教育与口腔健康促进项目干预前后的知信行改善效果。\n2. 口腔健康问卷调查的方法：\n   （1）按调查方式分类：\n       ①面对面访问调查（面访法）：由经统一培训的调查员逐题询问并填写，应答率高、理解准确，适合儿童、老年人及文化程度偏低者，但成本高、需防范调查员偏倚；\n       ②自填式问卷调查：受访者自行阅读填写（含现场发放集中回收、邮寄问卷及网络电子问卷），匿名性好、成本低、效率高，适合大样本及敏感问题，但对文化程度有要求且邮寄/网调回收率偏低；\n       ③电话调查：快捷经济，但仅限简短问卷且易遗漏无电话群体。\n   （2）问卷设计与质控要点：遵循目的明确、语言通俗无诱导性、逻辑跳转清晰、先易后难原则；正式调查前须行预调查（测试信度与效度），培训统一调查员口径，调查后及时核查漏项与逻辑错误。\n【高频扩展/易混辨析】WHO《口腔健康调查基本方法》（第5版）附有标准化的成人与儿童口腔健康问卷，临床常与现场临床口腔检查同步开展以实现主客观结合。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2018-E-81d64035",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2018,
+          "raw": "试述口腔健康问卷调查的方法。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-4bec43f8",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "口腔预防医学中的纵向研究？简述其特点及应用",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2022,
+      "earliestYear": 2022,
+      "crossSubjects": [],
+      "aspects": [
+        "定义/概念",
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔预防医学中纵向研究（longitudinal study）的定义、核心特点及应用场景。\n【分点作答】\n1. 概念：\n   纵向研究又称追踪研究，是指在一段较长的时期内（数月至数年甚至数十年），对同一固定研究人群定期进行多次重复观察和检查，以动态监测口腔疾病（如龋病、牙周病）的发生、发展、转归及影响因素变化趋势的流行病学研究方法。\n2. 核心特点：\n   （1）动态连续性：对同一批研究对象在不同时间点重复测量，能清晰刻画疾病的自然史（如早期釉质脱矿斑如何进展为龋洞或再矿化静止）。\n   （2）可直接计算发病率：准确测量一定时期内新发龋牙数/龋面数或新发附着丧失，克服横断面研究仅能测静态患病率的局限。\n   （3）因果时间顺序明确：暴露因素在前、疾病结局在后，回忆偏倚极小，病因推断效力强。\n   （4）局限性：随访周期长、人力物力投入大、组织管理难度高，易出现研究对象失访（失访偏倚）以及长期检查中检查者标准漂移。\n3. 主要应用：\n   （1）研究口腔疾病的自然发展史及预后规律（如乳牙龋对恒牙患龋的预测、牙龈炎向牙周炎演变规律）；\n   （2）动态评估人群口腔疾病发病率及危险因素（队列研究验证吸烟与牙周炎、高糖饮食与龋病的因果关系）；\n   （3）长期评价口腔预防干预项目（如窝沟封闭多年保留率与防龋率、社区饮水/涂氟防龋效果）的真实保护效力。\n【高频扩展/易混辨析】对比记忆：横断面研究是“单时点快照，测患病率”；纵向研究是“多时点录像，测发病率与自然史”。",
+      "questions": [
+        {
+          "id": "Q-47-XJTU-2022-E-cb0bc0f5",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2022,
+          "raw": "什么是口腔预防医学中的纵向研究？简述其特点及应用。",
+          "aspects": [
+            "定义/概念",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-486c02fe",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "口腔颌面部恶性肿瘤(癌症)的三级预防",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2022,
+      "earliestYear": 2022,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔颌面部恶性肿瘤（以口腔癌为代表）的三级预防体系。\n【分点作答】\n1. 一级预防（病因预防——防发生）：\n   针对已知致癌因素采取干预措施，从源头降低发病风险：①戒烟、限酒、戒除咀嚼槟榔；②及时去除口腔内残根、残冠、锐利牙尖及不良修复体等慢性机械刺激源；③避免长期烈日暴晒（预防下唇癌及颌面部皮肤癌），减少职业性致癌化学物及电离辐射暴露；④接种HPV疫苗预防高危型HPV相关口咽癌；⑤保持均衡膳食（足量新鲜蔬果与维生素）与良好口腔卫生。\n2. 二级预防（临床前/早期预防——早发现、早诊断、早治疗）：\n   （1）重点人群与癌前病损管理：对长期烟酒槟榔嗜好者及中老年高危人群定期开展口腔黏膜筛查；对口腔白斑、红斑、口腔黏膜下纤维性变、慢性盘状红斑狼疮及糜烂型扁平苔藓等潜在恶性疾患积极干预并严密随访。\n   （2）强化早期警示教育：发现口腔内持续＞2周不愈的溃疡、黏膜硬结或迅速增大的肿物、自发出血、颈部无痛性硬结淋巴结等信号，立即就医行组织活检确诊。\n   （3）早期规范根治：力争在早期（Ⅰ～Ⅱ期）实施根治性手术或综合治疗，显著提升5年生存率。\n3. 三级预防（临床后康复预防——防复发、防残、促康复）：\n   （1）防止复发与转移：制定个体化多学科综合治疗（MDT，手术联合放化疗/免疫/靶向治疗），定期影像学与临床随访。\n   （2）缺损修复与功能康复：同期或二期行血管化游离皮瓣/骨肌皮瓣移植、颌面赝复体及种植修复，结合吞咽、语音及张口康复训练，重建外貌与口颌功能。\n   （3）防治治疗并发症（如放射性颌骨坏死、口干、淋巴水肿），提供心理支持与晚期姑息止痛照护，全面提高生活质量。\n【高频扩展/易混辨析】回答三级预防题务必清晰标出“一级（病因预防）、二级（三早预防）、三级（康复防残预防）”三大层级，每级既要有核心原则又要有具体口腔措施。",
+      "questions": [
+        {
+          "id": "Q-35-SXMU-2022-E-994724de",
+          "schoolId": "35-SXMU",
+          "schoolName": "山西医科大学",
+          "year": 2022,
+          "raw": "试述口腔颌面部恶性肿瘤（癌症）的三级预防。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-19148fe9",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "牙周病预防的目的和措施",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2019,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "作用/意义",
+        "预防/注意事项"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】牙周病的一级预防、二级预防与三级预防核心目标及具体措施。\n【分点作答】\n1. 一级预防（病因预防——在牙周组织健康或发生病损前阻止疾病发生）：\n   （1）目标：减少和消除菌斑微生物等始动因子与危险因素，维护牙周健康。\n   （2）措施：开展口腔健康教育与促进；指导掌握正确刷牙方法（如改良Bass刷牙法）及邻面清洁工具（牙线、牙间隙刷、冲牙器）有效自我控制菌斑；养成良好习惯（戒烟、均衡营养、控制血糖）；定期口腔检查与专业预防性洁治，消除不良修复体及食物嵌塞等局部促进因素。\n2. 二级预防（三早预防——早发现、早诊断、早治疗，阻止牙龈炎进展为牙周炎或控制轻中度牙周炎进展）：\n   （1）目标：清除已形成的菌斑、牙石及病变组织，减轻炎症、控制附着丧失。\n   （2）措施：牙周筛查与早期诊断（CPI检查、牙周探诊及X线片）；实施牙周基础治疗（龈上洁治、龈下刮治与根面平整SRP、松牙固定、调𬌗、局部/全身辅助抗菌药物）；必要时行牙周翻瓣术、引导组织再生术（GTR）等牙周手术消除深牙周袋。\n3. 三级预防（康复与防残预防——最大限度保存患牙、重建功能、防止复发）：\n   （1）目标：恢复因重度牙周炎丧失的咀嚼、美观及发音功能，防止牙齿进一步丧失与病情复发。\n   （2）措施：拔除无保留价值的极度松动患牙以保护邻牙及剩余牙槽骨；对缺牙区行规范义齿修复（固定桥、可摘局部义齿或牙周稳定后的种植修复）重建稳定咬合关系；建立终身规律的牙周支持治疗（SPT/维护期治疗），每3～6个月定期复查监测菌斑与探诊深度。\n【高频扩展/易混辨析】牙周病预防的根本贯穿三级的是“菌斑控制”，其中一级侧重“防发病（刷牙/戒烟/洁治）”，二级侧重“治早病/止进展（洁治/SRP/手术）”，三级侧重“保功能/防复发（拔无法保留牙+修复+终身SPT）”。",
+      "questions": [
+        {
+          "id": "Q-09-GZMU-2019-E-0ae78548",
+          "schoolId": "09-GZMU",
+          "schoolName": "广州医科大学",
+          "year": 2019,
+          "raw": "简述牙周病预防的目的和措施。",
+          "aspects": [
+            "预防/注意事项",
+            "作用/意义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-493afacf",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "龋病流行病学常用指数及其含义",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2018,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "定义/概念"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n龋病流行病学调查最常用的五大经典指数及其准确统计含义。\n【分点作答】\n1. 患龋率（caries prevalence）：指在调查期间某特定人群中患龋病的人数占受检总人数的百分比，反映人群龋病流行广度（患龋率 = 患龋人数 / 受检总人数 × 100%）。\n2. 龋病发病率（caries incidence）：指在规定时间段（通常为1年）内，某人群中新发生龋病的频率，反映龋病发展速度与新发风险。\n3. 龋均（DMFT / dmft）：指受检人群中平均每人患龋牙（D/d）、因龋失牙（M/m）和因龋充填牙（F/f）的牙数总和。大写DMFT用于恒牙列，小写dmft用于乳牙列，综合反映个体及群体既往与现存龋病严重程度。\n4. 龋面均（DMFS / dmfs）：指受检人群中平均每人患龋、因龋失牙及因龋充填的牙面总数（每个前牙计4个面、后牙计5个面），比DMFT更敏感、精细地反映龋损累及范围。\n5. 显著性龋均指数（SiC index）：指受检人群中DMFT最高的前1/3个体的平均DMFT值，专门用于识别并聚焦龋病分布偏态中的高危人群（WHO推荐用于12岁儿童）。\n【高频扩展/易混辨析】\n此外临床常用“龋齿充填构成比 = F / (D+M+F) × 100%”来评价某地区口腔医疗服务可及性与龋病治疗覆盖率。",
+      "questions": [
+        {
+          "id": "Q-50-ZCMU-2018-E-5ac99656",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2018,
+          "raw": "简述龋病流行病学常用指数及其含义。",
+          "aspects": [
+            "定义/概念"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-e7023756",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "龋病流行病学的常用指数",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2012,
+      "earliestYear": 2012,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n龋病流行病学调查最常用的五大经典指数及其准确统计含义。\n【分点作答】\n1. 患龋率（caries prevalence）：指在调查期间某特定人群中患龋病的人数占受检总人数的百分比，反映人群龋病流行广度（患龋率 = 患龋人数 / 受检总人数 × 100%）。\n2. 龋病发病率（caries incidence）：指在规定时间段（通常为1年）内，某人群中新发生龋病的频率，反映龋病发展速度与新发风险。\n3. 龋均（DMFT / dmft）：指受检人群中平均每人患龋牙（D/d）、因龋失牙（M/m）和因龋充填牙（F/f）的牙数总和。大写DMFT用于恒牙列，小写dmft用于乳牙列，综合反映个体及群体既往与现存龋病严重程度。\n4. 龋面均（DMFS / dmfs）：指受检人群中平均每人患龋、因龋失牙及因龋充填的牙面总数（每个前牙计4个面、后牙计5个面），比DMFT更敏感、精细地反映龋损累及范围。\n5. 显著性龋均指数（SiC index）：指受检人群中DMFT最高的前1/3个体的平均DMFT值，专门用于识别并聚焦龋病分布偏态中的高危人群（WHO推荐用于12岁儿童）。\n【高频扩展/易混辨析】\n此外临床常用“龋齿充填构成比 = F / (D+M+F) × 100%”来评价某地区口腔医疗服务可及性与龋病治疗覆盖率。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2012-E-7d05256a",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2012,
+          "raw": "试述龋病流行病学的常用指数。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-0d47759a",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "龋病的常用流行病学指数,并说明年龄和牙位对龋病分布的影响",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2023,
+      "earliestYear": 2023,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n龋病五大常用流行病学指数，以及年龄与牙位对龋病分布的具体影响规律。\n【分点作答】\n1. 常用流行病学指数：\n（1）患龋率：调查人群中患龋人数占受检总人数的百分比，反映流行广度。\n（2）龋病发病率：一定时期（常为1年）内人群中新发龋病的频率。\n（3）龋均（DMFT / dmft）：受检人群人均龋、失、补牙数总和，反映严重程度。\n（4）龋面均（DMFS / dmfs）：人均龋、失、补牙面数总和，较龋均更精细敏感。\n（5）显著性龋均指数（SiC）：DMFT最高的前1/3人群的平均DMFT值，聚焦高危群体。\n2. 年龄对龋病分布的影响：\n（1）乳牙期（1～8岁）：萌出后很快患龋，患龋率随年龄迅速升高，于5～8岁达乳牙高峰，随后因乳牙替换而下降。\n（2）恒牙青少年与成年期（6～50岁）：6岁六龄齿萌出后恒牙患龋率持续上升，青少年期以窝沟龋和邻面龋为主，青年至中年期随暴露时间延长DMFT稳步增加。\n（3）老年期（≥60岁）：因牙龈退缩根面暴露及唾液减少，冠部新发龋趋缓，但“根面龋”及修复体边缘“继发龋”显著高发。\n3. 牙位对龋病分布的影响：\n（1）恒牙列患龋顺位：下颌第一磨牙最高 > 上颌第一磨牙 > 下颌第二磨牙 > 上颌第二磨牙 > 前磨牙 > 上颌前牙 > 下颌前牙（因舌下腺/下颌下腺导管开口冲刷且牙面光滑，下颌前牙患龋率最低）。\n（2）乳牙列患龋顺位：下颌乳磨牙 > 上颌乳磨牙 > 上颌乳前牙 > 下颌乳前牙（奶瓶龋时上颌乳切牙尤为高发）。\n（3）牙面分布：磨牙𬌗面窝沟最高，其次为邻面与颊舌面颈1/3。\n【高频扩展/易混辨析】\n下颌前牙虽在正常人群中患龋率最低，但在“放射性猛性龋”或“重度口干”患者中亦可广泛受累，具重要诊断提示意义。",
+      "questions": [
+        {
+          "id": "Q-47-XJTU-2023-E-692a96c0",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2023,
+          "raw": "简述龋病的常用流行病学指数，并说明年龄和牙位对龋病分布的影响。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-01119370",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U01",
+      "type": "essay",
+      "title": "龋病的预防方法",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2022,
+      "earliestYear": 2022,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】龋病一级、二级、三级预防的核心内容与具体措施。\n【分点作答】\n1. 一级预防（病因预防——在龋病发生前阻止致龋过程）：\n   （1）口腔健康教育与促进：普及防龋知识，培养良好口腔卫生习惯与低糖健康饮食结构（减少蔗糖摄入频率，提倡木糖醇等代糖）。\n   （2）有效菌斑控制：指导每日早晚正确刷牙及使用牙线清除牙菌斑。\n   （3）合理应用氟化物：推广含氟牙膏、含氟漱口液、专业局部涂氟（氟保护漆/氟化泡沫），在低氟地区开展饮水/食盐/牛奶加氟，增强牙釉质抗酸能力。\n   （4）窝沟封闭：对适龄儿童恒磨牙及乳磨牙深窝沟实施封闭，阻断窝沟龋发生。\n   （5）定期口腔检查与龋病风险评估（CRA），对高危人群加强干预。\n2. 二级预防（三早预防——早发现、早诊断、早治疗，阻止早期龋向深龋及牙髓病发展）：\n   （1）早期诊断：通过定期临床视诊、探诊、咬翼X线片或荧光检测发现早期白垩斑及浅中龋。\n   （2）非手术与微创治疗：对早期未成洞的釉质脱矿白垩斑行再矿化治疗（高浓度局部氟化物、CPP-ACP、渗透树脂）；对局限于窝沟的微小龋行预防性树脂充填（PRR）；对浅中龋及时行去腐微创充填或非创伤性修复治疗（ART）。\n3. 三级预防（康复防残预防——治疗并发症、保存患牙与恢复咀嚼功能）：\n   （1）治疗牙髓病与根尖周病：对已波及牙髓或根尖周的深龋患牙，及时行活髓保存治疗（盖髓术、活髓切断术）或完善根管治疗术，防止根尖周感染扩散及牙齿拔除。\n   （2）缺损与缺失修复：对牙体大面积缺损者行嵌体、高嵌体或全冠修复恢复外形与功能；对因重度龋坏无法保留而拔除的患牙，及时行固定义齿、活动义齿或种植修复，防止邻牙倾斜、对颌牙伸长及咀嚼功能丧失。\n【高频扩展/易混辨析】龋病三级预防层级分明：一级防成龋（宣教/控糖/刷牙/用氟/窝沟封闭），二级治早龋（再矿化/PRR/ART/早期充填），三级治髓根保牙并修复（根管治疗/冠修复/义齿修复）。",
+      "questions": [
+        {
+          "id": "Q-50-ZCMU-2022-E-3ef5065a",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2022,
+          "raw": "简述龋病的预防方法。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-20ffe700",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "窝沟封闭",
+      "matchRule": "exact_canonical_term",
+      "freq": 7,
+      "schoolCount": 7,
+      "latestYear": 2027,
+      "earliestYear": 2013,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】窝沟封闭（pit and fissure sealing）是指不去除牙体硬组织，在牙齿𬌗面、颊面或舌面的深点隙裂沟处涂布一层高分子粘接性树脂或玻璃离子封闭材料，使其流入窝沟并固化形成物理屏障，从而隔绝细菌及其酸性代谢产物、预防窝沟龋发生的方法。\n【关键特征/机制】核心防龋机制为酸蚀釉质形成微孔机械嵌合固位，封闭剂彻底隔绝深窝沟内的致龋菌与外界糖类底物来源；最佳时机为牙齿完全萌出、尚未患龋时（乳磨牙3～4岁，第一恒磨牙6～7岁，前磨牙及第二恒磨牙11～13岁）。\n【临床意义/易混对比】属无创一级预防措施，预防恒磨牙窝沟龋效果极佳；操作成败最关键环节是严格隔湿防唾液污染，且须定期复查，脱落时及时补封。",
+      "questions": [
+        {
+          "id": "Q-51-ZJU-2027-T-c8a80b9c",
+          "schoolId": "51-ZJU",
+          "schoolName": "浙江大学",
+          "year": 2027,
+          "raw": "窝沟封闭（pit and fissure sealing）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-23-NCU-2025-T-103596be",
+          "schoolId": "23-NCU",
+          "schoolName": "南昌大学",
+          "year": 2025,
+          "raw": "窝沟封闭（pit and fissure sealant）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-47-XJTU-2022-T-103596be",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2022,
+          "raw": "窝沟封闭（pit and fissure sealant）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-09-GZMU-2020-T-103596be",
+          "schoolId": "09-GZMU",
+          "schoolName": "广州医科大学",
+          "year": 2020,
+          "raw": "窝沟封闭（pit and fissure sealant）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-49-XZMU-2020-T-103596be",
+          "schoolId": "49-XZMU",
+          "schoolName": "徐州医科大学",
+          "year": 2020,
+          "raw": "窝沟封闭（pit and fissure sealant）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-33-SDSMU-2014-T-c8a80b9c",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2014,
+          "raw": "窝沟封闭（pit and fissure sealing）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-31-QDU-2013-T-c8a80b9c",
+          "schoolId": "31-QDU",
+          "schoolName": "青岛大学",
+          "year": 2013,
+          "raw": "窝沟封闭（pit and fissure sealing）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-7ae4c2c0",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "非创伤性修复治疗",
+      "matchRule": "exact_canonical_term",
+      "freq": 6,
+      "schoolCount": 6,
+      "latestYear": 2026,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】非创伤性修复治疗（atraumatic restorative treatment，ART）是指仅使用手用器械（如挖匙、釉质凿）轻柔清除龋洞内软化腐质，无需电动牙科手机与局部麻醉，随后采用具有化学粘接性并能持续释放氟离子的高强度玻璃离子水门汀（GIC）充填龋洞并封闭相邻窝沟的微创防龋治龋技术。\n【关键特征/机制】由WHO大力推广，核心特点为“手用去腐+玻璃离子粘接放氟+无电无痛低焦虑”；适应于中小型单面洞（或可及的牙本质浅中层龋），无牙髓及根尖周病变，且操作简单无需复杂牙科设备。\n【临床意义/易混对比】特别适用于经济欠发达地区、无水电社区、学校集体防治以及极度牙科恐惧儿童、老年卧床及残障患者，兼具治疗早期龋与二级预防阻断进展的双重价值。",
+      "questions": [
+        {
+          "id": "Q-51-ZJU-2026-T-2c8d160b",
+          "schoolId": "51-ZJU",
+          "schoolName": "浙江大学",
+          "year": 2026,
+          "raw": "非创伤性修复治疗（atraumatic restorative treatment，ART）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-38-SUDA-2023-T-2c8d160b",
+          "schoolId": "38-SUDA",
+          "schoolName": "苏州大学",
+          "year": 2023,
+          "raw": "非创伤性修复治疗（atraumatic restorative treatment，ART）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-33-SDSMU-2021-T-2c8d160b",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2021,
+          "raw": "非创伤性修复治疗（atraumatic restorative treatment，ART）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-26-NKU-2019-T-2c8d160b",
+          "schoolId": "26-NKU",
+          "schoolName": "南开大学",
+          "year": 2019,
+          "raw": "非创伤性修复治疗（atraumatic restorative treatment，ART）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-09-GZMU-2017-T-2c8d160b",
+          "schoolId": "09-GZMU",
+          "schoolName": "广州医科大学",
+          "year": 2017,
+          "raw": "非创伤性修复治疗（atraumatic restorative treatment，ART）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-39-SMU-2014-T-2c8d160b",
+          "schoolId": "39-SMU",
+          "schoolName": "南方医科大学",
+          "year": 2014,
+          "raw": "非创伤性修复治疗（atraumatic restorative treatment，ART）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-81d37cc7",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "预防性树脂充填",
+      "matchRule": "exact_canonical_term",
+      "freq": 3,
+      "schoolCount": 3,
+      "latestYear": 2026,
+      "earliestYear": 2016,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】预防性树脂充填（preventive resin restoration，PRR）是指针对仅局限于窝沟局部的早期点隙龋或可疑微龋，仅用微创车针去除病变龋坏组织（不作预防性扩展），用流体树脂或复合树脂充填微小洞型，同时在其余未患龋的相邻深窝沟表面涂布窝沟封闭剂的微创防治技术。\n【关键特征/机制】按去腐深度分为三型：A型（仅限于釉质层，直接用窝沟封闭剂充填封闭）、B型（达釉牙本质界或浅层牙本质，用稀释/流动树脂充填+封闭剂封闭）、C型（达牙本质中层，垫底后用复合树脂充填+封闭剂封闭）。\n【临床意义/易混对比】介于纯无创窝沟封闭（完全不磨牙）与传统备洞充填（需预防性扩展）之间，完美体现微创牙医学理念，最大限度保留健康牙体组织并防止相邻窝沟继发龋。",
+      "questions": [
+        {
+          "id": "Q-23-NCU-2026-T-7b07e807",
+          "schoolId": "23-NCU",
+          "schoolName": "南昌大学",
+          "year": 2026,
+          "raw": "预防性树脂充填（preventive resin restoration，PRR）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-51-ZJU-2026-T-7b07e807",
+          "schoolId": "51-ZJU",
+          "schoolName": "浙江大学",
+          "year": 2026,
+          "raw": "预防性树脂充填（preventive resin restoration，PRR）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-32-SDMPU-2016-T-7b07e807",
+          "schoolId": "32-SDMPU",
+          "schoolName": "山东医药大学",
+          "year": 2016,
+          "raw": "预防性树脂充填（preventive resin restoration，PRR）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-0f58a669",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "预防性树脂充填术",
+      "matchRule": "exact_canonical_term",
+      "freq": 3,
+      "schoolCount": 2,
+      "latestYear": 2024,
+      "earliestYear": 2015,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】预防性树脂充填术（preventive resin restoration，PRR）是将微创去腐树脂充填与窝沟封闭相结合的防龋治龋技术，用于治疗局限于窝沟点隙的微小早期龋损并同期封闭周围健康窝沟。\n【关键特征/机制】核心原则为“仅去净龋坏、不做预防性扩展”，根据窝洞深度分为A、B、C三型分别选用封闭剂、流动树脂或复合树脂充填，随后将整个𬌗面其余窝沟一并酸蚀封闭。\n【临床意义/易混对比】既克服了单纯窝沟封闭不能用于已成洞深龋的局限，又避免了传统银汞/树脂备洞大量磨除健康牙釉质的缺点，是儿童及青少年早期窝沟龋的首选微创术式。",
+      "questions": [
+        {
+          "id": "Q-45-WMU-2024-T-2a8235d0",
+          "schoolId": "45-WMU",
+          "schoolName": "温州医科大学",
+          "year": 2024,
+          "raw": "预防性树脂充填术（preventive resin restoration，PRR）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-50-ZCMU-2016-T-2a8235d0",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2016,
+          "raw": "预防性树脂充填术（preventive resin restoration，PRR）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-50-ZCMU-2015-T-2a8235d0",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2015,
+          "raw": "预防性树脂充填术（preventive resin restoration，PRR）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-883c377c",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "龋病风险评估",
+      "matchRule": "exact_canonical_term",
+      "freq": 2,
+      "schoolCount": 2,
+      "latestYear": 2025,
+      "earliestYear": 2021,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】龋病风险评估（caries risk assessment，CRA）是指系统分析个体当前与既往的致龋危险因素、保护因素及临床患龋指标，预测该个体未来一定时期内发生新龋或原有龋损继续进展概率的临床评估过程。\n【关键特征/机制】常用工具包括CAMBRA（基于风险评估的龋病管理）及Cariogram软件；评估维度涵盖病理/危险因素（致龋菌水平、高频高糖饮食、唾液流量减少、不良口腔卫生、既往患龋史/白垩斑）与保护因素（氟化物暴露、良好唾液缓冲、窝沟封闭、规律就诊），最终将患者划分为低、中、高（或极高）风险等级。\n【临床意义/易混对比】CRA是现代“微创与精准防龋管理”的核心起点，指导医师为不同风险人群制定差异化的复诊周期、用氟强度、窝沟封闭及饮食干预方案。",
+      "questions": [
+        {
+          "id": "Q-34-SDU-2025-T-0aa636b3",
+          "schoolId": "34-SDU",
+          "schoolName": "山东大学",
+          "year": 2025,
+          "raw": "龋病风险评估（caries risk assessment，CRA）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-25-NJU-2021-T-9ae38333",
+          "schoolId": "25-NJU",
+          "schoolName": "南京大学",
+          "year": 2021,
+          "raw": "龋病风险评估（caries risk assessment）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-e91d3e92",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "免疫防龋",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2011,
+      "earliestYear": 2011,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】\n免疫防龋（Immunological caries prevention / 龋病免疫防治）是指利用免疫学原理，通过主动免疫（防龋疫苗刺激机体产生特异性抗体）或被动免疫（直接向口腔递送外源性特异性抗体），阻断致龋菌（以变形链球菌为主）黏附、定植及产酸致龋的生物防龋方法。\n【关键特征/机制】\n1. 主要靶抗原：变形链球菌表面蛋白抗原（PAc / AgⅠ/Ⅱ）、葡糖基转移酶（GTF）及葡聚糖结合蛋白（GBP）。\n2. 核心作用机制：诱导口腔黏膜免疫系统产生**分泌型 IgA（sIgA）**（黏膜免疫核心，经唾液分泌）及血清 IgG（经龈沟液渗出），特异性中和 GTF 活性并阻断变形链球菌对获得性膜的黏附与菌间聚集。\n3. 被动免疫途径：利用抗变形链球菌单克隆抗体、蛋黄抗体（IgY）或转基因植物抗体局部含漱/涂布，安全性高但维持时间较短。\n【临床意义/易混对比】\n属于龋病防治的前沿研究领域，尚未在临床大规模普及（面临抗原交叉反应安全性、sIgA 持久性及多菌种协同致龋等挑战），目前仍以菌斑控制、氟化物和窝沟封闭为临床主力。",
+      "questions": [
+        {
+          "id": "Q-19-JLU-2011-T-4fbcf1e1",
+          "schoolId": "19-JLU",
+          "schoolName": "吉林大学",
+          "year": 2011,
+          "raw": "免疫防龋（immunological prevention of dental caries）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-7d570da4",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "局部用氟",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2027,
+      "earliestYear": 2027,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】局部用氟（topical application of fluoride）是指将一定浓度的氟化物直接作用于已萌出牙齿的牙釉质或牙骨质表面，通过局部理化作用增强牙齿抗酸能力、促进早期脱矿再矿化并抑制菌斑产酸的防龋方法。\n【关键特征/机制】包括自我应用（含氟牙膏、含氟漱口液）与专业人员应用（含氟涂料/氟保护漆、氟化泡沫、酸性磷酸氟APF凝胶、氟化氨银SDF）；核心机制是在牙面形成氟化钙（CaF₂）储氟库，在口腔pH下降时缓释氟离子促成更耐酸的氟磷灰石（Ca₁₀(PO₄)₆F₂）。\n【临床意义/易混对比】局部用氟安全范围宽、可覆盖全生命周期（儿童至老年根面龋预防），是目前全球公认防龋最有效且可操作性最强的措施；需与饮水加氟、食盐加氟等全身用氟途径互补协调，并注意控制儿童吞咽防氟牙症。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2027-T-82d30acd",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2027,
+          "raw": "局部用氟（topical application of fluoride）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-8d3cbcff",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "树脂类窝沟封闭剂",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】树脂类窝沟封闭剂（resin-based sealants）是目前临床最常用、固位率最高的窝沟封闭材料，主要由高分子树脂基质（如Bis-GMA、UDMA）、稀释剂、引发体系及少量无机填料组成。\n【关键特征/机制】按固化方式分为光固化型（临床主流，操作时间可控、固化迅速）和自凝固化型；按填料与色泽分为含填料/无填料、透明/不透明（乳白或着色便于复查）及含氟型；通过35%～37%磷酸酸蚀釉质形成微机械嵌合固位，耐磨性与长期保留率显著优于玻璃离子封闭剂。\n【临床意义/易混对比】对隔湿要求极严（唾液污染即导致脱落），适用于能良好配合隔湿的已完全萌出恒磨牙及乳磨牙；若牙齿部分萌出无法严格隔湿，可先选用耐湿性好的玻璃离子封闭剂过渡。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2014-T-68dfa04f",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2014,
+          "raw": "树脂类窝沟封闭剂（resin-based sealants）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-ca587229",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "治疗性牙膏",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2027,
+      "earliestYear": 2027,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】治疗性牙膏（therapeutic toothpaste），又称药物牙膏或功效牙膏，是指在普通洁齿牙膏（摩擦剂、洁净剂、润湿剂、胶黏剂、芳香剂等）基质的基础上，添加经循证验证具有特定预防或治疗口腔疾病作用的活性药物成分的牙膏。\n【关键特征/机制】按活性成分与功效主要分为：1. 含氟防龋牙膏（氟化钠、单氟磷酸钠、氟化亚锡，促进再矿化、抑制脱矿与致龋菌糖酵解）；2. 抗敏感牙膏（硝酸钾阻断神经传导；氟化亚锡、精氨酸-碳酸钙、生物活性玻璃封闭暴露牙本质小管）；3. 抑菌抗龈炎/抗牙石牙膏（三氯生、氟化亚锡、锌盐、焦磷酸盐等抑制菌斑与牙石形成）。\n【临床意义/易混对比】与仅起机械清洁作用的普通洁齿牙膏不同，治疗性牙膏须有明确有效成分浓度及临床试验证据；其中含氟牙膏是目前公共卫生领域最经济、有效且普及的群体防龋措施，但儿童使用需严格控制用量（3岁以下米粒大、3～6岁豌豆大）以防吞咽致氟牙症。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2027-T-7aba8a00",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2027,
+          "raw": "治疗性牙膏（therapeutic toothpaste）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-a89fe645",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "窝沟封闭剂",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2018,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】窝沟封闭剂（pit and fissure sealant）是指专门用于封闭牙齿深点隙裂沟、隔绝口腔致龋环境以预防窝沟龋的高分子粘接性生物材料。\n【关键特征/机制】主要分为两大类：①树脂类窝沟封闭剂（以Bis-GMA为基质，微机械固位强、耐磨、保留率高，最常用）；②玻璃离子水门汀类封闭剂（化学粘接、耐湿性好、持续释氟，适用于萌出不全难以严格隔湿的幼龄儿童，但耐磨性与保留率相对较低）。\n【临床意义/易混对比】理想封闭剂应具备良好流动性与润湿性（易渗入深窝沟底部）、低聚合收缩、良好生物相容性及耐磨耗性能。",
+      "questions": [
+        {
+          "id": "Q-50-ZCMU-2018-T-8b4f6751",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2018,
+          "raw": "窝沟封闭剂（pit and fissure sealant）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-009936f3",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "term",
+      "title": "龋病的一级预防",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2015,
+      "earliestYear": 2015,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】\n龋病的一级预防（primary prevention of dental caries）又称病因预防，是指在龋病尚未发生之前，针对致龋危险因素采取促进口腔健康与特异性防护措施，以防止龋病发生。\n【关键特征/机制】\n主要包括口腔健康教育（正确刷牙、使用牙线）、合理营养与控糖（减少蔗糖摄入频次、使用木糖醇等代糖）、应用氟化物（含氟牙膏、饮水加氟、局部涂氟）、窝沟封闭以及定期口腔检查与风险评估。\n【临床意义/易混对比】\n与二级预防（早发现、早诊断、早治疗，如早期再矿化与充填）及三级预防（防并发症与功能康复，如根管治疗及缺牙修复）共同构成龋病三级预防体系。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2015-T-01ebf29a",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2015,
+          "raw": "龋病的一级预防（primary prevention of dental caries）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-56a94c76",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "氟化物的防龋机制",
+      "matchRule": "strict_synonym_essay",
+      "freq": 5,
+      "schoolCount": 4,
+      "latestYear": 2024,
+      "earliestYear": 2011,
+      "crossSubjects": [],
+      "aspects": [
+        "发病机制",
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】氟化物防龋的四大核心理化与生物学作用机制。\n【分点作答】\n氟化物防龋的核心在于“局部作用为主、全身与局部协同”，主要通过以下四大机制实现：\n1. 降低牙釉质溶解度、增强抗酸能力（形成氟磷灰石）：\n   氟离子（F⁻）可置换牙釉质羟磷灰石晶体[Ca₁₀(PO₄)₆(OH)₂]中的羟基（OH⁻），形成晶体结构更稳定、体积更致密、临界脱矿pH更低（由5.5降至约4.5）的氟磷灰石[Ca₁₀(PO₄)₆F₂]，显著提高牙釉质抵抗细菌产酸脱矿的能力。\n2. 促进早期脱矿牙釉质的再矿化（核心局部防龋机制）：\n   口腔微环境中持续存在的低浓度氟离子（来自牙面CaF₂储氟库缓释）可显著加速唾液中钙、磷离子向早期脱矿釉质微孔内沉积，使已脱矿的早期白垩斑重新矿化修复，且再矿化形成的表层富含氟磷灰石，比原有釉质更耐酸。\n3. 抑制致龋菌的代谢、生长与产酸：\n   （1）在菌斑酸性环境中，F⁻与H⁺结合形成不解离的氢氟酸（HF）自由扩散进入致龋菌胞内，解离出F⁻和H⁺导致胞内酸化；\n   （2）F⁻直接抑制细菌糖酵解关键酶——烯醇化酶（enolase）及质子转运ATP酶活性，阻断细菌摄取葡萄糖、合成细胞内多糖及产酸代谢；\n   （3）高浓度局部氟化物还可直接抑制致龋菌黏附与菌斑生物膜形成。\n4. 影响牙齿形态（萌出前全身辅助作用）：\n   牙齿发育矿化期摄入适量氟化物，可使萌出后的牙尖更圆钝、窝沟更宽浅，有利于牙齿自洁，间接降低窝沟滞留菌斑的患龋风险。\n【高频扩展/易混辨析】现代防龋理论明确强调：氟化物的核心作用是“萌出后局部持续低浓度抑制脱矿、促进再矿化及抑菌产酸”，而非单纯依赖发育期全身摄入。",
+      "questions": [
+        {
+          "id": "Q-47-XJTU-2024-E-1bdf55a5",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2024,
+          "raw": "简述氟化物防龋的机制。",
+          "aspects": [
+            "发病机制",
+            "预防/注意事项"
+          ]
+        },
+        {
+          "id": "Q-50-ZCMU-2017-E-856cbe49",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2017,
+          "raw": "简述氟化物的防龋机制。",
+          "aspects": [
+            "发病机制",
+            "预防/注意事项"
+          ]
+        },
+        {
+          "id": "Q-35-SXMU-2015-E-8547bc2c",
+          "schoolId": "35-SXMU",
+          "schoolName": "山西医科大学",
+          "year": 2015,
+          "raw": "试述氟化物的防龋机制。",
+          "aspects": [
+            "发病机制",
+            "预防/注意事项"
+          ]
+        },
+        {
+          "id": "Q-50-ZCMU-2015-E-856cbe49",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2015,
+          "raw": "简述氟化物的防龋机制。",
+          "aspects": [
+            "发病机制",
+            "预防/注意事项"
+          ]
+        },
+        {
+          "id": "Q-52-ZZU-2011-E-856cbe49",
+          "schoolId": "52-ZZU",
+          "schoolName": "郑州大学",
+          "year": 2011,
+          "raw": "简述氟化物的防龋机制。",
+          "aspects": [
+            "发病机制",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-851d3688",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "龋病三级预防的内容",
+      "matchRule": "strict_synonym_essay",
+      "freq": 3,
+      "schoolCount": 1,
+      "latestYear": 2015,
+      "earliestYear": 2010,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】\n本题考查儿童龋病的三级预防策略及具体口腔保健技术措施。\n【分点作答】\n1. 有效清除牙菌斑（机械预防）\n   ① 婴儿出牙前用干净湿纱布擦拭牙龈；第一颗乳牙萌出即开始由家长用指套或儿童软毛牙刷每日早晚刷牙。\n   ② 6～7岁前儿童手部精细动作未完善，须由家长协助或监督刷牙（圆弧刷牙法等），并每日使用牙线清洁相邻乳磨牙邻面。\n2. 合理使用氟化物防龋\n   ① 家庭日常：按年龄规范使用含氟牙膏（3岁以下米粒大小，3～6岁豌豆大小，嘱吐出勿吞咽）。\n   ② 专业局部用氟：高危儿童每3～6个月由口腔医师行全口涂氟（氟保护漆、氟化泡沫等）。\n3. 窝沟封闭与预防性树脂充填\n   对深窝沟的乳磨牙（3～4岁）、第一恒磨牙（6～8岁）及第二恒磨牙（11～13岁），在完全萌出且无龋时及时行窝沟封闭，有效预防窝沟龋。\n4. 科学饮食管理与喂养习惯\n   控制糖类及碳酸/含糖饮料的摄入频率（尤其减少两餐间甜食零食）；避免婴幼儿含奶瓶入睡或频繁夜奶，1岁左右逐步戒除奶瓶；多进食富含纤维素、需充分咀嚼的食物。\n5. 定期口腔健康检查与早期干预\n   第一颗乳牙萌出后6个月内（最迟1岁前）建立口腔健康档案，此后每3～6个月定期检查一次；对早期白垩斑脱矿及时行再矿化治疗，对已形成龋洞者早发现、早充填，阻断进展。\n6. 口腔健康教育\n   加强对家长、孕产妇及托幼/学校教师的口腔卫生宣教，纠正“乳牙要换不用治”的误区，同时阻断致龋菌（如变形链球菌）在母婴间的早期垂直传播。\n【高频扩展/易混辨析】\n预防措施需紧扣“菌斑控制 + 氟化物 + 窝沟封闭 + 控糖喂养 + 定期检查与宣教”五大支柱，并注明具体年龄节点（如窝沟封闭黄金期）。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2015-E-15e5d155",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2015,
+          "raw": "试述龋病三级预防的内容。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        },
+        {
+          "id": "Q-03-CMU-2013-E-15e5d155",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2013,
+          "raw": "试述龋病三级预防的内容。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        },
+        {
+          "id": "Q-03-CMU-2010-E-15e5d155",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2010,
+          "raw": "试述龋病三级预防的内容。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-dde9e956",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "窝沟封闭的适应证",
+      "matchRule": "strict_synonym_essay",
+      "freq": 2,
+      "schoolCount": 2,
+      "latestYear": 2022,
+      "earliestYear": 2016,
+      "crossSubjects": [],
+      "aspects": [
+        "适应证/指征"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】预防性树脂充填（PRR）的临床适应证及其与窝沟封闭的系统对比。\n【分点作答】\n1. 预防性树脂充填（PRR）的适应证：\n   （1）患牙𬌗面、颊/舌面深窝沟底部已存在局限性早期微龋或可疑龋坏（探针卡住且局部变软着色），病变仅限于釉质层或牙本质浅中层、范围小，尚未波及牙髓。\n   （2）同一牙面除局部微小龋损外，其余相连或相邻窝沟虽未患龋但较深、存在明显患龋风险。\n   （3）患牙可实现有效隔湿（确保树脂粘接与窝沟封闭质量）。\n2. 窝沟封闭与预防性树脂充填的核心区别：\n   （1）适应证与病变状态：窝沟封闭用于“完全健康无龋”或仅极表浅可疑脱矿的深窝沟（一级预防）；PRR用于“已有局限性早期窝沟龋损”的患牙（兼具二级预防微创治疗与一级预防封闭）。\n   （2）是否去除牙体组织：窝沟封闭属于完全无创操作，不磨除任何牙体硬组织；PRR需使用微小车针精确去除窝沟内已龋坏变软的牙体组织（不做预防性扩展）。\n   （3）使用材料：窝沟封闭仅使用单一窝沟封闭剂；PRR依据洞型深度（A/B/C型）需联合使用粘接剂、流动树脂或复合树脂（必要时垫底）充填微小洞型，再于其余窝沟表面涂布窝沟封闭剂。\n   （4）操作复杂度与防龋定位：窝沟封闭操作简便快捷，适合大规模社区儿童群体项目；PRR操作精细度更高，需在口腔诊室牙科综合治疗台上完成。\n【高频扩展/易混辨析】本质区别一句话概括：窝沟封闭是“无龋不磨牙，纯封闭防龋”；PRR是“微龋只去腐不扩展，树脂补小洞 + 周边全封闭”。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2022-E-dadd8d1a",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2022,
+          "raw": "试述窝沟封闭的适应证。",
+          "aspects": [
+            "适应证/指征"
+          ]
+        },
+        {
+          "id": "Q-09-GZMU-2016-E-edf93fcb",
+          "schoolId": "09-GZMU",
+          "schoolName": "广州医科大学",
+          "year": 2016,
+          "raw": "简述窝沟封闭的适应证。",
+          "aspects": [
+            "适应证/指征"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-1156577f",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "低龄儿童龋病的预防措施",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2026,
+      "earliestYear": 2026,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n本题考查针对6岁以下低龄儿童龋（ECC）的系统性三级预防策略。\n【分点作答】\n1. 围产期与婴幼儿早期口腔健康教育（阻断致龋菌传播）\n   孕期及产后积极治疗母亲及主要照护者的龋病与牙周病，避免口对口喂食、共用餐具或用嘴吹凉/试温奶嘴，延缓变形链球菌向婴儿口腔的早期垂直传播。\n2. 建立科学喂养与饮食习惯\n   ① 提倡母乳喂养，但乳牙萌出后逐步减少并戒除夜间频繁哺乳；② 严禁让婴幼儿含装有奶液、果汁或含糖饮料的奶瓶入睡，1岁左右逐步过渡至杯子饮水；③ 限制两餐间高糖、黏稠零食及含糖饮料摄入，鼓励饮用白开水。\n3. 早期规范口腔清洁（菌斑控制）\n   ① 乳牙萌出前每次喂奶后用干净湿纱布擦拭牙龈；② 第一颗乳牙萌出即开始早晚刷牙，由家长彻底协助完成；③ 相邻乳磨牙建立接触后每日使用牙线清洁邻面。\n4. 科学合理使用氟化物\n   ① 萌出第一颗乳牙即可按年龄规范使用含氟牙膏（3岁以下米粒大小，3～6岁豌豆大小，嘱吐出泡沫）；② 高危儿童每3～6个月接受口腔医师专业局部涂氟（如5%氟化钠保护漆）。\n5. 早期建立口腔健康档案与定期检查（“1岁首次就诊”）\n   第一颗乳牙萌出后6个月内（最迟1周岁前）进行首次口腔检查与患龋风险评估，此后每3～6个月定期随访；对早期白垩斑脱矿及时行再矿化治疗，对深窝沟乳磨牙（3～4岁）可行窝沟封闭。\n【高频扩展/易混辨析】\nECC预防最具特色的考点是“母婴垂直传播阻断 + 1岁前首次牙科检查 + 戒除夜奶/奶瓶入睡 + 米粒/豌豆量含氟牙膏”。",
+      "questions": [
+        {
+          "id": "Q-49-XZMU-2026-E-2c881cfa",
+          "schoolId": "49-XZMU",
+          "schoolName": "徐州医科大学",
+          "year": 2026,
+          "raw": "试述低龄儿童龋病的预防措施。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-e2074702",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "氟化物预防龋病的机制及常用方法",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2021,
+      "earliestYear": 2021,
+      "crossSubjects": [],
+      "aspects": [
+        "发病机制",
+        "预防/注意事项"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n氟化物防龋的三大核心作用机制（促再矿化/抑脱矿、抑菌抗酸、改善牙发育）及全身与局部常用方法。\n【分点作答】\n1. 防龋机制：\n（1）降低釉质溶解度、增强抗酸力：F⁻置换羟基磷灰石中的OH⁻生成晶体结构更稳定、溶解度更低的氟磷灰石（临界脱矿pH由5.5降至约4.5）。\n（2）抑制脱矿、促进再矿化（最主要局部机制）：牙面及菌斑液中低浓度游离F⁻能显著加速Ca²⁺、PO₄³⁻向早期脱矿微孔沉积，促进晶体修复再矿化。\n（3）抑制致龋菌代谢与产酸：F⁻在酸性条件下以HF形式进入细菌胞内，抑制糖酵解关键酶（烯醇化酶）活性，减少有机酸生成并抑制细胞外多糖合成。\n（4）影响牙齿形态发育（发育期全身用氟）：使磨牙牙尖更圆钝、窝沟较浅，降低菌斑滞留。\n2. 常用方法：\n（1）局部用氟（最安全有效、现代首选）：\n①居家应用：含氟牙膏（最普及、性价比最高）、含氟漱口水（0.05% NaF每日或0.2% NaF每周，适于6岁以上高危者）、含氟牙线。\n②专业应用：高浓度氟保护漆（5% NaF，每3～6个月1次，儿童及高危者首选）、氟化泡沫/氟化钠凝胶（1.23% APF）、氟化氨银（SDF，用于静止龋/乳牙止龋）。\n（2）全身用氟（低氟区公共卫生措施）：饮水加氟（适宜浓度0.5～1.0mg/L）、食盐加氟、牛奶加氟及高危无氟区儿童口服氟片/氟滴剂（须严防过量致氟牙症）。\n【高频扩展/易混辨析】\n现代龋病学公认：氟化物发挥防龋作用最核心的是“牙齿萌出后牙面局部低浓度持续存在”，而非单纯依赖发育期全身摄入。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2021-E-0572e624",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2021,
+          "raw": "试述氟化物预防龋病的机制及常用方法。",
+          "aspects": [
+            "发病机制",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-fad4b06b",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "窝沟封闭与预防性树脂充填的区别",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2021,
+      "earliestYear": 2021,
+      "crossSubjects": [],
+      "aspects": [
+        "鉴别/比较",
+        "预防/注意事项"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】预防性树脂充填（PRR）的临床适应证及其与窝沟封闭的系统对比。\n【分点作答】\n1. 预防性树脂充填（PRR）的适应证：\n   （1）患牙𬌗面、颊/舌面深窝沟底部已存在局限性早期微龋或可疑龋坏（探针卡住且局部变软着色），病变仅限于釉质层或牙本质浅中层、范围小，尚未波及牙髓。\n   （2）同一牙面除局部微小龋损外，其余相连或相邻窝沟虽未患龋但较深、存在明显患龋风险。\n   （3）患牙可实现有效隔湿（确保树脂粘接与窝沟封闭质量）。\n2. 窝沟封闭与预防性树脂充填的核心区别：\n   （1）适应证与病变状态：窝沟封闭用于“完全健康无龋”或仅极表浅可疑脱矿的深窝沟（一级预防）；PRR用于“已有局限性早期窝沟龋损”的患牙（兼具二级预防微创治疗与一级预防封闭）。\n   （2）是否去除牙体组织：窝沟封闭属于完全无创操作，不磨除任何牙体硬组织；PRR需使用微小车针精确去除窝沟内已龋坏变软的牙体组织（不做预防性扩展）。\n   （3）使用材料：窝沟封闭仅使用单一窝沟封闭剂；PRR依据洞型深度（A/B/C型）需联合使用粘接剂、流动树脂或复合树脂（必要时垫底）充填微小洞型，再于其余窝沟表面涂布窝沟封闭剂。\n   （4）操作复杂度与防龋定位：窝沟封闭操作简便快捷，适合大规模社区儿童群体项目；PRR操作精细度更高，需在口腔诊室牙科综合治疗台上完成。\n【高频扩展/易混辨析】本质区别一句话概括：窝沟封闭是“无龋不磨牙，纯封闭防龋”；PRR是“微龋只去腐不扩展，树脂补小洞 + 周边全封闭”。",
+      "questions": [
+        {
+          "id": "Q-38-SUDA-2021-E-db2c3687",
+          "schoolId": "38-SUDA",
+          "schoolName": "苏州大学",
+          "year": 2021,
+          "raw": "比较窝沟封闭与预防性树脂充填的区别。",
+          "aspects": [
+            "鉴别/比较",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-ce8b75ca",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "窝沟封闭失败的原因",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2019,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "并发症/预后",
+        "病因/诱因"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】窝沟封闭的临床适应证及封闭剂脱落/失败的主要原因分析。\n【分点作答】\n1. 窝沟封闭的适应证：\n   （1）窝沟形态因素：牙齿𬌗面、颊面或舌面具有深而窄的点隙裂沟，特别是探针可插入或卡住的深窝沟（含可疑早期微龋而无明显成洞者）。\n   （2）患者患龋风险：对侧同名牙已患龋或有患龋倾向、口腔卫生不良或高龋风险儿童/青少年。\n   （3）萌出与配合状态：牙冠已充分萌出（一般萌出后4年内效果最佳），无龈瓣覆盖，能够实现有效隔湿。\n   （4）典型最佳年龄：乳磨牙3～4岁，第一恒磨牙6～7岁，前磨牙及第二恒磨牙11～13岁。\n2. 窝沟封闭失败（封闭剂脱落或继发龋）的主要原因：\n   （1）隔湿不严、唾液污染（最常见、最主要原因）：酸蚀后牙面一旦被唾液污染，唾液蛋白迅速堵塞釉质微孔形成薄膜，直接破坏微机械粘接导致封闭剂早期脱落。\n   （2）酸蚀不当：酸蚀剂浓度不足、酸蚀时间过短（未形成足够微孔）或过长（釉柱过度塌陷），或酸蚀前牙面菌斑软垢未彻底清洁干净。\n   （3）冲洗与吹干不规范：酸蚀后冲洗不彻底残留磷酸盐沉淀物；吹干不充分残留水分，或三用枪压缩空气含油污/水雾污染酸蚀面。\n   （4）涂布与固化失误：涂布封闭剂时混入气泡、封闭剂过薄或未能渗入窝沟深部；光固化灯波长/光强不足、照射距离过远或光照时间不够导致固化不全。\n   （5）病例选择不当与咬合干扰：牙齿未完全萌出受龈瓣遮挡致无法隔湿；术后未检查调𬌗存在高点导致咀嚼受力崩裂脱落。\n【高频扩展/易混辨析】窝沟封闭失败的第一杀手是“酸蚀后唾液污染”，一旦发生污染必须彻底重新酸蚀（10～15秒）、冲洗、吹干后再涂封闭剂，绝不可直接吹干继续涂布。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2019-E-c08b0a1c",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2019,
+          "raw": "简述窝沟封闭失败的原因。",
+          "aspects": [
+            "病因/诱因",
+            "并发症/预后"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-2b110291",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "窝沟封闭的操作步骤及临床效果评价",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2018,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "设计/操作"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】窝沟封闭的规范操作步骤、关键技术要点及临床效果评价指标。\n【分点作答】\n1. 操作步骤与要点：\n   （1）清洁牙面：低速小毛刷配无油无氟清洁剂彻底清洁窝沟菌斑软垢，水冲吹干。\n   （2）隔湿酸蚀：棉卷或橡皮障严密隔湿，吹干后涂35%～37%磷酸酸蚀剂覆盖窝沟及牙尖斜面2/3，恒牙20～30秒（乳牙30～60秒）。\n   （3）冲洗干燥：加压水冲洗10～15秒，更换干棉卷严防唾液污染，无油无水气枪吹干15秒至呈均匀白垩色（污染即须重酸蚀）。\n   （4）涂布封闭剂：用探针/毛刷将封闭剂均匀引入全部窝沟并排尽气泡，避免过厚。\n   （5）光照固化：光固化灯贴近牙面垂直照射20～40秒至完全硬固。\n   （6）术后检查：探针查固化、密合度、气泡、遗漏及咬合高点，必要时调𬌗。\n2. 临床效果评价：\n   （1）评价方式：主要通过临床纵向随访（术后3个月、6个月、1年、2年、3年定期复查）结合设立对照组进行综合评价。\n   （2）核心评价指标：\n       ①封闭剂保留率（retention rate）：分为完全保留、部分脱落和完全脱落三类；完全保留率 =（完全保留牙数 / 受检封闭总牙数）×100%，直接反映操作质量与短期/长期固位效果；\n       ②龋病降低率（防龋有效率）：比较封闭组与未封闭对照组在相同随访期内的窝沟新发龋率，计算净龋降低率 = [（对照组患龋率 − 封闭组患龋率）/ 对照组患龋率] × 100%；\n       ③卫生经济学效益：评估单位防龋成本及成本-效果比。\n【高频扩展/易混辨析】临床评价窝沟封闭最核心的两个硬指标是“保留率（过程/技术质量指标）”与“龋病降低率（终极健康结局指标）”。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2018-E-30523e03",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2018,
+          "raw": "试述窝沟封闭的操作步骤及临床效果评价。",
+          "aspects": [
+            "设计/操作"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-27a0c13a",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "窝沟封闭的操作步骤和要点",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2024,
+      "earliestYear": 2024,
+      "crossSubjects": [],
+      "aspects": [
+        "设计/操作"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】窝沟封闭的定义、适应证、非适应证及标准化临床操作步骤与要点。\n【分点作答】\n1. 概念：\n   窝沟封闭是不磨除牙体硬组织，在牙齿深点隙裂沟表面涂布高分子封闭材料，使其流入窝沟并固化形成物理屏障，隔绝细菌及酸性产物以预防窝沟龋的无创防龋技术。\n2. 适应证与非适应证：\n   （1）适应证：①深窝沟，特别是可以插入或卡住探针的窝沟（含可疑龋）；②患者其他牙（尤其是对侧同名牙）患龋或有明显患龋倾向；③牙冠充分萌出、可有效隔湿者（乳磨牙3～4岁、第一恒磨牙6～7岁、第二恒磨牙11～13岁）。\n   （2）非适应证：①𬌗面无深窝沟、自洁作用良好的宽浅平坦牙面；②已存在明显龋洞（需行充填或PRR）；③患牙尚未完全萌出、牙面大部分被龈瓣覆盖无法严格隔湿；④萌出已超过4年以上且长期无龋的低龋风险成人牙；⑤患者极度不合作无法配合隔湿操作者。\n3. 操作步骤与核心要点（六步法）：\n   （1）清洁牙面：低速手机小毛刷蘸不含氟、不含油剂的清洁糊剂（或纯水）彻底刷洗𬌗面及窝沟，冲洗干净并吹干（切忌用含氟或含甘油抛光膏影响酸蚀）。\n   （2）隔湿与酸蚀：棉卷/橡皮障严密隔湿，吹干牙面，将35%～37%磷酸酸蚀剂均匀涂布于窝沟及牙尖斜面2/3处，恒牙酸蚀20～30秒（乳牙适当延长至30～60秒），忌反复用力摩擦釉质面。\n   （3）冲洗与干燥：加压水枪彻底冲洗10～15秒冲净酸蚀剂与脱矿碎屑，及时更换干燥棉卷严格隔湿，用无油无水压缩空气吹干15秒，至酸蚀区呈均匀“白垩状”外观（若被唾液污染须重新酸蚀）。\n   （4）涂布封闭剂：用小毛刷或探针蘸取适量封闭剂沿窝沟细心引导流入全部点隙裂沟，排尽气泡，涂布均匀适中且不堆积成咬合高点。\n   （5）固化：光固化型将光导头紧贴牙面（距离约1 mm）垂直照射20～40秒至完全固化；自凝型静置等待完全硬固。\n   （6）术后检查与调𬌗：用探针检查固化程度、边缘密合性、有无气泡遗漏及过高咬合点，必要时调磨高点；术后3～6个月定期复查，发现脱落及时重封。\n【高频扩展/易混辨析】“清、酸、冲、干、涂、固、检”七字口诀涵盖全流程，切记“不含氟无油清洁 + 白垩外观 + 严防唾液污染 + 查气泡调高点”四大要点。",
+      "questions": [
+        {
+          "id": "Q-46-WHU-2024-E-2c373f18",
+          "schoolId": "46-WHU",
+          "schoolName": "武汉大学",
+          "year": 2024,
+          "raw": "简述窝沟封闭的操作步骤和要点。",
+          "aspects": [
+            "设计/操作"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-fa748840",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "窝沟封闭的概念、适应证及操作要点",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2020,
+      "earliestYear": 2020,
+      "crossSubjects": [],
+      "aspects": [
+        "定义/概念",
+        "设计/操作",
+        "适应证/指征"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】窝沟封闭的定义、适应证、非适应证及标准化临床操作步骤与要点。\n【分点作答】\n1. 概念：\n   窝沟封闭是不磨除牙体硬组织，在牙齿深点隙裂沟表面涂布高分子封闭材料，使其流入窝沟并固化形成物理屏障，隔绝细菌及酸性产物以预防窝沟龋的无创防龋技术。\n2. 适应证与非适应证：\n   （1）适应证：①深窝沟，特别是可以插入或卡住探针的窝沟（含可疑龋）；②患者其他牙（尤其是对侧同名牙）患龋或有明显患龋倾向；③牙冠充分萌出、可有效隔湿者（乳磨牙3～4岁、第一恒磨牙6～7岁、第二恒磨牙11～13岁）。\n   （2）非适应证：①𬌗面无深窝沟、自洁作用良好的宽浅平坦牙面；②已存在明显龋洞（需行充填或PRR）；③患牙尚未完全萌出、牙面大部分被龈瓣覆盖无法严格隔湿；④萌出已超过4年以上且长期无龋的低龋风险成人牙；⑤患者极度不合作无法配合隔湿操作者。\n3. 操作步骤与核心要点（六步法）：\n   （1）清洁牙面：低速手机小毛刷蘸不含氟、不含油剂的清洁糊剂（或纯水）彻底刷洗𬌗面及窝沟，冲洗干净并吹干（切忌用含氟或含甘油抛光膏影响酸蚀）。\n   （2）隔湿与酸蚀：棉卷/橡皮障严密隔湿，吹干牙面，将35%～37%磷酸酸蚀剂均匀涂布于窝沟及牙尖斜面2/3处，恒牙酸蚀20～30秒（乳牙适当延长至30～60秒），忌反复用力摩擦釉质面。\n   （3）冲洗与干燥：加压水枪彻底冲洗10～15秒冲净酸蚀剂与脱矿碎屑，及时更换干燥棉卷严格隔湿，用无油无水压缩空气吹干15秒，至酸蚀区呈均匀“白垩状”外观（若被唾液污染须重新酸蚀）。\n   （4）涂布封闭剂：用小毛刷或探针蘸取适量封闭剂沿窝沟细心引导流入全部点隙裂沟，排尽气泡，涂布均匀适中且不堆积成咬合高点。\n   （5）固化：光固化型将光导头紧贴牙面（距离约1 mm）垂直照射20～40秒至完全固化；自凝型静置等待完全硬固。\n   （6）术后检查与调𬌗：用探针检查固化程度、边缘密合性、有无气泡遗漏及过高咬合点，必要时调磨高点；术后3～6个月定期复查，发现脱落及时重封。\n【高频扩展/易混辨析】“清、酸、冲、干、涂、固、检”七字口诀涵盖全流程，切记“不含氟无油清洁 + 白垩外观 + 严防唾液污染 + 查气泡调高点”四大要点。",
+      "questions": [
+        {
+          "id": "Q-27-NTU-2020-E-f7aeb483",
+          "schoolId": "27-NTU",
+          "schoolName": "南通大学",
+          "year": 2020,
+          "raw": "简述窝沟封闭的概念、适应证及操作要点。",
+          "aspects": [
+            "定义/概念",
+            "适应证/指征",
+            "设计/操作"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-c17ea010",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "窝沟封闭的适应证、非适应证及操作步骤",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "设计/操作",
+        "适应证/指征"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】窝沟封闭的定义、适应证、非适应证及标准化临床操作步骤与要点。\n【分点作答】\n1. 概念：\n   窝沟封闭是不磨除牙体硬组织，在牙齿深点隙裂沟表面涂布高分子封闭材料，使其流入窝沟并固化形成物理屏障，隔绝细菌及酸性产物以预防窝沟龋的无创防龋技术。\n2. 适应证与非适应证：\n   （1）适应证：①深窝沟，特别是可以插入或卡住探针的窝沟（含可疑龋）；②患者其他牙（尤其是对侧同名牙）患龋或有明显患龋倾向；③牙冠充分萌出、可有效隔湿者（乳磨牙3～4岁、第一恒磨牙6～7岁、第二恒磨牙11～13岁）。\n   （2）非适应证：①𬌗面无深窝沟、自洁作用良好的宽浅平坦牙面；②已存在明显龋洞（需行充填或PRR）；③患牙尚未完全萌出、牙面大部分被龈瓣覆盖无法严格隔湿；④萌出已超过4年以上且长期无龋的低龋风险成人牙；⑤患者极度不合作无法配合隔湿操作者。\n3. 操作步骤与核心要点（六步法）：\n   （1）清洁牙面：低速手机小毛刷蘸不含氟、不含油剂的清洁糊剂（或纯水）彻底刷洗𬌗面及窝沟，冲洗干净并吹干（切忌用含氟或含甘油抛光膏影响酸蚀）。\n   （2）隔湿与酸蚀：棉卷/橡皮障严密隔湿，吹干牙面，将35%～37%磷酸酸蚀剂均匀涂布于窝沟及牙尖斜面2/3处，恒牙酸蚀20～30秒（乳牙适当延长至30～60秒），忌反复用力摩擦釉质面。\n   （3）冲洗与干燥：加压水枪彻底冲洗10～15秒冲净酸蚀剂与脱矿碎屑，及时更换干燥棉卷严格隔湿，用无油无水压缩空气吹干15秒，至酸蚀区呈均匀“白垩状”外观（若被唾液污染须重新酸蚀）。\n   （4）涂布封闭剂：用小毛刷或探针蘸取适量封闭剂沿窝沟细心引导流入全部点隙裂沟，排尽气泡，涂布均匀适中且不堆积成咬合高点。\n   （5）固化：光固化型将光导头紧贴牙面（距离约1 mm）垂直照射20～40秒至完全固化；自凝型静置等待完全硬固。\n   （6）术后检查与调𬌗：用探针检查固化程度、边缘密合性、有无气泡遗漏及过高咬合点，必要时调磨高点；术后3～6个月定期复查，发现脱落及时重封。\n【高频扩展/易混辨析】“清、酸、冲、干、涂、固、检”七字口诀涵盖全流程，切记“不含氟无油清洁 + 白垩外观 + 严防唾液污染 + 查气泡调高点”四大要点。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2014-E-be5b8418",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2014,
+          "raw": "简述窝沟封闭的适应证、非适应证及操作步骤。",
+          "aspects": [
+            "适应证/指征",
+            "设计/操作"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-a583518b",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "窝沟封闭的适应证和非适应证",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2019,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "适应证/指征"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】窝沟封闭的定义、适应证、非适应证及标准化临床操作步骤与要点。\n【分点作答】\n1. 概念：\n   窝沟封闭是不磨除牙体硬组织，在牙齿深点隙裂沟表面涂布高分子封闭材料，使其流入窝沟并固化形成物理屏障，隔绝细菌及酸性产物以预防窝沟龋的无创防龋技术。\n2. 适应证与非适应证：\n   （1）适应证：①深窝沟，特别是可以插入或卡住探针的窝沟（含可疑龋）；②患者其他牙（尤其是对侧同名牙）患龋或有明显患龋倾向；③牙冠充分萌出、可有效隔湿者（乳磨牙3～4岁、第一恒磨牙6～7岁、第二恒磨牙11～13岁）。\n   （2）非适应证：①𬌗面无深窝沟、自洁作用良好的宽浅平坦牙面；②已存在明显龋洞（需行充填或PRR）；③患牙尚未完全萌出、牙面大部分被龈瓣覆盖无法严格隔湿；④萌出已超过4年以上且长期无龋的低龋风险成人牙；⑤患者极度不合作无法配合隔湿操作者。\n3. 操作步骤与核心要点（六步法）：\n   （1）清洁牙面：低速手机小毛刷蘸不含氟、不含油剂的清洁糊剂（或纯水）彻底刷洗𬌗面及窝沟，冲洗干净并吹干（切忌用含氟或含甘油抛光膏影响酸蚀）。\n   （2）隔湿与酸蚀：棉卷/橡皮障严密隔湿，吹干牙面，将35%～37%磷酸酸蚀剂均匀涂布于窝沟及牙尖斜面2/3处，恒牙酸蚀20～30秒（乳牙适当延长至30～60秒），忌反复用力摩擦釉质面。\n   （3）冲洗与干燥：加压水枪彻底冲洗10～15秒冲净酸蚀剂与脱矿碎屑，及时更换干燥棉卷严格隔湿，用无油无水压缩空气吹干15秒，至酸蚀区呈均匀“白垩状”外观（若被唾液污染须重新酸蚀）。\n   （4）涂布封闭剂：用小毛刷或探针蘸取适量封闭剂沿窝沟细心引导流入全部点隙裂沟，排尽气泡，涂布均匀适中且不堆积成咬合高点。\n   （5）固化：光固化型将光导头紧贴牙面（距离约1 mm）垂直照射20～40秒至完全固化；自凝型静置等待完全硬固。\n   （6）术后检查与调𬌗：用探针检查固化程度、边缘密合性、有无气泡遗漏及过高咬合点，必要时调磨高点；术后3～6个月定期复查，发现脱落及时重封。\n【高频扩展/易混辨析】“清、酸、冲、干、涂、固、检”七字口诀涵盖全流程，切记“不含氟无油清洁 + 白垩外观 + 严防唾液污染 + 查气泡调高点”四大要点。",
+      "questions": [
+        {
+          "id": "Q-50-ZCMU-2019-E-f10bea0c",
+          "schoolId": "50-ZCMU",
+          "schoolName": "浙江中医药大学",
+          "year": 2019,
+          "raw": "简述窝沟封闭的适应证和非适应证。",
+          "aspects": [
+            "适应证/指征"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-5b09fb89",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "窝沟龋的预防方法",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2020,
+      "earliestYear": 2020,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】针对窝沟龋高发且隐匿的解剖特点，采取窝沟封闭、氟化物防龋、预防性树脂充填及菌斑饮食控制的综合预防措施。\n【分点作答】\n1. 窝沟封闭（Pit and fissure sealant，最有效、最核心的特异性预防措施）：\n（1）原理：使用流动树脂或玻璃离子封闭剂涂布于新萌出磨牙/前磨牙的深点隙窝沟内，固化后形成致密物理屏障，隔绝致龋菌与食物残渣进入。\n（2）最佳时机：乳磨牙3～4岁、第一恒磨牙（六龄齿）6～7岁、第二恒磨牙11～13岁，牙冠完全萌出且尚未发生龋坏时。\n2. 预防性树脂充填（PRR）：对于窝沟极深、已出现可疑早期脱矿或局限性浅窝沟龋的患牙，仅微创去除病变釉质/极浅牙本质后用复合树脂充填，并对同牙面其余健康窝沟行窝沟封闭，最大限度保存健康牙体。\n3. 局部与全身氟化物防龋：含氟牙膏刷牙、定期专业涂氟（氟化钠护齿漆、氟泡沫等）促进窝沟釉质再矿化，提高抗酸能力（注意氟化物对平滑面龋防效更佳，对深窝沟仍需配合窝沟封闭）。\n4. 有效菌斑控制与合理饮食管理：采用改良巴氏刷牙法配合小头软毛牙刷彻底刷净合面窝沟；减少黏性高糖零食及碳酸饮料摄入频次，提倡餐后漱口及咀嚼木糖醇口香糖。\n5. 定期口腔健康检查：每3～6个月复查，监测封闭剂脱落情况并及时补涂。\n【高频扩展/易混辨析】口腔预防常考金句：“防平滑面龋首选氟化物，防窝沟龋首选窝沟封闭”。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2020-E-8534bb33",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2020,
+          "raw": "试述窝沟龋的预防方法。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-6b8345c1",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "释氟树脂基窝沟封闭剂的组成和防龋机制",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2027,
+      "earliestYear": 2027,
+      "crossSubjects": [],
+      "aspects": [
+        "发病机制",
+        "病因/诱因",
+        "预防/注意事项"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心考点】\n释氟树脂基窝沟封闭剂的化学组成成分及其双重防龋机制（物理封闭屏障 + 氟离子化学防龋）。\n【分点作答】\n1. **释氟树脂基窝沟封闭剂的组成**：\n   （1）**树脂基质（有机单体）**：主体为 **双酚A-甲基丙烯酸缩水甘油酯（Bis-GMA）** 或氨基甲酸酯双甲基丙烯酸酯（UDMA），提供封闭剂的机械强度与成膜骨架。\n   （2）**稀释剂（低黏度单体）**：如三缩四乙二醇双甲基丙烯酸酯（TEGDMA）、甲基丙烯酸甲酯（MMA），用于降低树脂黏度、增强流动性，使封闭剂充分渗透进入深窄窝沟及酸蚀釉质微孔。\n   （3）**引发体系**：光固化型主要含光敏剂 **樟脑醌（CQ）** 及叔胺促进剂；化学固化型含过氧化苯甲酰（BPO）与芳香叔胺。\n   （4）**释氟成分（核心功能添加剂）**：\n       - 方式一：**可溶性氟化物填料**（如氟化钠NaF、氟化亚锡、氟硅酸铝玻璃粉）直接分散于树脂基质中，通过溶解扩散释放氟离子；\n       - 方式二：**有机氟键合单体**（将氟基团共价结合在树脂高分子链上，通过与唾液离子交换缓释氟离子，不显著削弱树脂机械强度）。\n   （5）**其他辅助成分**：无机填料（如二氧化硅提高耐磨性、降低聚合收缩）、遮色剂/着色剂（二氧化钛等便于临床复查识别）及阻聚剂/稳定剂。\n2. **防龋机制（物理+化学双重协同作用）**：\n   （1）**机械物理屏障作用（主要机制）**：封闭剂渗入酸蚀后牙釉质微孔形成树脂突实现微机械固位，严密封闭磨牙及前磨牙深窄的点隙窝沟，**隔绝口腔致龋菌、食物残渣及代谢产酸进入窝沟底部**，同时切断窝沟内残存细菌的营养来源使其失活。\n   （2）**持续释氟化学防龋作用（协同增强机制）**：\n       - **促进釉质再矿化与增强抗酸性**：释放的氟离子（F⁻）与封闭剂边缘及邻近牙釉质羟基磷灰石发生离子交换，生成溶解度更低、临界pH更低（约4.5 vs 5.5）的 **氟磷灰石**，有效预防封闭剂边缘微渗漏或部分脱落后的继发龋；\n       - **抑制致龋菌代谢与产酸**：局部高浓度氟离子渗入致龋菌细胞内，抑制烯醇化酶等糖酵解关键酶活性，减少产酸并抑制细胞外多糖合成与菌斑黏附；\n       - **“氟库”再充能效应**：部分含氟玻璃填料或离子交换型释氟封闭剂可在刷牙使用含氟牙膏后重新吸收并缓释氟离子，提供持久防龋保护。\n【高频扩展/易混辨析】\n传统树脂基封闭剂 vs 释氟树脂基封闭剂 vs 玻璃离子封闭剂：树脂基封闭剂机械固位与保留率最高，添加释氟体系后弥补了“边缘微渗漏/部分脱落即失去保护”的短板；而玻璃离子封闭剂对湿润耐受性好、释氟量大，常用于尚未完全萌出、难以严格隔湿的恒磨牙过渡性封闭。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2027-E-517286bf",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2027,
+          "raw": "简述释氟树脂基窝沟封闭剂的组成和防龋机制。",
+          "aspects": [
+            "病因/诱因",
+            "发病机制",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-9f2db4c0",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "非创伤性修复治疗(ART)的定义与适应证",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2021,
+      "earliestYear": 2021,
+      "crossSubjects": [],
+      "aspects": [
+        "定义/概念",
+        "治疗/处理",
+        "适应证/指征"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】非创伤性修复治疗（ART）的规范定义、核心特点及临床适应证。\n【分点作答】\n1. 定义：\n   非创伤性修复治疗（atraumatic restorative treatment，ART）是指仅使用手用器械（如挖匙、釉质斧/凿）清除龋洞内软化腐质，无需电动牙科设备与局部麻醉，随后使用高强度、具有化学粘接性及持续释放氟离子特性的玻璃离子水门汀（GIC）充填洞型并同步封闭相邻窝沟的微创防龋治龋技术。\n2. 适应证：\n   （1）牙体病变适应证：\n       ①恒牙与乳牙的单面龋洞（或手用器械能顺利进入的小型双面洞），病变累及牙本质浅、中层，窝洞开口足够大允许最小号挖匙进入去腐；\n       ②患牙无自发痛、夜间痛、叩痛、松动、牙龈瘘管及牙髓暴露，牙髓活力正常且无根尖周病变。\n   （2）适用人群与场景适应证：\n       ①缺乏水、电及现代牙科综合治疗设备的偏远贫困地区或基层社区、学校大规模现场防龋治龋项目；\n       ②对牙科涡轮机噪声与注射麻醉存在高度恐惧的学龄前儿童及焦虑患者；\n       ③行动不便的居家老年人、养老院老人及身心残障人士的床旁口腔诊疗。\n【高频扩展/易混辨析】ART禁忌证：已发生牙髓炎/根尖周炎、有瘘管或肿胀、牙髓暴露、龋洞开口极小且周围为厚实完整釉质（手用器械无法进入）以及承受巨大咬合力的广泛多面大面积缺损。",
+      "questions": [
+        {
+          "id": "Q-26-NKU-2021-E-b26c3f33",
+          "schoolId": "26-NKU",
+          "schoolName": "南开大学",
+          "year": 2021,
+          "raw": "试述非创伤性修复治疗（ART）的定义与适应证。",
+          "aspects": [
+            "定义/概念",
+            "适应证/指征",
+            "治疗/处理"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-bebcc197",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "预防性树脂充填的适应证",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2023,
+      "earliestYear": 2023,
+      "crossSubjects": [],
+      "aspects": [
+        "适应证/指征",
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】预防性树脂充填（PRR）的临床适应证及其与窝沟封闭的系统对比。\n【分点作答】\n1. 预防性树脂充填（PRR）的适应证：\n   （1）患牙𬌗面、颊/舌面深窝沟底部已存在局限性早期微龋或可疑龋坏（探针卡住且局部变软着色），病变仅限于釉质层或牙本质浅中层、范围小，尚未波及牙髓。\n   （2）同一牙面除局部微小龋损外，其余相连或相邻窝沟虽未患龋但较深、存在明显患龋风险。\n   （3）患牙可实现有效隔湿（确保树脂粘接与窝沟封闭质量）。\n2. 窝沟封闭与预防性树脂充填的核心区别：\n   （1）适应证与病变状态：窝沟封闭用于“完全健康无龋”或仅极表浅可疑脱矿的深窝沟（一级预防）；PRR用于“已有局限性早期窝沟龋损”的患牙（兼具二级预防微创治疗与一级预防封闭）。\n   （2）是否去除牙体组织：窝沟封闭属于完全无创操作，不磨除任何牙体硬组织；PRR需使用微小车针精确去除窝沟内已龋坏变软的牙体组织（不做预防性扩展）。\n   （3）使用材料：窝沟封闭仅使用单一窝沟封闭剂；PRR依据洞型深度（A/B/C型）需联合使用粘接剂、流动树脂或复合树脂（必要时垫底）充填微小洞型，再于其余窝沟表面涂布窝沟封闭剂。\n   （4）操作复杂度与防龋定位：窝沟封闭操作简便快捷，适合大规模社区儿童群体项目；PRR操作精细度更高，需在口腔诊室牙科综合治疗台上完成。\n【高频扩展/易混辨析】本质区别一句话概括：窝沟封闭是“无龋不磨牙，纯封闭防龋”；PRR是“微龋只去腐不扩展，树脂补小洞 + 周边全封闭”。",
+      "questions": [
+        {
+          "id": "Q-26-NKU-2023-E-e5856664",
+          "schoolId": "26-NKU",
+          "schoolName": "南开大学",
+          "year": 2023,
+          "raw": "试述预防性树脂充填的适应证。",
+          "aspects": [
+            "适应证/指征",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-387d5835",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "饮水加氟防龋的基本原则",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2024,
+      "earliestYear": 2024,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】社区饮水加氟（water fluoridation）防龋的科学性与安全性基本原则。\n【分点作答】\n饮水加氟是在低氟地区通过市政集中供水系统人为调整饮水氟浓度至最适水平以群体防龋的公共卫生措施，实施必须严格遵循以下基本原则：\n1. 基线评估原则（低氟与高龋前提）：\n   实施前必须全面调查当地原有天然饮水氟浓度（仅适用于饮水氟浓度＜0.5 mg/L的低氟区）、人群总氟摄入量（含食物、茶、含氟牙膏及空气燃煤氟）、龋病流行水平及氟牙症基线患病率，确有防龋需求且无氟中毒风险方可开展。\n2. 最适浓度动态调控原则（兼顾防龋最大效应与防氟牙症安全红线）：\n   根据当地年平均气温与居民日均饮水量科学确定适宜氟浓度（传统标准为0.7～1.2 mg/L，温热地区取低值、寒冷地区取高值；目前WHO及多国最新指南推荐统一安全有效浓度约为0.7 mg/L，我国生活饮用水卫生标准上限为1.0 mg/L）。\n3. 集中供水与严格监测质控原则：\n   必须依托完善的市政集中自来水厂实施，配备精确自动加氟计量设备与专业技术人员；建立每日水厂出厂水及管网末梢水氟浓度监测制度，确保水氟稳定达标、严防超标事故。\n4. 卫生安全、经济可行与综合防氟协同原则：\n   加氟前须经政府公共卫生部门审批、充分向社区公众科普沟通以获得社会认同；同时统筹协调当地其他用氟措施（如不重复推行食盐/牛奶加氟，指导低龄儿童控制含氟牙膏用量），并定期追踪评估人群防龋效果与氟牙症发生率。\n【高频扩展/易混辨析】我国因幅员辽阔、部分地区存在燃煤型/饮水型地方性氟中毒及饮茶习惯，目前一般不推行全国性饮水加氟，而以局部用氟（含氟牙膏、涂氟）为绝对主流；但饮水加氟原则仍是考研经典高频简答题。",
+      "questions": [
+        {
+          "id": "Q-07-FDU-2024-E-33a9d626",
+          "schoolId": "07-FDU",
+          "schoolName": "复旦大学",
+          "year": 2024,
+          "raw": "试述饮水加氟防龋的基本原则。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-99b7e6d5",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "龋病的三级预防措施",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2026,
+      "earliestYear": 2026,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】\n本题考查儿童龋病的三级预防策略及具体口腔保健技术措施。\n【分点作答】\n1. 有效清除牙菌斑（机械预防）\n   ① 婴儿出牙前用干净湿纱布擦拭牙龈；第一颗乳牙萌出即开始由家长用指套或儿童软毛牙刷每日早晚刷牙。\n   ② 6～7岁前儿童手部精细动作未完善，须由家长协助或监督刷牙（圆弧刷牙法等），并每日使用牙线清洁相邻乳磨牙邻面。\n2. 合理使用氟化物防龋\n   ① 家庭日常：按年龄规范使用含氟牙膏（3岁以下米粒大小，3～6岁豌豆大小，嘱吐出勿吞咽）。\n   ② 专业局部用氟：高危儿童每3～6个月由口腔医师行全口涂氟（氟保护漆、氟化泡沫等）。\n3. 窝沟封闭与预防性树脂充填\n   对深窝沟的乳磨牙（3～4岁）、第一恒磨牙（6～8岁）及第二恒磨牙（11～13岁），在完全萌出且无龋时及时行窝沟封闭，有效预防窝沟龋。\n4. 科学饮食管理与喂养习惯\n   控制糖类及碳酸/含糖饮料的摄入频率（尤其减少两餐间甜食零食）；避免婴幼儿含奶瓶入睡或频繁夜奶，1岁左右逐步戒除奶瓶；多进食富含纤维素、需充分咀嚼的食物。\n5. 定期口腔健康检查与早期干预\n   第一颗乳牙萌出后6个月内（最迟1岁前）建立口腔健康档案，此后每3～6个月定期检查一次；对早期白垩斑脱矿及时行再矿化治疗，对已形成龋洞者早发现、早充填，阻断进展。\n6. 口腔健康教育\n   加强对家长、孕产妇及托幼/学校教师的口腔卫生宣教，纠正“乳牙要换不用治”的误区，同时阻断致龋菌（如变形链球菌）在母婴间的早期垂直传播。\n【高频扩展/易混辨析】\n预防措施需紧扣“菌斑控制 + 氟化物 + 窝沟封闭 + 控糖喂养 + 定期检查与宣教”五大支柱，并注明具体年龄节点（如窝沟封闭黄金期）。",
+      "questions": [
+        {
+          "id": "Q-17-HUCM-2026-E-7958e733",
+          "schoolId": "17-HUCM",
+          "schoolName": "湖南中医药大学",
+          "year": 2026,
+          "raw": "简述龋病的三级预防措施。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-97c70195",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "龋病的分级预防",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2026,
+      "earliestYear": 2026,
+      "crossSubjects": [],
+      "aspects": [
+        "分类/分型",
+        "预防/注意事项"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n龋病一级、二级、三级分级预防的核心目标与对应具体措施。\n【分点作答】\n1. 一级预防（病因预防，防患于未然）：针对健康人群及易感牙面消除致龋因素。措施包括：口腔健康教育与有效菌斑控制（巴氏刷牙法、牙线）、科学饮食控糖（减频次、用木糖醇代糖）、全身及局部应用氟化物（含氟牙膏、专业涂氟、饮水加氟）、儿童深窝沟磨牙行窝沟封闭及定期口腔风险评估。\n2. 二级预防（三早预防：早发现、早诊断、早治疗）：在龋病早期及时截断进展、防止波及牙髓。措施包括：定期口腔检查及咬翼片早期筛查隐匿性龋；对早期非成洞白垩斑行再矿化治疗（高氟、CPP-ACP）或渗透树脂封闭；对浅、中、深龋及时规范微创去腐充填。\n3. 三级预防（防止并发症与恢复功能）：对已进展至牙髓/根尖周或造成大面积缺损、缺失的患牙进行挽救与康复。措施包括：及时行活髓保存术或规范根管治疗术防止感染扩散至颌骨与间隙；对残冠残根及缺失牙行桩核冠、固定/可摘义齿或种植修复，重建口颌咀嚼与美学功能。\n【高频扩展/易混辨析】\n三级预防层层递进，公共卫生投入在一级预防上最具成本效益。",
+      "questions": [
+        {
+          "id": "Q-26-NKU-2026-E-f4e54222",
+          "schoolId": "26-NKU",
+          "schoolName": "南开大学",
+          "year": 2026,
+          "raw": "试述龋病的分级预防。",
+          "aspects": [
+            "分类/分型",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-3d00ef40",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "龋病的危险因素、龋病风险评估的概念及其临床意义",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2022,
+      "earliestYear": 2022,
+      "crossSubjects": [],
+      "aspects": [
+        "作用/意义",
+        "定义/概念",
+        "病因/诱因",
+        "诊断/检查"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】龋病的主要危险因素、龋病风险评估（CRA）的定义及其临床指导意义。\n【分点作答】\n1. 龋病的主要危险因素：\n   （1）生物学与口腔局部因素：高水平致龋菌（变形链球菌、乳杆菌）定植、菌斑控制不良、深而窄的窝沟解剖形态、唾液分泌量减少（口干症、放疗、用药）及缓冲能力降低、牙列拥挤或佩戴正畸矫治器/活动义齿。\n   （2）既往患龋史（最强预测因子）：口腔内存在活动性龋损、早期白垩斑、近2～3年内有新发龋或充填体、母亲/照护者患重度龋。\n   （3）饮食与行为因素：高频摄入精制蔗糖、碳酸含糖饮料及粘性甜食，婴幼儿不良夜奶或含奶瓶入睡习惯，缺乏含氟牙膏刷牙习惯。\n   （4）社会经济与系统因素：低社会经济地位、受教育程度偏低、缺乏定期口腔保健就诊条件及全身慢性病影响自理能力。\n2. 龋病风险评估（CRA）的概念：\n   CRA是指通过综合采集患者的既往患龋史、致龋危险因素、保护因素（用氟、唾液、良好卫生等）及临床检查信息，系统评估并预测个体在未来一定时期内发生新龋或现有龋损进展可能性的过程，将患者分为低、中、高（或极高）风险等级。\n3. 临床意义：\n   （1）实现个体化精准防龋管理：改变“一刀切”模式，针对不同风险等级制定差异化干预方案（如高风险者强化高浓度涂氟、窝沟封闭、饮食指导与抗菌控制）。\n   （2）科学确定复诊随访间隔：低风险者每6～12个月复查一次，中风险每6个月，高风险缩短至每3个月，提高诊疗与公共卫生资源利用效率。\n   （3）指导微创治疗决策：帮助医师判断早期釉质脱矿斑是采取非手术再矿化观察还是微创充填干预，并动态追踪预防措施的成效。\n   （4）增强患者自我管理依从性：直观呈现个体危险因素，激发患者改变饮食与口腔卫生行为的主动性。\n【高频扩展/易混辨析】临床中预测未来患龋最强的单一指标是“既往及当前活动性患龋经验”；答题时将危险因素按“局部生物/既往史/饮食行为/社会经济”四类归纳尤为清晰。",
+      "questions": [
+        {
+          "id": "Q-25-NJU-2022-E-81adc2e4",
+          "schoolId": "25-NJU",
+          "schoolName": "南京大学",
+          "year": 2022,
+          "raw": "简述龋病的危险因素、龋病风险评估的概念及其临床意义。",
+          "aspects": [
+            "定义/概念",
+            "病因/诱因",
+            "诊断/检查",
+            "作用/意义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-2d179cdc",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "龋病的发病机制与预防措施",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2015,
+      "earliestYear": 2015,
+      "crossSubjects": [],
+      "aspects": [
+        "发病机制",
+        "预防/注意事项"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n龋病的现代多因素/生态菌斑发病机制及对应四维综合预防措施。\n【分点作答】\n1. 发病机制：\n（1）四联因素与微生态失衡：口腔致龋菌（变形链球菌、乳酸杆菌等）黏附于牙面获得性膜形成菌斑生物膜，高频利用食物中的蔗糖等可发酵碳水化合物产酸并合成细胞外不溶性葡聚糖；在足够作用时间内局部pH持续降至临界值（釉质5.5、牙本质/牙骨质6.0～6.7）以下，打破口腔菌群微生态平衡，使产酸耐酸菌占优。\n（2）病理破坏过程：无机矿物质（羟基磷灰石）持续溶解脱矿，脱矿速率超过唾液再矿化速率，随后细菌蛋白酶及牙本质内源性MMPs降解有机胶原基质，最终造成牙体硬组织崩解成洞。\n2. 预防措施（围绕阻断四联因素）：\n（1）控制牙菌斑（针对细菌）：每日至少2次有效刷牙（巴氏刷牙法）、使用牙线清洁邻面、定期专业洁治与化学抑菌漱口水辅助。\n（2）合理饮食与控糖（针对食物与时间）：降低蔗糖及含糖饮料摄入频次，避免睡前进食甜食，餐后及时漱口缩短产酸时间，推广木糖醇等代糖。\n（3）增强宿主抗龋力（针对宿主）：广泛使用含氟牙膏、定期专业局部涂氟促进再矿化与形成氟磷灰石；对儿童青少年深窝沟磨牙行窝沟封闭；保护唾液分泌功能。\n（4）分级管理与定期随访：开展龋病危险性评估（CRA），每3～12个月定期检查做到早防早治。\n【高频扩展/易混辨析】\n“脱矿与再矿化动态平衡”是现代龋病机制核心，早期白垩斑阶段完全可通过干预逆转。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2015-E-2ff5280e",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2015,
+          "raw": "试述龋病的发病机制与预防措施。",
+          "aspects": [
+            "发病机制",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-bfb57ed8",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "龋病的发病机制及预防措施",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "发病机制",
+        "预防/注意事项"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n龋病的现代多因素/生态菌斑发病机制及对应四维综合预防措施。\n【分点作答】\n1. 发病机制：\n（1）四联因素与微生态失衡：口腔致龋菌（变形链球菌、乳酸杆菌等）黏附于牙面获得性膜形成菌斑生物膜，高频利用食物中的蔗糖等可发酵碳水化合物产酸并合成细胞外不溶性葡聚糖；在足够作用时间内局部pH持续降至临界值（釉质5.5、牙本质/牙骨质6.0～6.7）以下，打破口腔菌群微生态平衡，使产酸耐酸菌占优。\n（2）病理破坏过程：无机矿物质（羟基磷灰石）持续溶解脱矿，脱矿速率超过唾液再矿化速率，随后细菌蛋白酶及牙本质内源性MMPs降解有机胶原基质，最终造成牙体硬组织崩解成洞。\n2. 预防措施（围绕阻断四联因素）：\n（1）控制牙菌斑（针对细菌）：每日至少2次有效刷牙（巴氏刷牙法）、使用牙线清洁邻面、定期专业洁治与化学抑菌漱口水辅助。\n（2）合理饮食与控糖（针对食物与时间）：降低蔗糖及含糖饮料摄入频次，避免睡前进食甜食，餐后及时漱口缩短产酸时间，推广木糖醇等代糖。\n（3）增强宿主抗龋力（针对宿主）：广泛使用含氟牙膏、定期专业局部涂氟促进再矿化与形成氟磷灰石；对儿童青少年深窝沟磨牙行窝沟封闭；保护唾液分泌功能。\n（4）分级管理与定期随访：开展龋病危险性评估（CRA），每3～12个月定期检查做到早防早治。\n【高频扩展/易混辨析】\n“脱矿与再矿化动态平衡”是现代龋病机制核心，早期白垩斑阶段完全可通过干预逆转。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2014-E-75b3c072",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2014,
+          "raw": "试述龋病的发病机制及预防措施。",
+          "aspects": [
+            "发病机制",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-622f6df4",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "龋病的预防措施",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2023,
+      "earliestYear": 2023,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】龋病一级、二级、三级预防的核心内容与具体措施。\n【分点作答】\n1. 一级预防（病因预防——在龋病发生前阻止致龋过程）：\n   （1）口腔健康教育与促进：普及防龋知识，培养良好口腔卫生习惯与低糖健康饮食结构（减少蔗糖摄入频率，提倡木糖醇等代糖）。\n   （2）有效菌斑控制：指导每日早晚正确刷牙及使用牙线清除牙菌斑。\n   （3）合理应用氟化物：推广含氟牙膏、含氟漱口液、专业局部涂氟（氟保护漆/氟化泡沫），在低氟地区开展饮水/食盐/牛奶加氟，增强牙釉质抗酸能力。\n   （4）窝沟封闭：对适龄儿童恒磨牙及乳磨牙深窝沟实施封闭，阻断窝沟龋发生。\n   （5）定期口腔检查与龋病风险评估（CRA），对高危人群加强干预。\n2. 二级预防（三早预防——早发现、早诊断、早治疗，阻止早期龋向深龋及牙髓病发展）：\n   （1）早期诊断：通过定期临床视诊、探诊、咬翼X线片或荧光检测发现早期白垩斑及浅中龋。\n   （2）非手术与微创治疗：对早期未成洞的釉质脱矿白垩斑行再矿化治疗（高浓度局部氟化物、CPP-ACP、渗透树脂）；对局限于窝沟的微小龋行预防性树脂充填（PRR）；对浅中龋及时行去腐微创充填或非创伤性修复治疗（ART）。\n3. 三级预防（康复防残预防——治疗并发症、保存患牙与恢复咀嚼功能）：\n   （1）治疗牙髓病与根尖周病：对已波及牙髓或根尖周的深龋患牙，及时行活髓保存治疗（盖髓术、活髓切断术）或完善根管治疗术，防止根尖周感染扩散及牙齿拔除。\n   （2）缺损与缺失修复：对牙体大面积缺损者行嵌体、高嵌体或全冠修复恢复外形与功能；对因重度龋坏无法保留而拔除的患牙，及时行固定义齿、活动义齿或种植修复，防止邻牙倾斜、对颌牙伸长及咀嚼功能丧失。\n【高频扩展/易混辨析】龋病三级预防层级分明：一级防成龋（宣教/控糖/刷牙/用氟/窝沟封闭），二级治早龋（再矿化/PRR/ART/早期充填），三级治髓根保牙并修复（根管治疗/冠修复/义齿修复）。",
+      "questions": [
+        {
+          "id": "Q-45-WMU-2023-E-617541bd",
+          "schoolId": "45-WMU",
+          "schoolName": "温州医科大学",
+          "year": 2023,
+          "raw": "简述龋病的预防措施。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-2dc28951",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U02",
+      "type": "essay",
+      "title": "龋病非药物治疗的适应证及氟化物防龋的机制",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2020,
+      "earliestYear": 2020,
+      "crossSubjects": [],
+      "aspects": [
+        "发病机制",
+        "治疗/处理",
+        "适应证/指征",
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】龋病非药物（机械/物理微创）治疗的适应证及氟化物防龋的核心机制。\n【分点作答】\n1. 龋病非药物治疗（此处涵盖非手术行为/机械干预及去腐充填等非药物方法，临床亦指针对早期非成洞龋的饮食控糖、菌斑控制、窝沟封闭及针对成洞龋的微创充填/ART等）的适应证：\n   （1）非药物预防与早期阻断适应证：①光滑面或窝沟早期釉质白垩斑（未成洞）可通过严格菌斑控制、低糖饮食指导配合窝沟封闭/树脂渗透阻断进展；②深而窄的易患龋窝沟适用窝沟封闭。\n   （2）微创手术去腐充填适应证：①龋损已形成实质性釉质缺损或累及牙本质形成明显龋洞，无法仅靠药物再矿化恢复形态与自洁功能者；②局限性窝沟微小龋适用预防性树脂充填（PRR）；③牙本质浅中层单面洞且无牙髓症状者（尤其偏远地区或恐惧患儿）适用非创伤性修复治疗（ART）；④大面积龋坏需通过常规备洞充填、嵌体或全冠恢复牙体解剖形态与咀嚼功能者。\n2. 氟化物防龋的机制：\n   （1）降低釉质溶解度：F⁻取代羟磷灰石中的OH⁻形成更稳定耐酸的氟磷灰石，将釉质临界脱矿pH由5.5降至约4.5。\n   （2）促进早期脱矿再矿化（核心）：口腔低浓度F⁻（由牙面CaF₂储库缓释）加速唾液钙、磷离子向脱矿釉质沉积修复，使再矿化表层更具抗酸性。\n   （3）抑制致龋菌代谢与产酸：酸性环境下HF进入菌体解离酸化胞浆，抑制烯醇化酶等糖酵解关键酶活性，减少产酸及多糖合成。\n   （4）萌出前改善牙齿形态：适量全身氟可使牙尖圆钝、窝沟较宽浅，利于自洁。\n【高频扩展/易混辨析】遇到题干表述“龋病非药物治疗”时，兼顾回答“非药物保守阻断（控菌斑/控糖/窝沟封闭/树脂渗透）”与“非药物充填修复（PRR/ART/去腐充填）”两个层面的适应证，确保覆盖不同院校阅卷口径。",
+      "questions": [
+        {
+          "id": "Q-09-GZMU-2020-E-100579e4",
+          "schoolId": "09-GZMU",
+          "schoolName": "广州医科大学",
+          "year": 2020,
+          "raw": "试述龋病非药物治疗的适应证及氟化物防龋的机制。",
+          "aspects": [
+            "发病机制",
+            "适应证/指征",
+            "治疗/处理",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-40e2a2f5",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "term",
+      "title": "菌斑控制",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2020,
+      "earliestYear": 2020,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】菌斑控制（plaque control）是指通过机械和（或）化学方法，定期、有效地清除牙齿表面及龈缘附近的牙菌斑生物膜，并防止其再次形成堆积的口腔预防与治疗措施。\n【关键特征/机制】分为个人自我控制（正确刷牙如改良Bass法、使用牙线、牙间隙刷、冲牙器及辅助含漱液）与专业控制（专业超声洁治、手工刮治及牙面抛光）；机械清除始终是菌斑控制最根本、最有效的方法，化学药物仅起辅助作用。\n【临床意义/易混对比】牙菌斑生物膜是龋病与牙周病的共同始动因子，因此菌斑控制是预防和控制牙周病、龋病最核心且需终身坚持的基础措施。",
+      "questions": [
+        {
+          "id": "Q-21-KMU-2020-T-995ea25a",
+          "schoolId": "21-KMU",
+          "schoolName": "昆明医科大学",
+          "year": 2020,
+          "raw": "菌斑控制（plaque control）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-bec54294",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "控制菌斑的方法",
+      "matchRule": "strict_synonym_essay",
+      "freq": 2,
+      "schoolCount": 1,
+      "latestYear": 2024,
+      "earliestYear": 2011,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】牙菌斑控制的分层策略：机械清除为主、化学药物辅助、生态与行为干预结合。\n【分点作答】\n1. 机械清除法（最根本、最有效）：\n   (1) 自我菌斑控制：正确刷牙（成人推荐改良Bass水平颤动拂刷法，儿童推荐圆弧刷牙法，每日2次、每次≥2分钟）、邻面清洁工具（牙线、牙间隙刷、冲牙器）及舌苔清洁。\n   (2) 专业菌斑控制：定期口腔检查、龈上洁治术、龈下刮治与根面平整术（SRP）、牙面抛光及消除菌斑滞留因素（去除不良修复体、充填龋洞、调𬌗）。\n2. 化学药物控斑（机械法的有效辅助）：\n   (1) 氯己定（0.12%～0.2%含漱液）：广谱高效、能与黏膜及获得性膜结合发挥长效缓释抑菌作用，为化学控斑金标准（长期使用可致牙面着色、味觉改变）。\n   (2) 其他化学制剂：西吡氯铵（CPC）、精油类（如李施德林）、三氯生、过氧化氢及氟化亚锡等。\n3. 生物与生态控斑（辅助与前沿方向）：控制蔗糖摄入频率、木糖醇替代甜味剂（变形链球菌无法代谢产酸）、益生菌调节、葡聚糖酶分解基质及防龋疫苗研究。\n4. 菌斑监测：使用菌斑显示剂染色并记录菌斑指数（PLI），菌斑百分率控制在20%以下为临床基本达标。\n【高频扩展/易混辨析】临床切记：化学漱口水无法穿透成熟厚重菌斑生物膜，必须先以机械方式破坏膜结构。",
+      "questions": [
+        {
+          "id": "Q-39-SMU-2024-E-091c9d24",
+          "schoolId": "39-SMU",
+          "schoolName": "南方医科大学",
+          "year": 2024,
+          "raw": "简述控制菌斑的方法。",
+          "aspects": [
+            "综合论述"
+          ]
+        },
+        {
+          "id": "Q-39-SMU-2011-E-091c9d24",
+          "schoolId": "39-SMU",
+          "schoolName": "南方医科大学",
+          "year": 2011,
+          "raw": "简述控制菌斑的方法。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-e8530b6d",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "牙周病的三级预防",
+      "matchRule": "strict_synonym_essay",
+      "freq": 2,
+      "schoolCount": 2,
+      "latestYear": 2023,
+      "earliestYear": 2013,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】牙周病三级预防的分层目标与核心措施。\n【分点作答】\n1. 一级预防（病因预防——防发病）：\n   面向牙周健康人群，旨在消除菌斑始动因子及危险因素，防止牙龈炎与牙周炎发生。措施包括：开展口腔健康教育、普及改良Bass刷牙法与牙线/牙间隙刷等自我菌斑控制、倡导戒烟与控糖、定期口腔检查与专业预防性洁治，以及及时消除不良修复体、食物嵌塞等局部促进因素。\n2. 二级预防（三早预防——早诊早治、阻断进展）：\n   面向早期牙龈炎及轻中度牙周炎患者，旨在早期发现病变、清除龈上/龈下感染物、制止附着丧失与骨吸收。措施包括：人群牙周筛查（CPI）与临床牙周探诊及X线早诊、规范牙周基础治疗（龈上洁治、龈下刮治与根面平整SRP、局部抗菌用药、调𬌗）、必要时行牙周手术（翻瓣术、GTR等）消除深牙周袋。\n3. 三级预防（康复防残预防——保存患牙、重建功能、防止复发）：\n   面向重度牙周炎患者，旨在最大限度保存剩余牙列、恢复咀嚼美观功能并终身防复发。措施包括：拔除无保留价值患牙、对可保留松动牙行夹板固定、规范义齿/种植修复重建稳定咬合，以及建立终身规律的牙周支持治疗（SPT，每3～6个月定期维护复查）。\n【高频扩展/易混辨析】牙周病三级预防以“终身菌斑控制”为灵魂，一级靠自我刷牙+定期洁治，二级靠SRP+牙周手术，三级靠拔无望牙+修复+终身SPT。",
+      "questions": [
+        {
+          "id": "Q-15-HENU-2023-E-1dcae7fc",
+          "schoolId": "15-HENU",
+          "schoolName": "河南大学",
+          "year": 2023,
+          "raw": "试述牙周病的三级预防。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        },
+        {
+          "id": "Q-08-GXMU-2013-E-b0c41006",
+          "schoolId": "08-GXMU",
+          "schoolName": "广西医科大学",
+          "year": 2013,
+          "raw": "简述牙周病的三级预防。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-8a5a5ba1",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "举例说明牙周病的分级预防",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2013,
+      "earliestYear": 2013,
+      "crossSubjects": [],
+      "aspects": [
+        "分类/分型",
+        "预防/注意事项"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心考点】\n牙周病三级预防的概念体系及各级别的具体临床/社区实践举例。\n【分点作答】\n1. **一级预防（病因预防——在牙周组织尚未发生病变前消除致病因素）**：\n   - **目标**：预防牙龈炎和牙周炎的发生，维持牙周健康。\n   - **具体举例**：\n     ① 开展社区/学校口腔健康宣教，指导群众掌握 **改良Bass刷牙法** 并每日配合使用 **牙线或牙间隙刷** 有效清除邻面菌斑；\n     ② 倡导戒烟、合理膳食与规律作息，积极控制糖尿病等全身危险因素；\n     ③ 健康人群每6～12个月进行一次定期口腔检查及预防性龈上洁治。\n2. **二级预防（“三早”预防——早期发现、早期诊断、早期治疗）**：\n   - **目标**：在牙龈炎或早期牙周炎阶段及时干预，阻断炎症向深层牙周支持组织进展。\n   - **具体举例**：\n     ① 社区或临床筛查中通过 **社区牙周指数（CPI）** 早期识别牙龈出血、牙石与浅牙周袋；\n     ② 对牙龈炎和轻度牙周炎患者及时施行 **牙周基础治疗**（龈上洁治术、龈下刮治与根面平整术SRP）；\n     ③ 及时拆除不良修复体悬突、充填邻面龋洞、消除食物嵌塞等局部菌斑滞留因素。\n3. **三级预防（防残与康复预防——针对中重度牙周破坏控制病情、恢复功能）**：\n   - **目标**：最大限度保存余留天然牙，防止牙列丧失与咀嚼功能障碍，提高生活质量。\n   - **具体举例**：\n     ① 对基础治疗后仍存在深牙周袋或骨下缺损的患牙实施 **牙周手术治疗**（如翻瓣术、引导性组织再生术GTR、骨移植术）；\n     ② 对因牙周炎导致的松动牙、移位牙及缺牙实施 **松牙固定术、正畸排齐及义齿/种植修复** 以重建稳定咬合；\n     ③ 制定个体化的终身 **牙周支持治疗（SPT）** 复查计划（每3～6个月复诊洁治与监测）。\n【高频扩展/易混辨析】\n答题时务必“级别定义 + 具体举措举例”一一对应，一级重“未病先防（控菌斑/戒烟）”，二级重“既病防变（CPI筛查/基础治疗SRP）”，三级重“防残康复（牙周手术/修复重建/SPT）”。",
+      "questions": [
+        {
+          "id": "Q-39-SMU-2013-E-74ff20da",
+          "schoolId": "39-SMU",
+          "schoolName": "南方医科大学",
+          "year": 2013,
+          "raw": "举例说明牙周病的分级预防。",
+          "aspects": [
+            "分类/分型",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-a85406f9",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "刷牙时应注意哪些问题",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2018,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心考点】\n科学有效刷牙应注意的核心要点（工具选择、方法力度、时间频次、分区覆盖及特殊禁忌）。\n【分点作答】\n1. **选用合适的刷牙工具与牙膏**：\n   - 优先选择 **小头、软毛、刷毛末端磨圆** 的保健牙刷，以便深入后牙区并避免损伤牙龈与牙颈部；每 **3个月**（或刷毛卷曲分叉时）及时更换牙刷；常规使用适量 **含氟牙膏**（成人黄豆大小，3～6岁儿童豌豆大，3岁以下米粒大）。\n2. **掌握正确的刷牙方法（避免拉锯式横刷）**：\n   - 成人推荐 **改良Bass刷牙法（水平颤动拂刷法）**：刷毛与牙长轴呈 **45°角** 指向根尖方向进入龈沟，短距离（2～3 mm）轻柔水平颤动数次后向冠方拂刷；儿童推荐圆弧刷牙法（Fones法）。严禁暴力横刷，以免导致 **楔状缺损和牙龈退缩**。\n3. **保证充足的刷牙时间与频次**：\n   - 坚持每天早晚刷牙 **2次**（睡前刷牙尤为重要，因夜间唾液分泌减少、自洁作用减弱），每次刷牙有效时间不少于 **2～3分钟**。\n4. **全面有序覆盖所有牙面，避免遗漏死角**：\n   - 按固定顺序（如右上→左上→左下→右下）依次刷净唇颊面、舌腭面及𬌗面；重点清洁易堆积菌斑的 **龈缘、后牙远中面及下颌前牙舌面**（前牙舌面可将牙刷竖起上下刷），刷完可轻刷舌背减少口臭。\n5. **控制适宜力度与特殊时机注意**：\n   - 刷牙力度轻柔适中（约150～200 g，以刷毛微微弯曲为宜）；进食大量酸性食物或碳酸饮料后，建议先用清水漱口，待 **30分钟左右** 唾液缓冲再矿化后再刷牙，减少釉质酸蚀磨耗。\n6. **联合使用邻面清洁工具**：\n   - 刷牙只能清除约60%～70%的菌斑，无法彻底清洁牙邻面，应每日配合使用 **牙线或牙间隙刷** 清除邻面菌斑。\n【高频扩展/易混辨析】\n临床口腔健康教育常强调“3-3-3”误区纠正：现代循证推荐每天早晚各1次有效刷牙（≥2分钟）+ 每日1次牙线，核心在于 **有效清除菌斑质量** 而非盲目增加次数或用力猛刷。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2018-E-e219061f",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2018,
+          "raw": "简述刷牙时应注意哪些问题。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-468c387b",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "巴氏刷牙法(Bass刷牙法)的操作要点",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2019,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "设计/操作"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】改良巴氏刷牙法（Bass刷牙法/水平颤动拂刷法）的标准化操作步骤与技术要点。\n【分点作答】\n1. 刷牙工具准备：选用刷头小巧、刷毛柔软且顶端磨圆的保健牙刷，挤取适量含氟牙膏。\n2. 刷毛定位与角度（核心关键）：将刷毛置于牙颈部与牙龈交界处，使刷毛与牙齿长轴呈45°角（上颌牙刷毛朝上指向根方，下颌牙刷毛朝下指向根方），轻加压使部分刷毛尖端轻柔进入龈沟内，部分覆盖龈缘与牙面。\n3. 短距离水平颤动：以2～3颗牙为一组，在原位做前后方向极短距离（约2～3 mm）的轻柔水平颤动，重复颤动约8～10次（约4～5秒），以震松并清除龈沟内及龈缘处的菌斑，注意切忌大范围拉锯式横刷。\n4. 拂刷牙面（改良Bass法精髓）：水平颤动后，顺着牙缝方向将刷毛向咬合面/切端方向轻柔转动拂刷（上牙向下刷、下牙向上刷），清除牙冠唇/颊/舌面菌斑。\n5. 特殊区域操作：\n   （1）上下前牙舌/腭侧：将牙刷竖立放置，利用刷头前部（先端）刷毛紧贴牙面与龈缘，沿牙长轴做上下轻柔颤动拂刷；\n   （2）后牙咬合面（𬌗面）：刷毛垂直紧压𬌗面窝沟，做前后短距离来回拉刷；\n   （3）最后一颗磨牙远中面：微闭口放松颊肌，将刷头伸至最后磨牙远中绕刷清洁。\n6. 顺序与时长要求：按固定分区顺序（如右上颊→左上颊→左上腭→右上腭→左下颊→右下颊→右下舌→左下舌→𬌗面）逐区重叠移动，全口每次有效刷牙时间不少于2～3分钟，早晚各1次。\n【高频扩展/易混辨析】Bass法采分关键词：“45°指向根方入龈沟 + 2～3颗牙一组 + 2～3 mm短距水平颤动 + 向𬌗面拂刷 + 前牙舌侧竖刷 + 2～3分钟”。",
+      "questions": [
+        {
+          "id": "Q-07-FDU-2019-E-b64af253",
+          "schoolId": "07-FDU",
+          "schoolName": "复旦大学",
+          "year": 2019,
+          "raw": "试述巴氏刷牙法（Bass刷牙法）的操作要点。",
+          "aspects": [
+            "设计/操作"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-5592f908",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "牙周病三级预防的内容",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2016,
+      "earliestYear": 2016,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】牙周病三级预防的分层目标与核心措施。\n【分点作答】\n1. 一级预防（病因预防——防发病）：\n   面向牙周健康人群，旨在消除菌斑始动因子及危险因素，防止牙龈炎与牙周炎发生。措施包括：开展口腔健康教育、普及改良Bass刷牙法与牙线/牙间隙刷等自我菌斑控制、倡导戒烟与控糖、定期口腔检查与专业预防性洁治，以及及时消除不良修复体、食物嵌塞等局部促进因素。\n2. 二级预防（三早预防——早诊早治、阻断进展）：\n   面向早期牙龈炎及轻中度牙周炎患者，旨在早期发现病变、清除龈上/龈下感染物、制止附着丧失与骨吸收。措施包括：人群牙周筛查（CPI）与临床牙周探诊及X线早诊、规范牙周基础治疗（龈上洁治、龈下刮治与根面平整SRP、局部抗菌用药、调𬌗）、必要时行牙周手术（翻瓣术、GTR等）消除深牙周袋。\n3. 三级预防（康复防残预防——保存患牙、重建功能、防止复发）：\n   面向重度牙周炎患者，旨在最大限度保存剩余牙列、恢复咀嚼美观功能并终身防复发。措施包括：拔除无保留价值患牙、对可保留松动牙行夹板固定、规范义齿/种植修复重建稳定咬合，以及建立终身规律的牙周支持治疗（SPT，每3～6个月定期维护复查）。\n【高频扩展/易混辨析】牙周病三级预防以“终身菌斑控制”为灵魂，一级靠自我刷牙+定期洁治，二级靠SRP+牙周手术，三级靠拔无望牙+修复+终身SPT。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2016-E-62e4b1e2",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2016,
+          "raw": "试述牙周病三级预防的内容。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-273f4e4d",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "牙周病分级预防的内容及牙周基础治疗的主要内容",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2021,
+      "earliestYear": 2021,
+      "crossSubjects": [],
+      "aspects": [
+        "分类/分型",
+        "治疗/处理",
+        "预防/注意事项"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心考点】\n牙周病三级预防的具体内容及牙周基础治疗（第一阶段治疗）的主要临床内容。\n【分点作答】\n1. **牙周病的三级预防内容**：\n   （1）**一级预防（病因预防/促进健康与特殊防护）**：在牙周病发生前消除致病因素。\n       - 普及口腔健康教育，推广有效机械控菌斑（改良Bass刷牙法、牙线、牙间隙刷）；\n       - 戒烟、控制血糖等全身危险因素，均衡营养，定期口腔健康检查与预防性洁治。\n   （2）**二级预防（早期发现、早期诊断、早期治疗）**：在疾病早期阻断进展、防止不可逆破坏。\n       - 早期发现并彻底治疗牙龈炎及早期牙周炎；\n       - 开展规范的 **牙周基础治疗**（洁治、刮治、根面平整、消除菌斑滞留因素），定期复查监测牙周袋与附着水平。\n   （3）**三级预防（防止功能障碍与康复治疗）**：针对中重度牙周炎已造成组织破坏者，最大限度保留天然牙并恢复咀嚼功能。\n       - 实施牙周手术治疗（翻瓣术、引导性组织再生术GTR、植骨术、截根术等）；\n       - 对症开展牙周-正畸-修复联合治疗（松牙固定、调𬌗、缺失牙修复重建咬合）及终身 **牙周支持治疗（SPT）**。\n2. **牙周基础治疗（第一阶段治疗）的主要内容**：\n   （1）**口腔卫生指导（OHI）与自我菌斑控制**：菌斑染色示教、指导正确使用牙刷、牙线及牙间隙刷，并督促戒烟；\n   （2）**龈上洁治术与龈下刮治、根面平整术（SRP）**：彻底清除龈上、龈下菌斑、牙石及病变牙骨质；\n   （3）**消除局部菌斑滞留与促进因素**：充填龋洞、调改或拆除不良修复体/悬突、纠正食物嵌塞、拔除无保留价值的患牙；\n   （4）**咬合调整与暂时性松牙固定**：消除明显𬌗创伤，稳定重度松动牙；\n   （5）**必要的辅助药物治疗**：针对特定重度或急性感染病例辅助使用局部或全身抗菌药物；\n   （6）**疗效再评估**：基础治疗完成4～8周后全面复查探诊深度、出血指数及菌斑指数，决定进入牙周手术阶段还是维护阶段。\n【高频扩展/易混辨析】\n牙周基础治疗是所有牙周病患者 **必须首先接受的核心治疗阶段**，贯穿二级预防的核心环节。",
+      "questions": [
+        {
+          "id": "Q-05-CQMU-2021-E-fe1877a3",
+          "schoolId": "05-CQMU",
+          "schoolName": "重庆医科大学",
+          "year": 2021,
+          "raw": "试述牙周病分级预防的内容及牙周基础治疗的主要内容。",
+          "aspects": [
+            "分类/分型",
+            "治疗/处理",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-6def4323",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "牙周病的三级预防措施",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】牙周病三级预防的分层目标与核心措施。\n【分点作答】\n1. 一级预防（病因预防——防发病）：\n   面向牙周健康人群，旨在消除菌斑始动因子及危险因素，防止牙龈炎与牙周炎发生。措施包括：开展口腔健康教育、普及改良Bass刷牙法与牙线/牙间隙刷等自我菌斑控制、倡导戒烟与控糖、定期口腔检查与专业预防性洁治，以及及时消除不良修复体、食物嵌塞等局部促进因素。\n2. 二级预防（三早预防——早诊早治、阻断进展）：\n   面向早期牙龈炎及轻中度牙周炎患者，旨在早期发现病变、清除龈上/龈下感染物、制止附着丧失与骨吸收。措施包括：人群牙周筛查（CPI）与临床牙周探诊及X线早诊、规范牙周基础治疗（龈上洁治、龈下刮治与根面平整SRP、局部抗菌用药、调𬌗）、必要时行牙周手术（翻瓣术、GTR等）消除深牙周袋。\n3. 三级预防（康复防残预防——保存患牙、重建功能、防止复发）：\n   面向重度牙周炎患者，旨在最大限度保存剩余牙列、恢复咀嚼美观功能并终身防复发。措施包括：拔除无保留价值患牙、对可保留松动牙行夹板固定、规范义齿/种植修复重建稳定咬合，以及建立终身规律的牙周支持治疗（SPT，每3～6个月定期维护复查）。\n【高频扩展/易混辨析】牙周病三级预防以“终身菌斑控制”为灵魂，一级靠自我刷牙+定期洁治，二级靠SRP+牙周手术，三级靠拔无望牙+修复+终身SPT。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2014-E-5c62328a",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2014,
+          "raw": "简述牙周病的三级预防措施。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-f83c0ac5",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "牙周病的菌斑控制方法",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2012,
+      "earliestYear": 2012,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】牙周病菌斑控制的机械方法、化学方法及专业与个人协同体系。\n【分点作答】\n1. 机械性菌斑控制（最根本、最有效的方法）：\n   （1）个人自我机械清除：\n       ①刷牙：每日早晚采用改良Bass刷牙法配合软毛保健牙刷或合格电动牙刷清除唇颊舌面、𬌗面及龈缘菌斑；\n       ②邻面清洁工具：牙间隙正常者每日使用牙线（或牙线棒）；牙龈退缩、牙缝增宽、根分叉暴露或佩戴固定正畸/固定桥者使用牙间隙刷（齿间刷）；辅助使用冲牙器（水牙线）冲洗龈缘与邻面食物残渣，使用刮舌器清洁舌背。\n   （2）专业机械菌斑清除：\n       由口腔医师定期实施超声龈上洁治、手工刮治、牙面抛光；对牙周炎患者行龈下刮治与根面平整（SRP），并消除不良修复体、悬突等菌斑滞留因素。\n2. 化学性菌斑控制（作为机械清除的辅助手段，不可替代刷牙）：\n   （1）抗菌含漱液：0.12%～0.2%氯己定含漱液（金标准广谱抑菌剂，适用于牙周术后或急性龈炎短期使用，长期用可致牙面着色与味觉改变）、西吡氯铵（CPC）、复方精油类含漱液等。\n   （2）含抗菌/抗炎成分牙膏：含氟化亚锡、锌盐等成分的功效型牙膏辅助抑制菌斑形成。\n   （3）局部牙周袋内缓释药物：米诺环素软膏等用于深牙周袋辅助抑菌。\n3. 菌斑显示与定期评估：\n   使用菌斑显示剂（如品红/荧光素）定期染色可视化检查菌斑分布，结合菌斑指数（PLI/O'Leary菌斑控制记录，目标菌斑百分率＜20%）指导患者针对性改进刷牙薄弱区。\n【高频扩展/易混辨析】记忆核心原则：“机械清除为主（刷牙+邻面工具+专业洁治），化学药物为辅（氯己定等），菌斑染色促反馈”。",
+      "questions": [
+        {
+          "id": "Q-52-ZZU-2012-E-8f93f904",
+          "schoolId": "52-ZZU",
+          "schoolName": "郑州大学",
+          "year": 2012,
+          "raw": "简述牙周病的菌斑控制方法。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-22188f3c",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U03",
+      "type": "essay",
+      "title": "菌斑控制的方法",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】牙周病菌斑控制的机械方法、化学方法及专业与个人协同体系。\n【分点作答】\n1. 机械性菌斑控制（最根本、最有效的方法）：\n   （1）个人自我机械清除：\n       ①刷牙：每日早晚采用改良Bass刷牙法配合软毛保健牙刷或合格电动牙刷清除唇颊舌面、𬌗面及龈缘菌斑；\n       ②邻面清洁工具：牙间隙正常者每日使用牙线（或牙线棒）；牙龈退缩、牙缝增宽、根分叉暴露或佩戴固定正畸/固定桥者使用牙间隙刷（齿间刷）；辅助使用冲牙器（水牙线）冲洗龈缘与邻面食物残渣，使用刮舌器清洁舌背。\n   （2）专业机械菌斑清除：\n       由口腔医师定期实施超声龈上洁治、手工刮治、牙面抛光；对牙周炎患者行龈下刮治与根面平整（SRP），并消除不良修复体、悬突等菌斑滞留因素。\n2. 化学性菌斑控制（作为机械清除的辅助手段，不可替代刷牙）：\n   （1）抗菌含漱液：0.12%～0.2%氯己定含漱液（金标准广谱抑菌剂，适用于牙周术后或急性龈炎短期使用，长期用可致牙面着色与味觉改变）、西吡氯铵（CPC）、复方精油类含漱液等。\n   （2）含抗菌/抗炎成分牙膏：含氟化亚锡、锌盐等成分的功效型牙膏辅助抑制菌斑形成。\n   （3）局部牙周袋内缓释药物：米诺环素软膏等用于深牙周袋辅助抑菌。\n3. 菌斑显示与定期评估：\n   使用菌斑显示剂（如品红/荧光素）定期染色可视化检查菌斑分布，结合菌斑指数（PLI/O'Leary菌斑控制记录，目标菌斑百分率＜20%）指导患者针对性改进刷牙薄弱区。\n【高频扩展/易混辨析】记忆核心原则：“机械清除为主（刷牙+邻面工具+专业洁治），化学药物为辅（氯己定等），菌斑染色促反馈”。",
+      "questions": [
+        {
+          "id": "Q-21-KMU-2014-E-2e94aaf6",
+          "schoolId": "21-KMU",
+          "schoolName": "昆明医科大学",
+          "year": 2014,
+          "raw": "简述菌斑控制的方法。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-7f588ee9",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "term",
+      "title": "口腔健康促进",
+      "matchRule": "exact_canonical_term",
+      "freq": 6,
+      "schoolCount": 4,
+      "latestYear": 2025,
+      "earliestYear": 2010,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】口腔健康促进（oral health promotion）是指通过制定公共卫生政策、营造支持性环境、加强社区行动、发展个人技能及调整卫生服务方向等综合社会与健康干预策略，促使人们自觉采纳有利于口腔健康的行为与生活方式，全面提高人群口腔健康水平的过程。\n【关键特征/机制】遵循WHO《渥太华宪章》五大行动领域，核心可概括为“口腔健康教育 + 环境与政策支持”（即健康教育是基础，行政法规、经济保障、社区环境与服务可及性是支撑）；例如在学校普及口腔健康课的同时推行免费窝沟封闭与减少校园含糖饮料供应。\n【临床意义/易混对比】口腔健康促进的内涵远大于口腔健康教育——口腔健康教育侧重“传授知识、改变个体行为”，而口腔健康促进强调政府、社会、环境与医疗系统多方协同创造“让健康选择变得容易”的社会条件。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2025-T-d16e7d40",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2025,
+          "raw": "口腔健康促进（oral health promotion）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2023-T-d16e7d40",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2023,
+          "raw": "口腔健康促进（oral health promotion）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2022-T-d16e7d40",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2022,
+          "raw": "口腔健康促进（oral health promotion）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-33-SDSMU-2019-T-d16e7d40",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2019,
+          "raw": "口腔健康促进（oral health promotion）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-47-XJTU-2019-T-d16e7d40",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2019,
+          "raw": "口腔健康促进（oral health promotion）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2010-T-d16e7d40",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2010,
+          "raw": "口腔健康促进（oral health promotion）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-4d46d564",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "term",
+      "title": "口腔健康教育",
+      "matchRule": "exact_canonical_term",
+      "freq": 2,
+      "schoolCount": 2,
+      "latestYear": 2021,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】口腔健康教育（oral health education）是指通过有计划、有组织、有系统的信息传播和教育干预活动，向个体、家庭及群体普及口腔健康科学知识、树立正确口腔保健信念、促使其自觉养成良好口腔卫生习惯并消除危险行为的过程。\n【关键特征/机制】核心路径遵循“知—信—行（KAP）”模式（获取知识→转变态度信念→形成健康行为）；常用形式包括大众传媒宣教、社区专题讲座、学校刷牙示范课、诊室椅旁一对一个体化指导及新媒体科普。\n【临床意义/易混对比】口腔健康教育是口腔健康促进的核心基础与前提，但单靠宣教若缺乏政策、经济与服务环境支持往往难以持久，故需与口腔健康促进有机结合。",
+      "questions": [
+        {
+          "id": "Q-52-ZZU-2021-T-ff9446ee",
+          "schoolId": "52-ZZU",
+          "schoolName": "郑州大学",
+          "year": 2021,
+          "raw": "口腔健康教育（oral health teaching）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-33-SDSMU-2018-T-c6f277f6",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2018,
+          "raw": "口腔健康教育（oral health education）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-d6425864",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "term",
+      "title": "社区口腔卫生服务",
+      "matchRule": "exact_canonical_term",
+      "freq": 2,
+      "schoolCount": 1,
+      "latestYear": 2024,
+      "earliestYear": 2023,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】社区口腔卫生服务（community oral health services）是指以社区为基本服务单元，以全体社区居民口腔健康需求为导向，融合预防、保健、健康教育、基本诊疗与康复为一体的连续性、综合性和可及性基层口腔卫生服务体系。\n【关键特征/机制】涵盖社区口腔健康状况监测、口腔健康教育、群体防病项目（涂氟、窝沟封闭）、重点人群保健（妇幼、老人、残障人士）、基本口腔医疗（简单充填、ART、洁治、急诊止痛）及向上级专科医院的双向转诊。\n【临床意义/易混对比】是实现“人人享有初级口腔卫生保健（POHC）”的落地载体，能以较低卫生经济学成本解决社区绝大多数常见口腔问题，缓解大型口腔医院诊疗压力。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2024-T-3f907753",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2024,
+          "raw": "社区口腔卫生服务（community oral health services）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-30-PKU-2023-T-3f907753",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2023,
+          "raw": "社区口腔卫生服务（community oral health services）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-fc03ee17",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "term",
+      "title": "初级口腔卫生保健",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2012,
+      "earliestYear": 2012,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】初级口腔卫生保健（primary oral health care，POHC）是世界卫生组织（WHO）初级卫生保健战略的重要组成部分，指在社区层面依靠适宜、实用且社会与个人均能负担的技术和方法，使社区内每一个人及家庭都能普遍获得的最基本口腔预防、保健与简单医疗服务。\n【关键特征/机制】坚持“公平可及、社区参与、预防为主、适宜技术（如含氟牙膏、窝沟封闭、ART）、多部门协作”五大原则，构成国家口腔卫生服务体系的最基层第一道防线。\n【临床意义/易混对比】核心目标是缩小城乡与阶层口腔健康差距，优先解决龋病、牙周病及口腔急症疼痛等高发基础问题，向上衔接二、三级口腔专科医疗服务。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2012-T-a692c528",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2012,
+          "raw": "初级口腔卫生保健（primary oral health care，POHC）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-1a46baae",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "口腔健康促进的任务",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2017,
+      "earliestYear": 2017,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔健康促进的定义、核心内容（渥太华宪章五大行动策略）及其主要任务。\n【分点作答】\n1. 概念：\n   口腔健康促进是指通过口腔健康教育以及政策、法规、经济、环境与卫生服务等综合社会干预，提高人群维护和改善自身口腔健康的能力与社会支持条件的过程（简言之：口腔健康促进 = 口腔健康教育 + 环境与政策支持）。\n2. 主要内容（依据WHO《渥太华宪章》五大领域）：\n   （1）制定促进口腔健康的公共政策：如将儿童窝沟封闭/涂氟纳入医保或公共卫生项目、规范含氟牙膏国家标准、对烟草及高糖饮料征税与警示。\n   （2）创造支持性环境：如建设无烟社区与校园、学校食堂限制高糖零食饮料、确保清洁饮用水与安全洗漱设施。\n   （3）强化社区行动：动员社区居委会、学校、家庭、企事业单位共同参与口腔健康日（9·20全国爱牙日）及社区防病实践。\n   （4）发展个人技能：通过系统口腔健康教育，使公众掌握正确刷牙、使用牙线、合理膳食及自我口腔检查技能。\n   （5）调整口腔卫生服务方向：推动口腔医疗从“重治轻防”向“预防为主、防治结合、基层可及”转型。\n3. 口腔健康促进的核心任务：\n   （1）提升全民口腔健康素养与自我保健能力，普及科学口腔卫生行为；\n   （2）推动政府与社会多部门协作，制定并落实有利于口腔健康的公共政策与法规；\n   （3）开展并扩大高性价比群体预防项目（如适龄儿童涂氟、窝沟封闭、老年口腔保健）；\n   （4）优化基层口腔卫生服务资源配置，促进不同城乡、经济与特殊群体（儿童、孕妇、老人、残障者）享有公平的口腔健康权益。\n【高频扩展/易混辨析】只要涉及“口腔健康促进”，务必点出“健康教育+环境/政策支持”的公式及《渥太华宪章》五大策略，这是标准满分结构。",
+      "questions": [
+        {
+          "id": "Q-09-GZMU-2017-E-be524b3a",
+          "schoolId": "09-GZMU",
+          "schoolName": "广州医科大学",
+          "year": 2017,
+          "raw": "简述口腔健康促进的任务。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-82704c53",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "口腔健康促进的概念及其主要内容",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2023,
+      "earliestYear": 2023,
+      "crossSubjects": [],
+      "aspects": [
+        "定义/概念"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔健康促进的定义、核心内容（渥太华宪章五大行动策略）及其主要任务。\n【分点作答】\n1. 概念：\n   口腔健康促进是指通过口腔健康教育以及政策、法规、经济、环境与卫生服务等综合社会干预，提高人群维护和改善自身口腔健康的能力与社会支持条件的过程（简言之：口腔健康促进 = 口腔健康教育 + 环境与政策支持）。\n2. 主要内容（依据WHO《渥太华宪章》五大领域）：\n   （1）制定促进口腔健康的公共政策：如将儿童窝沟封闭/涂氟纳入医保或公共卫生项目、规范含氟牙膏国家标准、对烟草及高糖饮料征税与警示。\n   （2）创造支持性环境：如建设无烟社区与校园、学校食堂限制高糖零食饮料、确保清洁饮用水与安全洗漱设施。\n   （3）强化社区行动：动员社区居委会、学校、家庭、企事业单位共同参与口腔健康日（9·20全国爱牙日）及社区防病实践。\n   （4）发展个人技能：通过系统口腔健康教育，使公众掌握正确刷牙、使用牙线、合理膳食及自我口腔检查技能。\n   （5）调整口腔卫生服务方向：推动口腔医疗从“重治轻防”向“预防为主、防治结合、基层可及”转型。\n3. 口腔健康促进的核心任务：\n   （1）提升全民口腔健康素养与自我保健能力，普及科学口腔卫生行为；\n   （2）推动政府与社会多部门协作，制定并落实有利于口腔健康的公共政策与法规；\n   （3）开展并扩大高性价比群体预防项目（如适龄儿童涂氟、窝沟封闭、老年口腔保健）；\n   （4）优化基层口腔卫生服务资源配置，促进不同城乡、经济与特殊群体（儿童、孕妇、老人、残障者）享有公平的口腔健康权益。\n【高频扩展/易混辨析】只要涉及“口腔健康促进”，务必点出“健康教育+环境/政策支持”的公式及《渥太华宪章》五大策略，这是标准满分结构。",
+      "questions": [
+        {
+          "id": "Q-47-XJTU-2023-E-9225d4c3",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2023,
+          "raw": "简述口腔健康促进的概念及其主要内容。",
+          "aspects": [
+            "定义/概念"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-931f6e02",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "口腔健康教育的目的",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2017,
+      "earliestYear": 2017,
+      "crossSubjects": [],
+      "aspects": [
+        "作用/意义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔健康教育的核心目的与深远意义。\n【分点作答】\n1. 普及口腔健康科学知识、提高口腔健康素养：\n   使公众正确认识龋病、牙周病、口腔癌等常见口腔疾病的病因、危害及可防可治性，破除“牙疼不是病”“老掉牙是自然规律”“乳牙坏了不用治”等传统误区。\n2. 转变口腔健康态度与信念：\n   引导个体与家庭将口腔健康视为全身健康与生活质量不可或缺的一部分，树立“预防为主、早期干预”的主动健康观念。\n3. 促进行为改变与建立良好口腔卫生习惯：\n   指导公众掌握并长期坚持有效刷牙（改良Bass法）、使用含氟牙膏、邻面清洁、减少高糖饮食频率、戒烟限酒戒槟榔以及定期口腔检查与洁治等健康行为。\n4. 提高人群对口腔预防措施与医疗服务的依从性：\n   增强公众对窝沟封闭、局部涂氟、儿童早期矫治、牙周维护治疗（SPT）及口腔癌早筛的接受度与配合度，提升临床诊疗和公共卫生项目实效。\n5. 降低口腔疾病患病率与社会经济负担：\n   从行为源头减少常见口腔疾病发生与恶化，节约国家与家庭医疗开支，最终实现“8020”及全民口腔健康水平提升目标。\n【高频扩展/易混辨析】紧扣“知（增知识）→信（转态度）→行（改行为）→依从（促利用）→终极目标（降发病、省费用、提质量）”五级递进逻辑作答。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2017-E-88e0adec",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2017,
+          "raw": "试述口腔健康教育的目的。",
+          "aspects": [
+            "作用/意义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-eeaf052d",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "口腔癌的三级预防原则",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2026,
+      "earliestYear": 2026,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔癌三级预防的核心原则与实施要点。\n【分点作答】\n1. 一级预防（病因预防——消除致癌危险因素，降低口腔癌发病率）：\n   （1）行为与生活方式干预：大力开展健康宣教，彻底戒烟、限制酗酒、坚决戒除咀嚼槟榔等明确致癌习惯。\n   （2）消除口腔局部慢性刺激：及时拔除残根残冠、调磨锐利牙尖、修改或更换不良修复体，避免长期机械创伤诱发癌变。\n   （3）环境与病毒防护：户外工作者注意唇部防晒（防紫外线致下唇癌），倡导安全性行为与适龄接种HPV疫苗（预防HPV16相关口咽癌）。\n   （4）合理营养：多摄入富含维生素A、C、E及微量元素的新鲜蔬果，增强黏膜抗氧化与修复能力。\n2. 二级预防（三早预防——早发现、早诊断、早治疗，提高生存率）：\n   （1）筛查与监测口腔潜在恶性疾患（OPMD）：对口腔白斑、口腔红斑、口腔黏膜下纤维性变（OSF）、糜烂型扁平苔藓及慢性光化性唇炎患者建立随访档案，定期复查与必要活检。\n   （2）普及口腔自检与警惕癌变危险信号：向公众宣传“经久不愈超过2周的口腔溃疡、无痛性硬结/肿块、红白斑块突然变硬出血、不明原因牙齿松动或张口受限”等预警体征，督促尽早就医。\n   （3）规范早期诊断与根治：对可疑病损及时切取活检确诊，确诊早期口腔癌后尽快实施规范化手术切除等综合治疗。\n3. 三级预防（康复预防——减少复发转移、重建功能、提高生存质量）：\n   （1）规范术后综合序列治疗（手术+放疗/化疗/靶向/免疫治疗），预防局部复发与远处转移。\n   （2）形态与功能重建：利用显微游离皮瓣修复软硬组织缺损，配合颌面赝复体修复、语音训练、吞咽及张口功能锻炼，恢复咀嚼、吞咽、语言及容貌。\n   （3）心理疏导、营养支持、疼痛管理（姑息治疗）与终身定期随访监测。\n【高频扩展/易混辨析】口腔癌一级预防最核心三大抓手为“戒烟限酒戒槟榔 + 除残根不良修复体 + 防晒/HPV防护”；二级预防核心是“盯紧OPMD + 超过2周不愈溃疡必活检”。",
+      "questions": [
+        {
+          "id": "Q-41-SYSU-2026-E-a218dba3",
+          "schoolId": "41-SYSU",
+          "schoolName": "中山大学",
+          "year": 2026,
+          "raw": "简述口腔癌的三级预防原则。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-38e9751a",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "口腔癌的三级预防及要点",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2016,
+      "earliestYear": 2016,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔癌三级预防的核心原则与实施要点。\n【分点作答】\n1. 一级预防（病因预防——消除致癌危险因素，降低口腔癌发病率）：\n   （1）行为与生活方式干预：大力开展健康宣教，彻底戒烟、限制酗酒、坚决戒除咀嚼槟榔等明确致癌习惯。\n   （2）消除口腔局部慢性刺激：及时拔除残根残冠、调磨锐利牙尖、修改或更换不良修复体，避免长期机械创伤诱发癌变。\n   （3）环境与病毒防护：户外工作者注意唇部防晒（防紫外线致下唇癌），倡导安全性行为与适龄接种HPV疫苗（预防HPV16相关口咽癌）。\n   （4）合理营养：多摄入富含维生素A、C、E及微量元素的新鲜蔬果，增强黏膜抗氧化与修复能力。\n2. 二级预防（三早预防——早发现、早诊断、早治疗，提高生存率）：\n   （1）筛查与监测口腔潜在恶性疾患（OPMD）：对口腔白斑、口腔红斑、口腔黏膜下纤维性变（OSF）、糜烂型扁平苔藓及慢性光化性唇炎患者建立随访档案，定期复查与必要活检。\n   （2）普及口腔自检与警惕癌变危险信号：向公众宣传“经久不愈超过2周的口腔溃疡、无痛性硬结/肿块、红白斑块突然变硬出血、不明原因牙齿松动或张口受限”等预警体征，督促尽早就医。\n   （3）规范早期诊断与根治：对可疑病损及时切取活检确诊，确诊早期口腔癌后尽快实施规范化手术切除等综合治疗。\n3. 三级预防（康复预防——减少复发转移、重建功能、提高生存质量）：\n   （1）规范术后综合序列治疗（手术+放疗/化疗/靶向/免疫治疗），预防局部复发与远处转移。\n   （2）形态与功能重建：利用显微游离皮瓣修复软硬组织缺损，配合颌面赝复体修复、语音训练、吞咽及张口功能锻炼，恢复咀嚼、吞咽、语言及容貌。\n   （3）心理疏导、营养支持、疼痛管理（姑息治疗）与终身定期随访监测。\n【高频扩展/易混辨析】口腔癌一级预防最核心三大抓手为“戒烟限酒戒槟榔 + 除残根不良修复体 + 防晒/HPV防护”；二级预防核心是“盯紧OPMD + 超过2周不愈溃疡必活检”。",
+      "questions": [
+        {
+          "id": "Q-30-PKU-2016-E-ef22af9b",
+          "schoolId": "30-PKU",
+          "schoolName": "北京大学",
+          "year": 2016,
+          "raw": "试述口腔癌的三级预防及要点。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-3fce80a2",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "口腔癌预防的内容",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2027,
+      "earliestYear": 2027,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔癌三级预防的核心原则与实施要点。\n【分点作答】\n1. 一级预防（病因预防——消除致癌危险因素，降低口腔癌发病率）：\n   （1）行为与生活方式干预：大力开展健康宣教，彻底戒烟、限制酗酒、坚决戒除咀嚼槟榔等明确致癌习惯。\n   （2）消除口腔局部慢性刺激：及时拔除残根残冠、调磨锐利牙尖、修改或更换不良修复体，避免长期机械创伤诱发癌变。\n   （3）环境与病毒防护：户外工作者注意唇部防晒（防紫外线致下唇癌），倡导安全性行为与适龄接种HPV疫苗（预防HPV16相关口咽癌）。\n   （4）合理营养：多摄入富含维生素A、C、E及微量元素的新鲜蔬果，增强黏膜抗氧化与修复能力。\n2. 二级预防（三早预防——早发现、早诊断、早治疗，提高生存率）：\n   （1）筛查与监测口腔潜在恶性疾患（OPMD）：对口腔白斑、口腔红斑、口腔黏膜下纤维性变（OSF）、糜烂型扁平苔藓及慢性光化性唇炎患者建立随访档案，定期复查与必要活检。\n   （2）普及口腔自检与警惕癌变危险信号：向公众宣传“经久不愈超过2周的口腔溃疡、无痛性硬结/肿块、红白斑块突然变硬出血、不明原因牙齿松动或张口受限”等预警体征，督促尽早就医。\n   （3）规范早期诊断与根治：对可疑病损及时切取活检确诊，确诊早期口腔癌后尽快实施规范化手术切除等综合治疗。\n3. 三级预防（康复预防——减少复发转移、重建功能、提高生存质量）：\n   （1）规范术后综合序列治疗（手术+放疗/化疗/靶向/免疫治疗），预防局部复发与远处转移。\n   （2）形态与功能重建：利用显微游离皮瓣修复软硬组织缺损，配合颌面赝复体修复、语音训练、吞咽及张口功能锻炼，恢复咀嚼、吞咽、语言及容貌。\n   （3）心理疏导、营养支持、疼痛管理（姑息治疗）与终身定期随访监测。\n【高频扩展/易混辨析】口腔癌一级预防最核心三大抓手为“戒烟限酒戒槟榔 + 除残根不良修复体 + 防晒/HPV防护”；二级预防核心是“盯紧OPMD + 超过2周不愈溃疡必活检”。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2027-E-1c18bc8b",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2027,
+          "raw": "简述口腔癌预防的内容。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-e4f616ea",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "口腔社区卫生服务的特点",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2021,
+      "earliestYear": 2021,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】\n口腔社区卫生服务（community oral health service）的核心理念与五大特点。\n【分点作答】\n1. 以人群与社区为导向：服务对象不仅限于就诊个体患者，更面向整个社区全体居民（特别是儿童、老年人、孕妇、残障人士等口腔疾病高危及弱势人群）。\n2. 预防为主、防治结合（核心原则）：将口腔健康教育、局部用氟、窝沟封闭、定期口腔普查与早期龋病/牙周病干预放在首位，降低发病率而非单纯被动治疗晚期疾病。\n3. 综合性与连续性服务：整合口腔健康促进、一级预防、常见病基本诊疗、慢性病（如牙周炎与糖尿病共病）长期随访管理及双向转诊（疑难危重向上转诊、康复维护回社区）。\n4. 可及性与公平性高、成本效益优：扎根基层社区医疗机构，地理位置便利、收费低廉普惠，以较小社会卫生投入获得最大群体口腔健康效益。\n5. 多部门协作与居民主动参与：动员政府、学校、家庭、企事业单位及社区志愿者共同参与，提升全民口腔健康素养。\n【高频扩展/易混辨析】\n体现“基层首诊、双向转诊、急慢分治、上下联动”的分级诊疗体系要求。",
+      "questions": [
+        {
+          "id": "Q-09-GZMU-2021-E-3b4cfa87",
+          "schoolId": "09-GZMU",
+          "schoolName": "广州医科大学",
+          "year": 2021,
+          "raw": "简述口腔社区卫生服务的特点。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-81bd9c3a",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "口腔颌面部恶性肿瘤(口腔癌)的三级预防",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2018,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔颌面部恶性肿瘤（以口腔癌为代表）的三级预防体系。\n【分点作答】\n1. 一级预防（病因预防——防发生）：\n   针对已知致癌因素采取干预措施，从源头降低发病风险：①戒烟、限酒、戒除咀嚼槟榔；②及时去除口腔内残根、残冠、锐利牙尖及不良修复体等慢性机械刺激源；③避免长期烈日暴晒（预防下唇癌及颌面部皮肤癌），减少职业性致癌化学物及电离辐射暴露；④接种HPV疫苗预防高危型HPV相关口咽癌；⑤保持均衡膳食（足量新鲜蔬果与维生素）与良好口腔卫生。\n2. 二级预防（临床前/早期预防——早发现、早诊断、早治疗）：\n   （1）重点人群与癌前病损管理：对长期烟酒槟榔嗜好者及中老年高危人群定期开展口腔黏膜筛查；对口腔白斑、红斑、口腔黏膜下纤维性变、慢性盘状红斑狼疮及糜烂型扁平苔藓等潜在恶性疾患积极干预并严密随访。\n   （2）强化早期警示教育：发现口腔内持续＞2周不愈的溃疡、黏膜硬结或迅速增大的肿物、自发出血、颈部无痛性硬结淋巴结等信号，立即就医行组织活检确诊。\n   （3）早期规范根治：力争在早期（Ⅰ～Ⅱ期）实施根治性手术或综合治疗，显著提升5年生存率。\n3. 三级预防（临床后康复预防——防复发、防残、促康复）：\n   （1）防止复发与转移：制定个体化多学科综合治疗（MDT，手术联合放化疗/免疫/靶向治疗），定期影像学与临床随访。\n   （2）缺损修复与功能康复：同期或二期行血管化游离皮瓣/骨肌皮瓣移植、颌面赝复体及种植修复，结合吞咽、语音及张口康复训练，重建外貌与口颌功能。\n   （3）防治治疗并发症（如放射性颌骨坏死、口干、淋巴水肿），提供心理支持与晚期姑息止痛照护，全面提高生活质量。\n【高频扩展/易混辨析】回答三级预防题务必清晰标出“一级（病因预防）、二级（三早预防）、三级（康复防残预防）”三大层级，每级既要有核心原则又要有具体口腔措施。",
+      "questions": [
+        {
+          "id": "Q-35-SXMU-2018-E-46a11e48",
+          "schoolId": "35-SXMU",
+          "schoolName": "山西医科大学",
+          "year": 2018,
+          "raw": "试述口腔颌面部恶性肿瘤（口腔癌）的三级预防。",
+          "aspects": [
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-78cea5e7",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "口腔颌面部恶性肿瘤(口腔癌)的预防与治疗原则",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2023,
+      "earliestYear": 2023,
+      "crossSubjects": [],
+      "aspects": [
+        "治疗/处理",
+        "预防/注意事项"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔颌面部恶性肿瘤（以口腔癌为代表）的三级预防体系。\n【分点作答】\n1. 一级预防（病因预防——防发生）：\n   针对已知致癌因素采取干预措施，从源头降低发病风险：①戒烟、限酒、戒除咀嚼槟榔；②及时去除口腔内残根、残冠、锐利牙尖及不良修复体等慢性机械刺激源；③避免长期烈日暴晒（预防下唇癌及颌面部皮肤癌），减少职业性致癌化学物及电离辐射暴露；④接种HPV疫苗预防高危型HPV相关口咽癌；⑤保持均衡膳食（足量新鲜蔬果与维生素）与良好口腔卫生。\n2. 二级预防（临床前/早期预防——早发现、早诊断、早治疗）：\n   （1）重点人群与癌前病损管理：对长期烟酒槟榔嗜好者及中老年高危人群定期开展口腔黏膜筛查；对口腔白斑、红斑、口腔黏膜下纤维性变、慢性盘状红斑狼疮及糜烂型扁平苔藓等潜在恶性疾患积极干预并严密随访。\n   （2）强化早期警示教育：发现口腔内持续＞2周不愈的溃疡、黏膜硬结或迅速增大的肿物、自发出血、颈部无痛性硬结淋巴结等信号，立即就医行组织活检确诊。\n   （3）早期规范根治：力争在早期（Ⅰ～Ⅱ期）实施根治性手术或综合治疗，显著提升5年生存率。\n3. 三级预防（临床后康复预防——防复发、防残、促康复）：\n   （1）防止复发与转移：制定个体化多学科综合治疗（MDT，手术联合放化疗/免疫/靶向治疗），定期影像学与临床随访。\n   （2）缺损修复与功能康复：同期或二期行血管化游离皮瓣/骨肌皮瓣移植、颌面赝复体及种植修复，结合吞咽、语音及张口康复训练，重建外貌与口颌功能。\n   （3）防治治疗并发症（如放射性颌骨坏死、口干、淋巴水肿），提供心理支持与晚期姑息止痛照护，全面提高生活质量。\n【高频扩展/易混辨析】回答三级预防题务必清晰标出“一级（病因预防）、二级（三早预防）、三级（康复防残预防）”三大层级，每级既要有核心原则又要有具体口腔措施。",
+      "questions": [
+        {
+          "id": "Q-26-NKU-2023-E-817dc089",
+          "schoolId": "26-NKU",
+          "schoolName": "南开大学",
+          "year": 2023,
+          "raw": "试述口腔颌面部恶性肿瘤（口腔癌）的预防与治疗原则。",
+          "aspects": [
+            "治疗/处理",
+            "预防/注意事项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-6620e8bf",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "对口腔健康促进的理解",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2020,
+      "earliestYear": 2020,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】对口腔健康促进（oral health promotion）内涵、与健康教育关系及公共卫生实践价值的深度理解。\n【分点作答】\n1. 本质内涵（超越单纯宣教的社会系统工程）：\n   口腔健康促进不仅限于向个人传授刷牙防龋知识，而是以“口腔健康教育 + 政策、法规、经济与环境支持”为双轮驱动，动员政府、卫生部门、学校、社区及媒体共同参与，赋予民众改善自身口腔健康的能力并创造支持性社会环境，使“健康的选择成为最容易的选择”。\n2. 与口腔健康教育的辩证关系：\n   （1）口腔健康教育是口腔健康促进的基础和核心组成部分，侧重通过信息传播促成个体“知—信—行”转变；\n   （2）但单纯说教若缺乏环境与政策托底（如缺乏含氟牙膏、基层无洁治服务、校园遍布含糖饮料）难以维持长期效果；口腔健康促进通过政策立法、财政保障与环境改造，将健康教育成果制度化、常态化。\n3. 核心实践框架（WHO《渥太华宪章》五大策略）：\n   制定健康公共政策、创造支持性环境、强化社区行动、发展个人口腔保健技能、调整口腔卫生服务方向（从重治轻防转向预防为主、防治结合）。\n4. 现实意义与“共同危险因素”理念：\n   口腔疾病与糖尿病、心血管病、肿瘤等慢性非传染性疾病共享高糖饮食、吸烟、酗酒等共同危险因素；将口腔健康促进融入“健康中国2030”慢病综合防控大局（如国家儿童免费窝沟封闭、减糖控烟行动、“9·20全国爱牙日”），能以最小卫生经济学投入换取最大全民健康产出，并显著促进健康公平。\n【高频扩展/易混辨析】此类“谈理解”开放性论述题重在站位与逻辑：先界定“教育+环境政策支持”本质，再剖析与健康教育的区别联系，最后升华至五大策略与“共同危险因素/健康公平”公共卫生高度。",
+      "questions": [
+        {
+          "id": "Q-09-GZMU-2020-E-054bd6c5",
+          "schoolId": "09-GZMU",
+          "schoolName": "广州医科大学",
+          "year": 2020,
+          "raw": "谈谈对口腔健康促进的理解。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-2f5698ee",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U04",
+      "type": "essay",
+      "title": "社区口腔保健的组成内容",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "病因/诱因"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】社区口腔保健（community oral health care）的六大核心组成内容。\n【分点作答】\n社区口腔保健是以社区为单位、面向全体社区居民开展的综合口腔公共卫生与基本医疗服务，主要组成内容包括：\n1. 社区口腔健康状况基线调查与监测：\n   定期开展社区人群口腔流行病学调查（如患龋率、龋均、CPI及问卷调查），掌握社区口腔疾病谱、分布特征及主要危险因素，为制定社区规划提供基线数据。\n2. 社区口腔健康教育与健康促进：\n   面向社区居民（尤以学校、托幼机构、养老院、家庭为重点）开展多渠道口腔健康宣教（讲座、海报、新媒体、刷牙指导），营造支持性社区环境（如无烟社区、减少含糖饮料供应），提升居民口腔保健意识与自我护理能力。\n3. 重点口腔疾病的群体预防项目：\n   实施具有高成本效益的公共卫生防病项目，如适龄儿童第一/二恒磨牙免费窝沟封闭、学龄前儿童定期局部涂氟、推广含氟牙膏及社区牙周菌斑控制宣教。\n4. 特定重点人群的针对性口腔保健：\n   针对孕妇与婴幼儿（孕期口腔保健与早期防龋）、学龄儿童与青少年（替牙期管理与外伤防护）、老年人（保牙、义齿维护与根面龋预防）及残障人士提供个性化保健服务。\n5. 社区基本口腔医疗服务与双向转诊：\n   提供可及、经济的基本口腔诊疗（如非创伤性修复治疗ART、简单龋齿充填、龈上洁治、急症止痛、简单拔牙及口腔癌早期筛查），对复杂疑难病例建立通畅的向上级专科医院转诊通道。\n6. 社区口腔保健项目的管理与效果评价：\n   统筹卫生人力与经费配置，定期对项目覆盖率、质量及健康产出（如儿童新发龋率下降、知信行改善率）进行考核评价并持续改进。\n【高频扩展/易混辨析】社区口腔保健体现“预防为主、防治结合、人人享有初级口腔卫生保健（POHC）”的公共卫生理念，答题按“调查→宣教促进→群体预防→重点人群→基本医疗转诊→评价管理”六步展开极为全面。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2014-E-062bce1b",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2014,
+          "raw": "试述社区口腔保健的组成内容。",
+          "aspects": [
+            "病因/诱因"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-a77a6706",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "term",
+      "title": "标准预防",
+      "matchRule": "exact_canonical_term",
+      "freq": 3,
+      "schoolCount": 2,
+      "latestYear": 2025,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】标准预防（standard precautions）是指基于“所有患者的血液、体液、分泌物、排泄物、非完整皮肤及黏膜均可能含有传染性病原体”的假设，在医疗和口腔诊疗活动中对所有患者和医务人员采取的一整套双向防护感染控制基本措施。\n【关键特征/机制】核心包含手卫生、正确使用个人防护装备（医用口罩、护目镜/防护面屏、手套、防护服）、安全注射与防锐器伤、口腔器械规范清洗消毒灭菌（“一人一用一消毒/灭菌”）、诊疗环境表面清洁消毒、呼吸卫生/咳嗽礼仪及医疗废物规范处置。\n【临床意义/易混对比】标准预防打破了仅对“已知传染病患者”防护的盲区（能有效防范窗口期HIV、HBV、HCV等隐匿感染源），实现既保护医务人员免受职业暴露、又防止医源性交叉感染的双向保护。",
+      "questions": [
+        {
+          "id": "Q-47-XJTU-2025-T-154b5386",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2025,
+          "raw": "标准预防（standard precautions）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-47-XJTU-2020-T-154b5386",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2020,
+          "raw": "标准预防（standard precautions）",
+          "aspects": [
+            "名词定义"
+          ]
+        },
+        {
+          "id": "Q-12-HNMU-2019-T-76c8817a",
+          "schoolId": "12-HNMU",
+          "schoolName": "海南医科大学",
+          "year": 2019,
+          "raw": "标准预防（standard precaution）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-41713462",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "term",
+      "title": "循证牙医学",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2027,
+      "earliestYear": 2027,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】循证牙医学（evidence-based dentistry，EBD，又称循证口腔医学）是指将当前所能获得的最佳临床科学研究证据、口腔医师的临床专业技能与经验以及患者的价值观、需求与偏好三者有机结合，以制定最合理临床诊疗与预防决策的实践模式。\n【关键特征/机制】实施遵循五步法（5A）：提出临床问题（PICO原则）→系统检索最佳证据→严格评价证据真实性与适用性→结合临床经验与患者意愿应用证据→后效评价与持续改进；证据等级金字塔顶端为系统评价/Meta分析与大样本随机对照试验（RCT）。\n【临床意义/易混对比】打破传统“经验医学”的局限，使口腔预防干预（如氟化物、窝沟封闭）与临床治疗更具科学性、安全性与卫生经济学效益。",
+      "questions": [
+        {
+          "id": "Q-08-GXMU-2027-T-cbda951d",
+          "schoolId": "08-GXMU",
+          "schoolName": "广西医科大学",
+          "year": 2027,
+          "raw": "循证牙医学（evidence-based dentistry）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-ee3159fc",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "term",
+      "title": "消毒",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】消毒（disinfection）是指应用物理或化学方法清除或杀灭传播媒介上的病原微生物（包括细菌繁殖体、多数病毒及真菌），使其达到无害化处理要求的过程，但通常不能保证杀灭所有细菌芽孢。\n【关键特征/机制】按杀灭微生物效力分为高水平消毒（可杀灭一切细菌繁殖体、分枝杆菌、病毒、真菌及其孢子，并对细菌芽孢有一定杀灭作用，如含氯消毒剂、过氧乙酸、戊二醛）、中水平消毒（如碘伏、75%乙醇）和低水平消毒（如季铵盐类）；适用于接触完整皮肤黏膜的中、低度危险口腔器械及诊疗环境表面。\n【临床意义/易混对比】消毒与灭菌的本质区别在于“是否杀灭一切微生物包括细菌芽孢”；口腔临床中凡进入无菌组织或接触破损黏膜的高度危险器械必须灭菌而不能仅作消毒。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2014-T-9996e82c",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2014,
+          "raw": "消毒（disinfection）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-89ace7e2",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "term",
+      "title": "灭菌",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2016,
+      "earliestYear": 2016,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】灭菌（sterilization）是指采用物理或化学方法杀灭或彻底清除传播媒介上一切活体微生物（包括细菌繁殖体、病毒、真菌、分枝杆菌以及抵抗力最强的细菌芽孢），达到无菌保证水平（SAL≤10⁻⁶）的处理过程。\n【关键特征/机制】口腔临床首选压力蒸汽灭菌法（尤其是预真空或脉动真空高压蒸汽灭菌，134℃维持4分钟或121℃维持15～30分钟，高效安全且适用于牙科手机、拔牙钳、根管锉等耐湿热器械）；对不耐热器械可采用环氧乙烷、过氧化氢低温等离子体灭菌。\n【临床意义/易混对比】灭菌是“绝对无菌”概念（无“半灭菌”之说），凡进入人体无菌组织、脉管系统或接触破损口腔黏膜、牙髓腔及骨组织的高度危险口腔器械均必须严格执行一人一用一灭菌。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2016-T-96d9cbd7",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2016,
+          "raw": "灭菌（sterilization）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-T-7c8a4779",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "term",
+      "title": "飞沫传播",
+      "matchRule": "exact_canonical_term",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2021,
+      "earliestYear": 2021,
+      "crossSubjects": [],
+      "aspects": [
+        "名词定义"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心定义】\n飞沫传播（droplet transmission）是指感染者在咳嗽、打喷嚏、说话或接受口腔诊疗（如高速涡轮手机喷水、超声洁治）时，产生直径＞5 μm的含病原体液体飞沫，在近距离（通常1～2米内）直接沉降于易感者眼结膜、鼻腔或口腔黏膜而导致的传染病传播途径。\n【关键特征/机制】\n1. 飞沫颗粒较大，在空气中停留时间短、沉降快，不随气流远距离播散；\n2. 口腔诊疗中高速手机同时产生飞沫与直径≤5 μm的气溶胶（aerosol，可长时间悬浮并经空气传播）。\n【临床意义/易混对比】\n口腔科是飞沫与气溶胶传播高风险科室，防控措施包括标准预防（医用外科口罩/N95口罩、护目镜/面屏）、术前含漱、橡皮障隔离、强力负压吸引及诊室充分通风消毒。",
+      "questions": [
+        {
+          "id": "Q-47-XJTU-2021-T-1d0189f8",
+          "schoolId": "47-XJTU",
+          "schoolName": "西安交通大学",
+          "year": 2021,
+          "raw": "飞沫传播（droplet transmission）",
+          "aspects": [
+            "名词定义"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-bb44f7c7",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "口腔诊疗中为何要防止交叉感染",
+      "matchRule": "strict_synonym_essay",
+      "freq": 2,
+      "schoolCount": 1,
+      "latestYear": 2017,
+      "earliestYear": 2016,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心考点】\n口腔诊疗环境中交叉感染的高危传播特点及严格防控交叉感染的核心原因。\n【分点作答】\n1. **口腔诊疗固有的高危暴露特征**：\n   （1）**高频接触血液、唾液及龈沟液**：拔牙、洁治、根管治疗、牙周刮治等绝大多数操作属于侵入性或半侵入性操作，极易发生出血与体液飞溅。\n   （2）**气溶胶与飞沫广泛播散**：高速涡轮手机、超声洁牙机及三用枪在操作时会产生大量含病原体的气溶胶与飞沫，可长时间悬浮于诊室空气中并污染周边物体表面。\n   （3）**锐器伤风险高**：频繁使用注射针头、扩大针、车针、探针及手术刀片，医务人员职业暴露（针刺伤）风险显著高于一般临床科室。\n   （4）**器械结构精密复杂且周转快**：手机内部回吸腔道、根管锉等细小精密器械极易残留血渍和生物膜，若清洗灭菌不彻底极易造成患者间水平传播。\n2. **主要潜在传播病原体与双向危害**：\n   （1）**血源性传染病**：乙型肝炎病毒（HBV）、丙型肝炎病毒（HCV）、人类免疫缺陷病毒（HIV）、梅毒螺旋体等；\n   （2）**呼吸道与接触性传染病**：结核分枝杆菌、流感病毒、新型冠状病毒、单纯疱疹病毒（HSV）及耐药菌等；\n   （3）**双向及多向传播风险**：可导致“患者→医护”、“医护→患者”、“患者→患者”以及“诊室→社区”的链式感染。\n3. **核心临床与公共卫生意义**：\n   - 严格落实标准预防（手卫生、个人防护、器械“一人一用一消毒/灭菌”、诊室环境与水路消毒及医疗废物规范处置），是保障患者医疗安全、保护口腔医务人员职业健康及维护医院感染控制底线的必然要求。\n【高频扩展/易混辨析】\n核心理念为 **“标准预防（Standard Precautions）”**：将所有患者的血液、唾液及体液均视为具有潜在传染性，一视同仁采取规范防护措施。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2017-E-2af5b159",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2017,
+          "raw": "简述口腔诊疗中为何要防止交叉感染。",
+          "aspects": [
+            "综合论述"
+          ]
+        },
+        {
+          "id": "Q-33-SDSMU-2016-E-2af5b159",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2016,
+          "raw": "简述口腔诊疗中为何要防止交叉感染。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-b695c92d",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "医务人员洗手的时机",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2017,
+      "earliestYear": 2017,
+      "crossSubjects": [],
+      "aspects": [
+        "适应证/指征"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n医务人员手卫生的五大标准时机（WHO“两前三后”）。\n【分点作答】\n1. 接触患者前（检查或治疗操作前）；\n2. 清洁/无菌操作前（戴无菌手套、拔牙、注射、手术或根管治疗前）；\n3. 接触患者体液/血液暴露风险后（接触唾液、血液、分泌物、污染敷料及脱手套后）；\n4. 接触患者后（完成诊疗离开患者后）；\n5. 接触患者周围环境及高频接触物表后（接触牙椅、灯柄、托盘、病历后）。\n补充：手部有肉眼可见血液或污染物时必须使用流动水+洗手液规范七步洗手；无可见污染时可用含醇速干手消毒剂揉搓消毒。\n【高频扩展/易混辨析】\n戴手套不能替代洗手——戴手套前及脱手套后均必须严格执行手卫生。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2017-E-a72b82a0",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2017,
+          "raw": "简述医务人员洗手的时机。",
+          "aspects": [
+            "适应证/指征"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-80239ead",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "医务人员的洗手指征",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2019,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "适应证/指征"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n口腔门诊医务人员手卫生（洗手或卫生手消毒）的五大经典时刻（WHO“两前三后”）及口腔诊疗特定指征。\n【分点作答】\n口腔门诊诊疗接触患者唾液、血液及高频气溶胶，医务人员必须严格遵循手卫生规范，具体洗手指征包括：\n1. **WHO手卫生核心“两前三后”指征**：\n（1）**接触患者前**：开始口腔检查或治疗前。\n（2）**清洁/无菌操作前**：戴无菌手套前、施行拔牙/种植/牙周手术或根管治疗前。\n（3）**体液暴露风险后**：接触患者血液、唾液、脓液、黏膜、破损皮肤或污染敷料后（即使戴了手套，脱手套后仍须洗手）。\n（4）**接触患者后**：结束单次口腔诊疗、脱去一次性检查手套后。\n（5）**接触患者周围环境后**：触碰牙科综合治疗台灯柄、三用枪、手机、痰盂、X线球管或污染病历器械后。\n2. **口腔门诊特定补充指征**：\n（1）**直接接触不同患者之间**必须严格洗手或卫生手消毒，严禁戴同一副手套连续诊治两名患者。\n（2）**从同一患者污染部位移至清洁部位**操作前。\n（3）**双手有肉眼可见血液、唾液或其他污染物**，以及接触艰难梭菌等芽孢污染源后，必须使用**流动水+皂液洗手**（不可仅用速干手消毒剂替代）。\n（4）配药、接触无菌器械包前，以及穿脱个人防护用品（口罩、护目镜、隔离衣）前后及下班离岗前。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2019-E-bc57a1bf",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2019,
+          "raw": "简述医务人员的洗手指征。",
+          "aspects": [
+            "适应证/指征"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-2e022139",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "口腔临床无菌操作的主要内容",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2015,
+      "earliestYear": 2015,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】\n口腔临床诊疗与外科手术中无菌操作（aseptic technique）的核心内容。\n【分点作答】\n1. 手术室/诊室环境与物品灭菌：诊室通风消毒、空气净化；所有进入无菌组织或接触破损黏膜的口腔器械（手机、拔牙钳/挺、种植工具、手术器械）实行“一人一用一灭菌”（首选高压蒸汽灭菌），一次性用品严禁复用。\n2. 医务人员无菌准备：规范着装（帽子、口罩、护目镜/面屏），门诊严格执行“两前三后”手卫生，外科手术严格执行外科手消毒并规范穿戴无菌手术衣与无菌手套。\n3. 患者术区消毒与铺巾：先消毒口周皮肤（碘伏由手术中心向外周螺旋涂擦2～3遍，范围达切口外≥15 cm），再以0.1%～0.5%碘伏或氯己定消毒口腔黏膜（口腔黏膜消毒禁使用高浓度乙醇/碘酊以免灼伤），规范铺置无菌洞巾/大单。\n4. 术中无菌维持原则：严格划分无菌区与污染区；无菌持物钳/器械不可跨越污染区或低于腰部以下；口腔颌面贯通手术遵循“先做口外无菌操作、后做口内污染操作”或口内外分区严格隔离、更换器械手套（恶性肿瘤同步严格执行无瘤原则）。\n5. 医疗废物规范分类处置与锐器防刺伤管理。\n【高频扩展/易混辨析】\n消毒方向原则：无菌切口由“中心向外周”涂擦；感染创口/窦道由“外周向中心”涂擦，防止将感染扩散至健康皮肤。",
+      "questions": [
+        {
+          "id": "Q-03-CMU-2015-E-155200d1",
+          "schoolId": "03-CMU",
+          "schoolName": "首都医科大学",
+          "year": 2015,
+          "raw": "试述口腔临床无菌操作的主要内容。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-d32c2e3e",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "口腔临床诊疗中常用器械的消毒方法及分类要求",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2015,
+      "earliestYear": 2015,
+      "crossSubjects": [],
+      "aspects": [
+        "分类/分型"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心考点】\n口腔临床诊疗器械按感染危险程度分类（Spaulding分类法）及其对应的消毒/灭菌方法与管理要求。\n【分点作答】\n1. **口腔诊疗器械的危险程度分类及对应处理要求**：\n   （1）**高度危险口腔器械**（穿破口腔软组织、骨组织，进入或接触无菌组织、血液或骨髓腔的器械）：\n       - **代表器械**：拔牙钳、牙挺、手术刀柄、骨凿、牙周刮治器、根管扩大针/锉、种植手机及种植器械、外科缝针等。\n       - **处理要求**：**必须达到灭菌水平**（杀灭包括细菌芽孢在内的所有微生物），且严格执行“一人一用一灭菌”。\n   （2）**中度危险口腔器械**（仅接触完整口腔黏膜或皮肤，不穿破软组织、不进入无菌组织的器械）：\n       - **代表器械**：口镜、探针、镊子、高速/低速牙科手机、印模托盘、正畸钳、充填器、洁牙机工作尖等。\n       - **处理要求**：**至少达到中水平或高水平消毒，首选压力蒸汽灭菌**（按国家规范，牙科手机、口镜、探针、镊子、洁牙机工作尖等均要求“一人一用一灭菌”）。\n   （3）**低度危险口腔器械**（不直接接触患者口腔黏膜或仅接触完整皮肤的器械/设备表面）：\n       - **代表器械**：模型调刀、橡皮碗、咬合架、牙椅扶手/开关、光固化灯手柄外表面、X线机头等。\n       - **处理要求**：**低水平消毒或中水平消毒**（如用含氯消毒液、75%乙醇或季铵盐消毒湿巾擦拭，或使用一次性防污隔离膜一人一换）。\n2. **常用消毒与灭菌方法**：\n   （1）**压力蒸汽灭菌（首选核心方法）**：首选 **预真空压力蒸汽灭菌（B类灭菌器，134℃、205.8 kPa、3～5 min）**，适用于耐湿耐热器械及带管腔的牙科手机（可穿透细长管腔彻底灭菌）；不带管腔实心器械亦可用下排气式灭菌。\n   （2）**干热灭菌**：适用于耐高温不耐湿或易锈蚀器械（如部分碳钢车针、正畸钳），160℃需2小时、180℃需30分钟。\n   （3）**低温灭菌**：环氧乙烷、过氧化氢低温等离子体灭菌，适用于不耐高温高湿的精密电子器械或塑料制品。\n   （4）**化学消毒剂浸泡/擦拭**：2%戊二醛或邻苯二甲醛（高水平消毒/化学灭菌，不耐热器械）；含氯消毒液（500～2000 mg/L）、75%乙醇或复合季铵盐（中/低水平消毒，用于诊室台面、印模及低危器械）。\n3. **核心操作流程与监测要求**：\n   - 严格遵循“**回收→分类→清洗（超声/机械清洗+手机注油养护）→干燥→检查包装→灭菌→储存发放**”闭环；灭菌前必须彻底清洗去除血渍与生物膜，并常规开展 **物理、化学（包内/包外指示卡）及生物监测（嗜热脂肪芽孢杆菌，至少每周1次）**。\n【高频扩展/易混辨析】\n牙科手机因内部存在细长水气管道与回吸腔，**严禁使用化学浸泡消毒或普通下排气式灭菌**，必须经规范清洗注油后采用 **预真空（B类）压力蒸汽灭菌器** 灭菌。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2015-E-5c840655",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2015,
+          "raw": "简述口腔临床诊疗中常用器械的消毒方法及分类要求。",
+          "aspects": [
+            "分类/分型"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-ea84a5a8",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "口腔临床诊疗中的基础防护措施",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2019,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】\n口腔临床诊疗中针对血液、唾液及飞沫气溶胶暴露的“标准预防”基础防护措施。\n【分点作答】\n1. 个人防护装备（PPE）：操作人员规范佩戴医用外科口罩（高风险气溶胶操作用N95口罩）、防护眼镜或防护面屏、一次性乳胶/丁腈手套（一人一换）、工作帽及防渗透隔离衣/工作服。\n2. 严格手卫生：遵循“两前三后”时机规范洗手或手消毒，脱手套后立即洗手。\n3. 飞沫与气溶胶源头控制：诊疗前嘱患者使用0.12%氯己定或1%过氧化氢含漱减少口内菌量；治疗中尽量使用橡皮障隔离患牙、配备强力负压抽吸装置及防回吸高速牙科手机。\n4. 器械“一人一用一消毒/灭菌”与物表隔离：牙科手机、车针、洁牙机头等严格一人一用一灭菌；灯柄、三用枪柄、操作面板等高频接触物表使用一次性避污膜（一患一换）或每次诊后以含氯/醇类消毒湿巾彻底擦拭。\n5. 锐器伤职业暴露防护：严禁双手回套针帽（采用单手回套法或直接投入耐刺锐器盒），规范处理注射针头、刀片与缝针，熟悉职业暴露后紧急冲洗挤压报告流程。\n6. 诊室通风与水路消毒：保持良好空气流通/空气消毒机运行，定期对牙科综合治疗台水路（DUWL）冲洗消毒。\n【高频扩展/易混辨析】\n核心理念：“标准预防”——视所有患者的血液、唾液及体液均具潜在传染性，实行双向防护（既保护医护，也保护患者）。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2019-E-71fe5075",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2019,
+          "raw": "简述口腔临床诊疗中的基础防护措施。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-b102de90",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "口腔临床诊疗中需进行消毒与灭菌的器械分类及处理要求",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2014,
+      "earliestYear": 2014,
+      "crossSubjects": [],
+      "aspects": [
+        "分类/分型"
+      ],
+      "answerStatus": "title_matched",
+      "answer": "【核心考点】口腔临床诊疗器械的斯伯丁（Spaulding）三类分级标准及严格处理规范。\n【分点作答】\n1. 高度危险器械：\n   （1）界定标准：进入无菌组织、脉管系统或接触破损皮肤、破损黏膜、牙髓腔及骨组织的器械。\n   （2）代表器械：拔牙器械（钳、挺）、手术器械、牙周刮治器、洁治工作尖、根管治疗器械（根管锉、拔髓针）、车针、种植手机及常规牙科手机。\n   （3）处理要求：必须一人一用一清洗、包装并达到“灭菌”水平（首选预真空压力蒸汽灭菌，不耐热者用低温等离子或环氧乙烷灭菌），灭菌后无菌保存并在有效期内使用。\n2. 中度危险器械：\n   （1）界定标准：仅与完整口腔黏膜接触，不穿透软组织、不接触骨或血液的器械。\n   （2）代表器械：口镜、印模托盘、银汞/树脂充填器、咬合纸钳、开口器等。\n   （3）处理要求：一人一用，优先采用“灭菌”处理；对确实不耐热的塑料托盘等，至少采用“高水平消毒”（如高水平化学消毒剂浸泡后无菌水漂洗干燥），提倡使用一次性用品。\n3. 低度危险器械及环境表面：\n   （1）界定标准：仅接触完整皮肤或未直接接触患者的器械与设备表面。\n   （2）代表物品：牙科综合治疗椅把手与控制面板、无影灯柄、调刀、玻璃板、比色板、X线片夹等。\n   （3）处理要求：采用“中、低水平消毒”或彻底清洁（如消毒湿巾擦拭、含氯消毒剂/75%乙醇擦拭），高频手触表面宜使用一次性防污隔离膜并做到“一人一换”。\n【高频扩展/易混辨析】我国WS 506规范特别强调：虽然口镜、探针、镊子等基础检查器械理论上属中危，但在口腔临床极易接触出血龈沟，故实际一律按高危要求实行“一人一用一灭菌”。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2014-E-d697cf24",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2014,
+          "raw": "简述口腔临床诊疗中需进行消毒与灭菌的器械分类及处理要求。",
+          "aspects": [
+            "分类/分型"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-65b7f083",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "口腔诊疗过程中,若带血棉球及患者唾液掉落在地面上,应如何规范处理",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2019,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心考点】\n口腔诊疗中发生感染性废物（带血棉球）及血液/唾液污染地面时的规范处置流程（依据医院感染控制与医疗废物管理规范）。\n【分点作答】\n1. **个人防护准备**：\n   - 处置人员佩戴好一次性医用口罩、工作帽、防护面屏/护目镜及乳胶手套（必要时加穿防水围裙/鞋套），严禁徒手拾取或直接用普通拖把大面积推擦（防止污染扩散）。\n2. **带血棉球的规范拾取与丢弃**：\n   - 使用专用长柄镊子或一次性卫生纸/吸水纸夹取带血棉球，直接投入 **黄色医疗废物专用包装袋（感染性废物桶）** 内，严禁混入生活垃圾。\n3. **地面血液与唾液污渍的分步消毒处理**：\n   （1）**小量污渍（<10 mL）**：先用一次性吸水纸巾或消毒湿巾由外向内小心擦拭吸附去除可见污物，放入黄色医疗废物袋；再用含有效氯 **1000～2000 mg/L** 的含氯消毒液（或等效消毒湿巾）擦拭消毒污染区域，作用 **30分钟** 后，用清水擦净去除残余消毒剂。\n   （2）**大量血液/体液喷溅（≥10 mL）**：先用足量一次性吸水材料完全覆盖吸收，或直接倾倒 **2000～5000 mg/L** 含氯消毒液（或含氯消毒干粉）覆盖作用 **30分钟** 后，再小心清除污物装入黄色医疗废物袋；随后用1000～2000 mg/L含氯消毒液再次彻底擦拭地面并作用30分钟，最后清水擦净。\n4. **清洁用具处理与手卫生**：\n   - 若使用了地面拖把/抹布，须专物专用并用含氯消毒液浸泡消毒后清洗晾干；脱卸手套等防护用品投入黄色医疗废物袋，立即按规范进行 **流动水洗手 + 卫生手消毒**。\n【高频扩展/易混辨析】\n核心原则：**先去污/覆盖消毒，再擦拭清理；绝不可未消毒直接用普通拖把拖地**，以免将含血病原体播散至整个诊室地面。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2019-E-7018e86c",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2019,
+          "raw": "口腔诊疗过程中，若带血棉球及患者唾液掉落在地面上，应如何规范处理？",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-9a1cb42e",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "口腔门诊医务人员的洗手指征",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2015,
+      "earliestYear": 2015,
+      "crossSubjects": [],
+      "aspects": [
+        "适应证/指征"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】\n口腔门诊医务人员手卫生（洗手或卫生手消毒）的五大经典时刻（WHO“两前三后”）及口腔诊疗特定指征。\n【分点作答】\n口腔门诊诊疗接触患者唾液、血液及高频气溶胶，医务人员必须严格遵循手卫生规范，具体洗手指征包括：\n1. **WHO手卫生核心“两前三后”指征**：\n（1）**接触患者前**：开始口腔检查或治疗前。\n（2）**清洁/无菌操作前**：戴无菌手套前、施行拔牙/种植/牙周手术或根管治疗前。\n（3）**体液暴露风险后**：接触患者血液、唾液、脓液、黏膜、破损皮肤或污染敷料后（即使戴了手套，脱手套后仍须洗手）。\n（4）**接触患者后**：结束单次口腔诊疗、脱去一次性检查手套后。\n（5）**接触患者周围环境后**：触碰牙科综合治疗台灯柄、三用枪、手机、痰盂、X线球管或污染病历器械后。\n2. **口腔门诊特定补充指征**：\n（1）**直接接触不同患者之间**必须严格洗手或卫生手消毒，严禁戴同一副手套连续诊治两名患者。\n（2）**从同一患者污染部位移至清洁部位**操作前。\n（3）**双手有肉眼可见血液、唾液或其他污染物**，以及接触艰难梭菌等芽孢污染源后，必须使用**流动水+皂液洗手**（不可仅用速干手消毒剂替代）。\n（4）配药、接触无菌器械包前，以及穿脱个人防护用品（口罩、护目镜、隔离衣）前后及下班离岗前。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2015-E-bd826fb8",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2015,
+          "raw": "简述口腔门诊医务人员的洗手指征。",
+          "aspects": [
+            "适应证/指征"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-f5fc5ff9",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "口腔颌面外科手术消毒的操作方法与原则",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2025,
+      "earliestYear": 2025,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】口腔颌面外科手术区消毒的规范操作方法与核心无菌原则。\n【分点作答】\n1. 核心原则：\n   （1）严格遵循无菌操作规范：消毒人员须先完成外科手消毒，持卵圆钳（海绵钳）夹取浸湿消毒液的纱球，钳头始终低于钳柄，避免消毒液倒流污染手部。\n   （2）区分清洁区与污染区方向原则：①无菌清洁手术（如腮腺、颌下腺、正颌口外入路）：由手术中心切口线向四周外周涂擦；②感染灶、窦道、肛周及口内相通污染创面：由外周清洁皮肤向中心污染区涂擦，切忌将污染区细菌带向清洁区。\n   （3）分区域与忌跨区原则：口腔内黏膜与口外皮肤须分用不同消毒钳与纱球；若同一手术涉及口内与口外联合入路，应先消毒相对清洁的口外皮肤，再消毒污染程度高的口腔黏膜（或另换无菌器械分别消毒）。\n   （4）单向重叠、不留空白、严禁回擦原则：每擦拭一遍须均匀覆盖、相邻笔触重叠1/3，绝不可将已擦至外周的纱球再返回切口中心。\n2. 规范操作方法：\n   （1）消毒剂选用：皮肤常用0.5%～1%碘伏（或2%碘酊加75%乙醇脱碘），口腔黏膜及眼周忌用刺激性碘酊与乙醇，须用0.5%碘伏或氯己定水溶液。\n   （2）涂擦遍数与范围：常规涂擦2～3遍，消毒范围须大于拟定切口四周至少15 cm（涵盖可能延长切口及引流口区域），待前一遍消毒液自然挥发稍干后再涂下一遍，每遍更换新纱球，后一遍范围略小于前一遍。\n   （3）眼耳保护：消毒头面部时以无菌纱布或眼膏保护双眼防止消毒液流入灼伤角膜，外耳道口可置干棉球防止液体灌入。\n   （4）规范铺巾：待消毒液完全干燥发挥杀菌作用后，按无菌原则铺置头架/包头巾、四块治疗巾及大洞巾，用无菌贴膜或巾钳稳固隔离非手术区。\n【高频扩展/易混辨析】颌面外科手术消毒实操最常失分点在于忘记保护眼睛/外耳道、混淆口内外消毒顺序以及忽略“待干发挥效力”原则。",
+      "questions": [
+        {
+          "id": "Q-27-NTU-2025-E-8bceb94c",
+          "schoolId": "27-NTU",
+          "schoolName": "南通大学",
+          "year": 2025,
+          "raw": "简述口腔颌面外科手术消毒的操作方法与原则。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-ea8dbcf8",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "手术洗手与门诊洗手(卫生手消毒)的区别",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2019,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "鉴别/比较"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】外科手术洗手（外科手消毒）与门诊普通洗手（卫生手消毒）在目的、范围、流程、时长及防护要求上的核心区别。\n【分点作答】\n1. 消毒目的与微生物清除目标不同：\n   （1）门诊洗手/卫生手消毒：主要清除手部皮肤表面污垢、碎屑及“暂居菌”，防止诊疗间交叉感染。\n   （2）外科手术洗手：不仅要彻底清除手及前臂的“暂居菌”，还必须显著减少并持续抑制深层皮肤“常居菌”在手术期间的再生，确保无菌手术安全。\n2. 适用场景不同：\n   （1）门诊洗手/卫生手消毒：适用于常规口腔门诊检查、充填、洁治、正畸复诊、接触患者前后、摘手套后等一般诊疗操作。\n   （2）外科手术洗手：适用于口腔颌面外科手术（如阻生牙复杂微创手术、种植手术、牙周翻瓣术、颌骨骨折/肿瘤手术等）无菌侵入性操作之前。\n3. 清洗消毒范围不同：\n   （1）门诊洗手/卫生手消毒：范围为双手至腕关节及腕上少许。\n   （2）外科手术洗手：范围为双手、前臂及上臂下1/3（过肘上约10 cm）。\n4. 操作流程与时间要求不同：\n   （1）门诊洗手：流动水+皂液按“七步洗手法”揉搓不少于15秒（全程约40～60秒）；卫生手消毒用速干手消毒剂揉搓至干约20～30秒。\n   （2）外科手术洗手：先用皂液和流动水按规范彻底清洗双手、前臂至上臂下1/3（重点清洁指尖、指缝、甲缘，冲水时保持指尖朝上、肘部朝下使水由指尖流向肘部，用无菌巾擦干），再取外科免冲洗手消毒剂（如含氯己定醇或碘伏制剂）分次均匀涂揉双手、前臂至上臂下1/3共约2～6分钟（按产品说明书要求）至完全干燥。\n5. 后续无菌维持要求不同：\n   门诊洗手后戴普通清洁检查手套即可；外科手消毒后双手必须始终保持于胸前以上、腰部以上无菌视线范围内，不得接触任何非无菌物品，直接穿无菌手术衣并戴无菌外科手套。\n【高频扩展/易混辨析】对比核心抓四点：“杀菌目标（暂居菌 vs 暂居+常居菌）、范围（腕 vs 上臂下1/3）、时间（15～30秒 vs 2～6分钟）、姿势与手套（普通手套 vs 举手胸前穿无菌衣戴无菌手套）”。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2019-E-b4478baf",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2019,
+          "raw": "简述手术洗手与门诊洗手（卫生手消毒）的区别。",
+          "aspects": [
+            "鉴别/比较"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-ff0c6c82",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "根管常用冲洗剂的种类及灭菌机制",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2023,
+      "earliestYear": 2023,
+      "crossSubjects": [],
+      "aspects": [
+        "发病机制"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】根管治疗常用冲洗剂的种类、理化特性及核心杀菌/灭菌清理机制。\n【分点作答】\n1. 次氯酸钠（NaClO，常用浓度0.5%～5.25%，目前根管冲洗“金标准”）：\n   （1）杀菌机制：强氧化剂，水解产生次氯酸（HOCl）释放新生态氧，氧化破坏细菌酶系统（尤巯基酶）及细胞膜脂质与DNA，对包括粪肠球菌、厌氧菌在内的根管生物膜具有极强广谱杀灭能力。\n   （2）独特优势：唯一具有强大溶解牙髓坏死组织、有机碎屑及生物膜基质能力的冲洗剂，同时具润滑与漂白作用；但不能去除无机玷污层，高浓度超推根尖孔具强组织毒性。\n2. 乙二胺四乙酸（EDTA，常用17%水溶液或凝胶）：\n   （1）作用机制：强效钙离子螯合剂，可与牙本质及玷污层中的Ca²⁺结合形成可溶性螯合物，有效去除根管壁无机玷污层、开放牙本质小管并软化钙化阻塞根管，便于NaClO等杀菌剂深入牙本质小管深层发挥杀菌作用；其本身直接杀菌力较弱，常与NaClO交替联合使用。\n3. 氯己定（CHX，常用2%水溶液）：\n   （1）杀菌机制：阳离子双胍类广谱抗菌剂，带正电荷的分子吸附于带负电荷的细菌细胞壁，破坏细胞膜通透性导致胞浆内容物渗漏凝固，对顽固耐药菌（粪肠球菌）及白色念珠菌杀灭效果极佳。\n   （2）独特优势：具有显著的牙本质“持续抗菌性（吸附缓释效应）”，生物相容性好、刺激性小；但无溶解坏死组织能力，且严禁与NaClO直接混合（会产生褐色有毒对氯苯胺沉淀，交替使用时须以生理盐水彻底冲洗过渡）。\n4. 过氧化氢（H₂O₂，常用3%溶液）：\n   （1）机制：遇组织过氧化氢酶迅速分解释放新生态氧，具一定发泡机械冲出碎屑及抑制厌氧菌作用，但杀菌与溶组织能力均弱于NaClO，且有诱发皮下气肿风险，现已较少单独作为主力冲洗剂。\n5. 生理盐水（0.9% NaCl）与蒸馏水：\n   无杀菌与溶组织作用，主要发挥物理冲洗机械清除碎屑、润滑及在不同化学冲洗剂（如NaClO与CHX）之间作为中间过渡冲洗液防止化学沉淀。\n【高频扩展/易混辨析】临床黄金组合为“NaClO（主力杀菌+溶有机质）+ 17% EDTA（除无机玷污层）”，终末冲洗如加用2% CHX则务必先以生理盐水彻底隔离过渡。",
+      "questions": [
+        {
+          "id": "Q-29-NCST-2023-E-95ace321",
+          "schoolId": "29-NCST",
+          "schoolName": "华北理工大学",
+          "year": 2023,
+          "raw": "试述根管常用冲洗剂的种类及灭菌机制。",
+          "aspects": [
+            "发病机制"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-0e8c6efe",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "根管锉的消毒与灭菌程序",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2019,
+      "earliestYear": 2019,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】牙科根管锉（高危精密复用器械）的规范化清洗、包装、消毒与灭菌全流程。\n【分点作答】\n根管锉直接进入牙髓腔及根尖周组织、接触血液与感染牙本质碎屑，属于高度危险口腔器械，须遵循WS 506规范严格执行“一人一用一灭菌”程序：\n1. 椅旁预处理（防血渍碎屑干涸）：\n   诊疗操作结束后，立即用蘸有湿润多酶清洗液或无菌水的纱布/海绵擦拭根管锉刃部，防止血液及牙本质碎屑干涸结痂，随即浸没于含多酶清洗液的密闭保湿回收盒中尽快送至消毒供应中心（CSSD）。\n2. 彻底清洗与超声清洗（灭菌成功的前提）：\n   （1）先以流动水初步冲洗去除可见污物；\n   （2）将根管锉放入含医用多酶清洗剂的超声清洗机中超声震荡清洗（一般5～10分钟），利用空化效应彻底清除微小螺纹沟槽内残留的生物膜与牙本质碎屑；\n   （3）必要时辅以软毛刷在液面下轻刷（严防锐器刺伤），随后用纯化水/软水彻底终末漂洗。\n3. 干燥与功能质量检查：\n   使用干燥柜或无油压缩空气彻底干燥；在放大镜与良好光源下逐支检查根管锉清洁度（有无锈斑、残留碎屑）及结构完整性（有无解螺旋、弯曲、裂纹或刃部钝化），发现形变疲劳者立即按锐器报废丢弃以防术中断针。\n4. 分类包装与化学指示物置入：\n   合格根管锉按型号装入专用耐高温灭菌盒或医用纸塑包装袋，袋内放置包内化学指示卡，严密封口并清晰标识灭菌日期、失效日期、批次及操作者。\n5. 高温高压灭菌：\n   首选预真空/脉动真空压力蒸汽灭菌（如134℃维持4分钟或121℃维持15～30分钟）；严禁仅用酒精浸泡或干热简单擦拭替代灭菌。\n6. 灭菌监测与无菌储存：\n   核对物理参数、包外/包内化学指示物变色合格及定期生物监测（嗜热脂肪地芽孢杆菌）阴性后放行，置于干燥清洁无菌物品存放柜内待用；目前对细小镍钛机用根管锉（尤其感染严重或弯曲钙化根管）临床亦大力提倡一次性使用以杜绝交叉感染与器械分离风险。\n【高频扩展/易混辨析】流程主线记“保湿预处理→多酶超声洗→纯水漂洗干燥→放大镜查形变→纸塑包装→预真空高压蒸汽灭菌→三项监测（物理/化学/生物）无菌存”。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2019-E-33dd6e73",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2019,
+          "raw": "简述根管锉的消毒与灭菌程序。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-0b3a404b",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "洗手与卫生手消毒的适用情况",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2018,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "综合论述"
+      ],
+      "answerStatus": "verified",
+      "answer": "【核心考点】\n口腔诊疗中“洗手（流动水+皂液）”与“卫生手消毒（速干手消毒剂）”各自的明确适用情况与规范指征。\n【分点作答】\n1. **必须采用流动水+肥皂/皂液“洗手”的适用情况**：\n   （1）当手部有 **肉眼可见的污染物**（如血液、唾液、体液、印模材、石膏等）时；\n   （2）接触传染病患者的血液、体液和分泌物，或接触可能被传染性致病微生物（尤其是 **芽孢类** 如艰难梭菌、诺如病毒等对醇类不敏感的病原体）污染的物品后；\n   （3）如厕后、进食前及摘除有破损手套且手部疑似被污染时。\n2. **可采用速干手消毒剂“卫生手消毒”的适用情况（前提：手部无肉眼可见污染）**：\n   （1）接触不同患者前后（两例诊疗间隙）；\n   （2）从同一患者身体的污染部位移动到清洁部位操作前；\n   （3）接触患者周围环境（如牙椅开关、综合治疗台、光固化灯）及物品后；\n   （4）穿脱隔离衣、摘除完好手套后，以及进行无菌操作（如根管充填、配药）前；\n   （5）在洗手后再加行卫生手消毒的情况：接触多重耐药菌患者或传染病患者血液体液后，以及进行侵入性操作前。\n3. **核心执行口诀（WHO“手卫生五个时刻”）**：\n   - 接触患者前、清洁/无菌操作前、接触血液/体液风险后、接触患者后、接触患者周围环境后。\n【高频扩展/易混辨析】\n**戴手套绝不能替代手卫生**；洗手遵循“七步洗手法”（揉搓时间≥15秒），卫生手消毒须取足量速干手消毒剂揉搓至完全干燥。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2018-E-9b6984f4",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2018,
+          "raw": "简述洗手与卫生手消毒的适用情况。",
+          "aspects": [
+            "综合论述"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-f677e890",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "牙科综合治疗椅的消毒重点",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2018,
+      "earliestYear": 2018,
+      "crossSubjects": [],
+      "aspects": [
+        "治疗/处理"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】牙科综合治疗椅（牙椅）的四大污染消毒重点区域及规范防控措施。\n【分点作答】\n牙科综合治疗椅直接处于飞沫与气溶胶沉降中心，其消毒重点主要包括以下四个核心部位：\n1. 高频手触操作表面（交叉感染最高危接触面）：\n   （1）重点部位：无影灯手柄与开关、综合治疗台控制面板、器械盘把手、三用枪手柄、吸唾器手柄、手机架及X线球管手柄。\n   （2）处理措施：优先使用一次性防污隔离保护膜覆盖并做到“一人一换”；每次诊疗结束后先清洁去污，再用含氯消毒液、75%乙醇或复合季铵盐医用消毒湿巾彻底擦拭消毒。\n2. 综合治疗台水路系统（DUWL，生物膜滋生重灾区）：\n   （1）重点部位：高速/低速手机水管、三用枪水管、漱口水管及内置储水瓶。\n   （2）处理措施：加装防回吸装置；每日开诊前冲洗全部水路2～3分钟，每位患者诊疗结束后空踩手机及三用枪冲水20～30秒以排出回吸物；使用纯化水/无菌水供水，并定期（每周/每月）采用专用水路消毒剂（如过氧化氢银离子、含氯消毒液）进行水路管道循环冲洗消毒及定期水样菌落监测。\n3. 吸引系统与痰盂排水管路：\n   （1）重点部位：强吸/弱吸管路、滤网及痰盂。\n   （2）处理措施：每例患者结束后及时清洁痰盂、更换一次性吸唾头并抽吸适量清水冲洗管腔；每日诊疗结束后用专用低泡医用酶清洗消毒剂抽吸冲洗吸引管路，定期清理并消毒滤网。\n4. 椅位软垫及周边污染区表面：\n   （1）重点部位：头托、扶手、靠背、脚踏开关及周围1～2米内气溶胶沉降台面。\n   （2）处理措施：每位患者就诊后（尤其有血液唾液喷溅时）立即先去污再用合规医用表面消毒湿巾彻底擦拭，每日诊疗结束行全椅位及地面终末清洁消毒与诊室空气通风消毒。\n【高频扩展/易混辨析】牙椅消毒重点精炼为“表面（手触面贴膜擦拭）、水路（DUWL防回吸+定期消毒）、气/吸管（吸引管与痰盂抽洗）、椅垫（头托扶手与气溶胶区）”。",
+      "questions": [
+        {
+          "id": "Q-33-SDSMU-2018-E-7bbf5360",
+          "schoolId": "33-SDSMU",
+          "schoolName": "山东第二医科大学",
+          "year": 2018,
+          "raw": "试述牙科综合治疗椅的消毒重点。",
+          "aspects": [
+            "治疗/处理"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09-E-e1182330",
+      "legacyIds": [],
+      "subjectId": "09",
+      "unitId": "09-U05",
+      "type": "essay",
+      "title": "碘伏的消毒原理",
+      "matchRule": "strict_synonym_essay",
+      "freq": 1,
+      "schoolCount": 1,
+      "latestYear": 2025,
+      "earliestYear": 2025,
+      "crossSubjects": [],
+      "aspects": [
+        "发病机制"
+      ],
+      "answerStatus": "semantic_matched",
+      "answer": "【核心考点】碘伏（聚维酮碘，PVP-I）的化学本质、核心杀菌消毒原理及临床应用优势。\n【分点作答】\n1. 化学本质：\n   碘伏是单质碘与表面活性剂（主要为聚乙烯吡咯烷酮，即PVP）结合形成的不定型水溶性络合物，其中表面活性剂起载体、增溶及缓释作用，使络合物在水溶液中缓慢、持续释放具有强杀菌活性的“游离碘（有效碘）”。\n2. 核心消毒杀菌原理：\n   （1）蛋白变性与氧化破坏（核心机制）：游离碘穿透微生物细胞壁和细胞膜，直接与细菌、病毒、真菌体内的蛋白质氨基酸（尤其是半胱氨酸的巯基-SH、酪氨酸及组氨酸残基）发生不可逆氧化与卤化反应，破坏蛋白质空间构象与酶活性中心，使菌体蛋白变性沉淀。\n   （2）破坏细胞膜结构与脂质氧化：游离碘与细胞膜不饱和脂肪酸的双键发生加成/氧化反应，破坏细胞膜物理完整性，导致胞内重要物质外渗。\n   （3）损伤核酸代谢：碘与微生物DNA/RNA中的核苷酸碱基相互作用，阻碍氢键形成，抑制遗传物质复制与蛋白质合成。\n   （4）表面活性剂协同增效：载体表面活性剂降低液面张力，增强碘分子对皮肤黏膜及微生物生物膜的润湿与穿透力，同时持续缓释游离碘延长抑菌作用时间。\n3. 口腔临床应用特点：\n   属于中效广谱消毒剂（可杀灭细菌繁殖体、真菌、多数病毒及部分分枝杆菌），对口腔黏膜、破损创口及皮肤刺激性极小、无需乙醇脱碘、不易着色且过敏率远低于碘酊，是口腔颌面外科皮肤及黏膜手术区消毒的首选消毒剂。\n【高频扩展/易混辨析】碘伏消毒原理抓准“载体缓释游离碘→氧化/卤化菌体蛋白巯基致变性+破膜+损核酸+表面活性剂助渗”，并点出其“黏膜可用、免脱碘”的口腔专科核心优势。",
+      "questions": [
+        {
+          "id": "Q-27-NTU-2025-E-2f98c175",
+          "schoolId": "27-NTU",
+          "schoolName": "南通大学",
+          "year": 2025,
+          "raw": "简述碘伏的消毒原理。",
+          "aspects": [
+            "发病机制"
+          ]
+        }
+      ]
+    }
+  ]
+}
